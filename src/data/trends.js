@@ -1389,7 +1389,7 @@ export const trends = {
    "built": "2026-11-21"
   },
   "netsci": {
-   "total": 306,
+   "total": 300,
    "journals": 5,
    "confs": [],
    "missing": [],
@@ -1397,65 +1397,57 @@ export const trends = {
     {
      "label": "complex networks",
      "id": "complex-networks",
-     "n": 19,
-     "share": 6.2,
-     "growth": -18,
+     "n": 16,
+     "share": 5.3,
+     "growth": -27,
      "papers": 10
     },
     {
      "label": "community detection",
      "id": "community-detection",
-     "n": 17,
-     "share": 5.6,
-     "growth": 46,
+     "n": 15,
+     "share": 5.0,
+     "growth": 31,
      "papers": 10
     },
     {
      "label": "bipartite graphs",
      "id": "bipartite-graphs",
      "n": 13,
-     "share": 4.2,
-     "growth": 76,
+     "share": 4.3,
+     "growth": 79,
      "papers": 10
     },
     {
      "label": "large language models",
      "id": "large-language-models",
      "n": 13,
-     "share": 4.2,
-     "growth": 516,
+     "share": 4.3,
+     "growth": 526,
      "papers": 10
     },
     {
      "label": "network centrality",
      "id": "network-centrality",
      "n": 13,
-     "share": 4.2,
-     "growth": -41,
+     "share": 4.3,
+     "growth": -40,
      "papers": 10
     },
     {
      "label": "Twitter",
      "id": "twitter",
      "n": 13,
-     "share": 4.2,
-     "growth": -23,
+     "share": 4.3,
+     "growth": -22,
      "papers": 10
     },
     {
      "label": "social networks",
      "id": "social-networks",
      "n": 12,
-     "share": 3.9,
-     "growth": -37,
-     "papers": 10
-    },
-    {
-     "label": "network topology",
-     "id": "network-topology",
-     "n": 11,
-     "share": 3.6,
-     "growth": 4,
+     "share": 4.0,
+     "growth": -39,
      "papers": 10
     },
     {
@@ -1463,7 +1455,7 @@ export const trends = {
      "id": "agent-based-modeling",
      "n": 10,
      "share": 3.3,
-     "growth": 374,
+     "growth": 382,
      "papers": 10
     },
     {
@@ -1471,7 +1463,7 @@ export const trends = {
      "id": "community-structure",
      "n": 10,
      "share": 3.3,
-     "growth": 216,
+     "growth": 221,
      "papers": 10
     },
     {
@@ -1479,7 +1471,7 @@ export const trends = {
      "id": "homophily",
      "n": 10,
      "share": 3.3,
-     "growth": 18,
+     "growth": 20,
      "papers": 10
     },
     {
@@ -1487,31 +1479,39 @@ export const trends = {
      "id": "network-dynamics",
      "n": 10,
      "share": 3.3,
-     "growth": 58,
+     "growth": 61,
      "papers": 10
     },
     {
      "label": "dynamic networks",
      "id": "dynamic-networks",
      "n": 9,
-     "share": 2.9,
-     "growth": -39,
+     "share": 3.0,
+     "growth": -38,
      "papers": 10
     },
     {
      "label": "personal networks",
      "id": "personal-networks",
      "n": 9,
-     "share": 2.9,
-     "growth": 71,
+     "share": 3.0,
+     "growth": 73,
+     "papers": 10
+    },
+    {
+     "label": "network topology",
+     "id": "network-topology",
+     "n": 8,
+     "share": 2.7,
+     "growth": -14,
      "papers": 10
     },
     {
      "label": "social media",
      "id": "social-media",
-     "n": 9,
-     "share": 2.9,
-     "growth": 7,
+     "n": 8,
+     "share": 2.7,
+     "growth": -4,
      "papers": 10
     },
     {
@@ -1519,7 +1519,15 @@ export const trends = {
      "id": "covid-19",
      "n": 7,
      "share": 2.3,
-     "growth": -49,
+     "growth": -48,
+     "papers": 10
+    },
+    {
+     "label": "network robustness",
+     "id": "network-robustness",
+     "n": 7,
+     "share": 2.3,
+     "growth": -4,
      "papers": 10
     },
     {
@@ -1527,7 +1535,7 @@ export const trends = {
      "id": "degree-distribution",
      "n": 6,
      "share": 2.0,
-     "growth": 42,
+     "growth": 44,
      "papers": 10
     },
     {
@@ -1535,15 +1543,7 @@ export const trends = {
      "id": "information-dissemination",
      "n": 6,
      "share": 2.0,
-     "growth": -19,
-     "papers": 10
-    },
-    {
-     "label": "network robustness",
-     "id": "network-robustness",
-     "n": 6,
-     "share": 2.0,
-     "growth": -19,
+     "growth": -17,
      "papers": 10
     },
     {
@@ -1551,11 +1551,11 @@ export const trends = {
      "id": "network-structure",
      "n": 6,
      "share": 2.0,
-     "growth": -19,
+     "growth": -17,
      "papers": 10
     }
    ],
-   "built": "2026-10-20"
+   "built": "2026-11-28"
   },
   "uq": {
    "total": 419,
