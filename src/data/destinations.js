@@ -3,7 +3,7 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-11-27.
+// Built 2026-11-28.
 export const destinations = {
  "items": [
   {
@@ -6545,7 +6545,7 @@ export const destinations = {
    "desc": "ACM Symposium on Principles of Database Systems",
    "year": 2027,
    "place": "Huntington Beach, California, USA",
-   "date": "June 13-19, 2027",
+   "date": "June 13-18, 2027",
    "city": "Huntington Beach",
    "country": "United States",
    "dest": "California",
@@ -7398,7 +7398,7 @@ export const destinations = {
    "desc": "ACM Conference on Management of Data",
    "year": 2027,
    "place": "Huntington Beach, CA, USA",
-   "date": "June 13-19, 2027",
+   "date": "June 13-18, 2027",
    "city": "Huntington Beach",
    "country": "United States",
    "dest": "California",

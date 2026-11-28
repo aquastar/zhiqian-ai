@@ -3,7 +3,7 @@
 // CORE ranks are cross-checked against the official CORE2023 export from
 // portal.core.edu.au. Acceptance rates and submission counts come from
 // github.com/Xovee/cs-conf-stats (main track only).
-// Built 2026-11-27.
+// Built 2026-11-28.
 export const ranked = [
   {
     "title": "VLDB",
@@ -2104,7 +2104,7 @@ export const ranked = [
     "edition": "53rd",
     "best": "sigmod",
     "link": "https://2027.sigmod.org/",
-    "date": "June 13-19, 2027",
+    "date": "June 13-18, 2027",
     "place": "Huntington Beach, CA, USA",
     "cc": "us",
     "city": "the pier at sunset, fish tacos, the PCH down to Laguna",
@@ -8957,7 +8957,7 @@ export const ranked = [
     "edition": "46th",
     "best": "pods",
     "link": "https://2027.sigmod.org/",
-    "date": "June 13-19, 2027",
+    "date": "June 13-18, 2027",
     "place": "Huntington Beach, California, USA",
     "cc": "us",
     "city": "the pier at sunset, fish tacos, the PCH down to Laguna",
