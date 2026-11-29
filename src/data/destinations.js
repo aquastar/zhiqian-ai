@@ -3,7 +3,7 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-11-28.
+// Built 2026-11-29.
 export const destinations = {
  "items": [
   {
@@ -2292,9 +2292,9 @@ export const destinations = {
    "ccf": "B",
    "core": "N",
    "sub": "CT",
-   "deadline": "",
-   "open": false,
-   "link": "https://computationalcomplexity.org/",
+   "deadline": "2027-02-05",
+   "open": true,
+   "link": "https://computationalcomplexity.org/Archive/2027/cfp.html",
    "q": "seattle, washington, usa seattle united states ",
    "field": "Theoretical CS",
    "group": "computing",

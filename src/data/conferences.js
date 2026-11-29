@@ -3,346 +3,8 @@
 // CORE ranks are cross-checked against the official CORE2023 export from
 // portal.core.edu.au. Acceptance rates and submission counts come from
 // github.com/Xovee/cs-conf-stats (main track only).
-// Built 2026-11-28.
+// Built 2026-11-29.
 export const ranked = [
-  {
-    "title": "VLDB",
-    "desc": "International Conference on Very Large Data Bases",
-    "area": "ai",
-    "sub": "DB",
-    "frank": "",
-    "ccf": "A",
-    "core": "A*",
-    "coreVerified": true,
-    "nextDeadline": "2026-06-01",
-    "nextYear": 2027,
-    "nextAbstract": "",
-    "estimated": false,
-    "estFrom": "",
-    "rounds": [
-      {
-        "d": "2026-06-01",
-        "label": "",
-        "est": false,
-        "year": 2027,
-        "link": "https://www.vldb.org/2027/",
-        "abs": "2026-05-25"
-      },
-      {
-        "d": "2026-07-01",
-        "label": "",
-        "est": false,
-        "year": 2027,
-        "link": "https://www.vldb.org/2027/",
-        "abs": "2026-06-25"
-      },
-      {
-        "d": "2026-08-01",
-        "label": "",
-        "est": false,
-        "year": 2027,
-        "link": "https://www.vldb.org/2027/",
-        "abs": "2026-07-25"
-      },
-      {
-        "d": "2026-09-01",
-        "label": "",
-        "est": false,
-        "year": 2027,
-        "link": "https://www.vldb.org/2027/",
-        "abs": "2026-08-25"
-      },
-      {
-        "d": "2026-10-01",
-        "label": "",
-        "est": false,
-        "year": 2027,
-        "link": "https://www.vldb.org/2027/",
-        "abs": "2026-09-25"
-      },
-      {
-        "d": "2026-11-01",
-        "label": "",
-        "est": false,
-        "year": 2027,
-        "link": "https://www.vldb.org/2027/",
-        "abs": "2026-10-25"
-      },
-      {
-        "d": "2026-12-01",
-        "label": "",
-        "est": false,
-        "year": 2027,
-        "link": "https://www.vldb.org/2027/",
-        "abs": "2026-11-25"
-      },
-      {
-        "d": "2027-01-01",
-        "label": "",
-        "est": false,
-        "year": 2027,
-        "link": "https://www.vldb.org/2027/",
-        "abs": "2026-12-25"
-      },
-      {
-        "d": "2027-02-01",
-        "label": "",
-        "est": false,
-        "year": 2027,
-        "link": "https://www.vldb.org/2027/",
-        "abs": "2027-01-25"
-      },
-      {
-        "d": "2027-03-01",
-        "label": "",
-        "est": false,
-        "year": 2027,
-        "link": "https://www.vldb.org/2027/",
-        "abs": "2027-02-25"
-      },
-      {
-        "d": "2027-04-01",
-        "label": "",
-        "est": true,
-        "from": "2025-04-01",
-        "abs": ""
-      },
-      {
-        "d": "2027-05-01",
-        "label": "",
-        "est": true,
-        "from": "2025-05-01",
-        "abs": ""
-      }
-    ],
-    "dblp": "vldb",
-    "csr": "DB",
-    "edition": "53rd",
-    "best": "vldb",
-    "link": "https://www.vldb.org/2027/",
-    "date": "August 23 - August 27, 2027",
-    "place": "Athens, Greece",
-    "cc": "gr",
-    "city": "rooftop dinner under the lit Acropolis, souvlaki on Mitropoleos, Sunday flea at Monastiraki",
-    "cycles": 12,
-    "roundLabels": [],
-    "proceedings": "full",
-    "rates": [
-      {
-        "y": 1985,
-        "r": 15.1
-      },
-      {
-        "y": 1986,
-        "r": 19.4
-      },
-      {
-        "y": 1988,
-        "r": 17.8
-      },
-      {
-        "y": 1991,
-        "r": 15.7
-      },
-      {
-        "y": 1994,
-        "r": 18.4
-      },
-      {
-        "y": 1995,
-        "r": 17.5
-      },
-      {
-        "y": 1996,
-        "r": 13.8
-      },
-      {
-        "y": 1997,
-        "r": 14.9
-      },
-      {
-        "y": 1998,
-        "r": 15.5
-      },
-      {
-        "y": 1999,
-        "r": 13.2
-      },
-      {
-        "y": 2000,
-        "r": 15.2
-      },
-      {
-        "y": 2001,
-        "r": 17.5
-      },
-      {
-        "y": 2002,
-        "r": 16.0
-      },
-      {
-        "y": 2003,
-        "r": 18.2
-      },
-      {
-        "y": 2004,
-        "r": 17.9
-      },
-      {
-        "y": 2005,
-        "r": 16.4
-      },
-      {
-        "y": 2006,
-        "r": 13.3
-      },
-      {
-        "y": 2007,
-        "r": 18.2
-      },
-      {
-        "y": 2008,
-        "r": 17.1
-      },
-      {
-        "y": 2009,
-        "r": 17.4
-      },
-      {
-        "y": 2010,
-        "r": 17.6
-      },
-      {
-        "y": 2011,
-        "r": 18.1
-      },
-      {
-        "y": 2012,
-        "r": 20.3
-      },
-      {
-        "y": 2013,
-        "r": 22.7
-      },
-      {
-        "y": 2015,
-        "r": 21.3
-      },
-      {
-        "y": 2025,
-        "r": 22.9
-      }
-    ],
-    "subs": [
-      {
-        "y": 1985,
-        "n": 298
-      },
-      {
-        "y": 1986,
-        "n": 247
-      },
-      {
-        "y": 1988,
-        "n": 236
-      },
-      {
-        "y": 1991,
-        "n": 318
-      },
-      {
-        "y": 1994,
-        "n": 293
-      },
-      {
-        "y": 1995,
-        "n": 297
-      },
-      {
-        "y": 1996,
-        "n": 349
-      },
-      {
-        "y": 1997,
-        "n": 355
-      },
-      {
-        "y": 1998,
-        "n": 328
-      },
-      {
-        "y": 1999,
-        "n": 387
-      },
-      {
-        "y": 2000,
-        "n": 349
-      },
-      {
-        "y": 2001,
-        "n": 337
-      },
-      {
-        "y": 2002,
-        "n": 431
-      },
-      {
-        "y": 2003,
-        "n": 411
-      },
-      {
-        "y": 2004,
-        "n": 463
-      },
-      {
-        "y": 2005,
-        "n": 517
-      },
-      {
-        "y": 2006,
-        "n": 626
-      },
-      {
-        "y": 2007,
-        "n": 594
-      },
-      {
-        "y": 2008,
-        "n": 590
-      },
-      {
-        "y": 2009,
-        "n": 575
-      },
-      {
-        "y": 2010,
-        "n": 478
-      },
-      {
-        "y": 2011,
-        "n": 553
-      },
-      {
-        "y": 2012,
-        "n": 659
-      },
-      {
-        "y": 2013,
-        "n": 559
-      },
-      {
-        "y": 2015,
-        "n": 710
-      },
-      {
-        "y": 2025,
-        "n": 1613
-      }
-    ],
-    "rateSrc": "csc",
-    "rateSlug": "vldb",
-    "tier": 1
-  },
   {
     "title": "SIGSPATIAL",
     "desc": "ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems",
@@ -1758,6 +1420,343 @@ export const ranked = [
     "rateSrc": "",
     "rateSlug": "",
     "tier": 2
+  },
+  {
+    "title": "VLDB",
+    "desc": "International Conference on Very Large Data Bases",
+    "area": "ai",
+    "sub": "DB",
+    "frank": "",
+    "ccf": "A",
+    "core": "A*",
+    "coreVerified": true,
+    "nextDeadline": "2026-07-01",
+    "nextYear": 2027,
+    "nextAbstract": "",
+    "estimated": false,
+    "estFrom": "",
+    "rounds": [
+      {
+        "d": "2026-07-01",
+        "label": "",
+        "est": false,
+        "year": 2027,
+        "link": "https://www.vldb.org/2027/",
+        "abs": "2026-06-25"
+      },
+      {
+        "d": "2026-08-01",
+        "label": "",
+        "est": false,
+        "year": 2027,
+        "link": "https://www.vldb.org/2027/",
+        "abs": "2026-07-25"
+      },
+      {
+        "d": "2026-09-01",
+        "label": "",
+        "est": false,
+        "year": 2027,
+        "link": "https://www.vldb.org/2027/",
+        "abs": "2026-08-25"
+      },
+      {
+        "d": "2026-10-01",
+        "label": "",
+        "est": false,
+        "year": 2027,
+        "link": "https://www.vldb.org/2027/",
+        "abs": "2026-09-25"
+      },
+      {
+        "d": "2026-11-01",
+        "label": "",
+        "est": false,
+        "year": 2027,
+        "link": "https://www.vldb.org/2027/",
+        "abs": "2026-10-25"
+      },
+      {
+        "d": "2026-12-01",
+        "label": "",
+        "est": false,
+        "year": 2027,
+        "link": "https://www.vldb.org/2027/",
+        "abs": "2026-11-25"
+      },
+      {
+        "d": "2027-01-01",
+        "label": "",
+        "est": false,
+        "year": 2027,
+        "link": "https://www.vldb.org/2027/",
+        "abs": "2026-12-25"
+      },
+      {
+        "d": "2027-02-01",
+        "label": "",
+        "est": false,
+        "year": 2027,
+        "link": "https://www.vldb.org/2027/",
+        "abs": "2027-01-25"
+      },
+      {
+        "d": "2027-03-01",
+        "label": "",
+        "est": false,
+        "year": 2027,
+        "link": "https://www.vldb.org/2027/",
+        "abs": "2027-02-25"
+      },
+      {
+        "d": "2027-04-01",
+        "label": "",
+        "est": true,
+        "from": "2025-04-01",
+        "abs": ""
+      },
+      {
+        "d": "2027-05-01",
+        "label": "",
+        "est": true,
+        "from": "2025-05-01",
+        "abs": ""
+      },
+      {
+        "d": "2027-06-01",
+        "label": "",
+        "est": true,
+        "from": "2025-06-01",
+        "abs": ""
+      }
+    ],
+    "dblp": "vldb",
+    "csr": "DB",
+    "edition": "53rd",
+    "best": "vldb",
+    "link": "https://www.vldb.org/2027/",
+    "date": "August 23 - August 27, 2027",
+    "place": "Athens, Greece",
+    "cc": "gr",
+    "city": "rooftop dinner under the lit Acropolis, souvlaki on Mitropoleos, Sunday flea at Monastiraki",
+    "cycles": 12,
+    "roundLabels": [],
+    "proceedings": "full",
+    "rates": [
+      {
+        "y": 1985,
+        "r": 15.1
+      },
+      {
+        "y": 1986,
+        "r": 19.4
+      },
+      {
+        "y": 1988,
+        "r": 17.8
+      },
+      {
+        "y": 1991,
+        "r": 15.7
+      },
+      {
+        "y": 1994,
+        "r": 18.4
+      },
+      {
+        "y": 1995,
+        "r": 17.5
+      },
+      {
+        "y": 1996,
+        "r": 13.8
+      },
+      {
+        "y": 1997,
+        "r": 14.9
+      },
+      {
+        "y": 1998,
+        "r": 15.5
+      },
+      {
+        "y": 1999,
+        "r": 13.2
+      },
+      {
+        "y": 2000,
+        "r": 15.2
+      },
+      {
+        "y": 2001,
+        "r": 17.5
+      },
+      {
+        "y": 2002,
+        "r": 16.0
+      },
+      {
+        "y": 2003,
+        "r": 18.2
+      },
+      {
+        "y": 2004,
+        "r": 17.9
+      },
+      {
+        "y": 2005,
+        "r": 16.4
+      },
+      {
+        "y": 2006,
+        "r": 13.3
+      },
+      {
+        "y": 2007,
+        "r": 18.2
+      },
+      {
+        "y": 2008,
+        "r": 17.1
+      },
+      {
+        "y": 2009,
+        "r": 17.4
+      },
+      {
+        "y": 2010,
+        "r": 17.6
+      },
+      {
+        "y": 2011,
+        "r": 18.1
+      },
+      {
+        "y": 2012,
+        "r": 20.3
+      },
+      {
+        "y": 2013,
+        "r": 22.7
+      },
+      {
+        "y": 2015,
+        "r": 21.3
+      },
+      {
+        "y": 2025,
+        "r": 22.9
+      }
+    ],
+    "subs": [
+      {
+        "y": 1985,
+        "n": 298
+      },
+      {
+        "y": 1986,
+        "n": 247
+      },
+      {
+        "y": 1988,
+        "n": 236
+      },
+      {
+        "y": 1991,
+        "n": 318
+      },
+      {
+        "y": 1994,
+        "n": 293
+      },
+      {
+        "y": 1995,
+        "n": 297
+      },
+      {
+        "y": 1996,
+        "n": 349
+      },
+      {
+        "y": 1997,
+        "n": 355
+      },
+      {
+        "y": 1998,
+        "n": 328
+      },
+      {
+        "y": 1999,
+        "n": 387
+      },
+      {
+        "y": 2000,
+        "n": 349
+      },
+      {
+        "y": 2001,
+        "n": 337
+      },
+      {
+        "y": 2002,
+        "n": 431
+      },
+      {
+        "y": 2003,
+        "n": 411
+      },
+      {
+        "y": 2004,
+        "n": 463
+      },
+      {
+        "y": 2005,
+        "n": 517
+      },
+      {
+        "y": 2006,
+        "n": 626
+      },
+      {
+        "y": 2007,
+        "n": 594
+      },
+      {
+        "y": 2008,
+        "n": 590
+      },
+      {
+        "y": 2009,
+        "n": 575
+      },
+      {
+        "y": 2010,
+        "n": 478
+      },
+      {
+        "y": 2011,
+        "n": 553
+      },
+      {
+        "y": 2012,
+        "n": 659
+      },
+      {
+        "y": 2013,
+        "n": 559
+      },
+      {
+        "y": 2015,
+        "n": 710
+      },
+      {
+        "y": 2025,
+        "n": 1613
+      }
+    ],
+    "rateSrc": "csc",
+    "rateSlug": "vldb",
+    "tier": 1
   },
   {
     "title": "BIBM",
@@ -11463,17 +11462,18 @@ export const ranked = [
     "ccf": "B",
     "core": "A",
     "coreVerified": true,
-    "nextDeadline": "2027-02-07",
+    "nextDeadline": "2027-02-05",
     "nextYear": 2027,
     "nextAbstract": "",
-    "estimated": true,
-    "estFrom": "2025-02-07",
+    "estimated": false,
+    "estFrom": "",
     "rounds": [
       {
-        "d": "2027-02-07",
+        "d": "2027-02-05",
         "label": "",
-        "est": true,
-        "from": "2025-02-07",
+        "est": false,
+        "year": 2027,
+        "link": "https://computationalcomplexity.org/Archive/2027/cfp.html",
         "abs": ""
       }
     ],
@@ -11481,7 +11481,7 @@ export const ranked = [
     "csr": "",
     "edition": "42nd",
     "best": "",
-    "link": "https://computationalcomplexity.org/",
+    "link": "https://computationalcomplexity.org/Archive/2027/cfp.html",
     "date": "July 19-22, 2027",
     "place": "Seattle, Washington, USA",
     "cc": "us",
@@ -19163,291 +19163,6 @@ export const notable = [
 // Journal list by hand; output, citations and CCF tier pulled each build.
 export const journals = [
   {
-    "title": "TPAMI",
-    "name": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-    "issn": "0162-8828",
-    "dblp": "pami",
-    "area": "ai",
-    "pub": "IEEE",
-    "why": "vision and learning, the field's top transactions",
-    "rank": "",
-    "ccf": "A",
-    "subs": [
-      {
-        "y": 2016,
-        "n": 268
-      },
-      {
-        "y": 2017,
-        "n": 303
-      },
-      {
-        "y": 2018,
-        "n": 314
-      },
-      {
-        "y": 2019,
-        "n": 366
-      },
-      {
-        "y": 2020,
-        "n": 442
-      },
-      {
-        "y": 2021,
-        "n": 591
-      },
-      {
-        "y": 2022,
-        "n": 656
-      },
-      {
-        "y": 2023,
-        "n": 680
-      },
-      {
-        "y": 2024,
-        "n": 675
-      },
-      {
-        "y": 2025,
-        "n": 942
-      }
-    ],
-    "cites": 28.9,
-    "h": 604,
-    "oa": "https://openalex.org/S199944782",
-    "link": "https://dblp.org/db/journals/pami/index.html"
-  },
-  {
-    "title": "JMLR",
-    "name": "Journal of Machine Learning Research",
-    "issn": "1532-4435",
-    "dblp": "jmlr",
-    "area": "ai",
-    "pub": "JMLR",
-    "why": "long-form ML theory and methods, open access",
-    "rank": "",
-    "ccf": "A",
-    "subs": [
-      {
-        "y": 2016,
-        "n": 110
-      },
-      {
-        "y": 2017,
-        "n": 68
-      },
-      {
-        "y": 2018,
-        "n": 50
-      },
-      {
-        "y": 2019,
-        "n": 46
-      },
-      {
-        "y": 2020,
-        "n": 46
-      },
-      {
-        "y": 2021,
-        "n": 34
-      },
-      {
-        "y": 2022,
-        "n": 0
-      },
-      {
-        "y": 2023,
-        "n": 0
-      },
-      {
-        "y": 2024,
-        "n": 4
-      },
-      {
-        "y": 2025,
-        "n": 0
-      }
-    ],
-    "cites": 8.5,
-    "h": 226,
-    "oa": "https://openalex.org/S118988714",
-    "link": "https://dblp.org/db/journals/jmlr/index.html"
-  },
-  {
-    "title": "AIJ",
-    "name": "Artificial Intelligence",
-    "issn": "0004-3702",
-    "dblp": "ai",
-    "area": "ai",
-    "pub": "Elsevier",
-    "why": "the oldest general AI journal",
-    "rank": "",
-    "ccf": "A",
-    "subs": [
-      {
-        "y": 2016,
-        "n": 89
-      },
-      {
-        "y": 2017,
-        "n": 74
-      },
-      {
-        "y": 2018,
-        "n": 69
-      },
-      {
-        "y": 2019,
-        "n": 112
-      },
-      {
-        "y": 2020,
-        "n": 106
-      },
-      {
-        "y": 2021,
-        "n": 123
-      },
-      {
-        "y": 2022,
-        "n": 116
-      },
-      {
-        "y": 2023,
-        "n": 140
-      },
-      {
-        "y": 2024,
-        "n": 133
-      },
-      {
-        "y": 2025,
-        "n": 110
-      }
-    ],
-    "cites": 7.4,
-    "h": 320,
-    "oa": "https://openalex.org/S196139623",
-    "link": "https://dblp.org/db/journals/ai/index.html"
-  },
-  {
-    "title": "IJCV",
-    "name": "International Journal of Computer Vision",
-    "issn": "0920-5691",
-    "dblp": "ijcv",
-    "area": "ai",
-    "pub": "Springer",
-    "why": "computer vision",
-    "rank": "",
-    "ccf": "A",
-    "subs": [
-      {
-        "y": 2016,
-        "n": 103
-      },
-      {
-        "y": 2017,
-        "n": 78
-      },
-      {
-        "y": 2018,
-        "n": 83
-      },
-      {
-        "y": 2019,
-        "n": 129
-      },
-      {
-        "y": 2020,
-        "n": 127
-      },
-      {
-        "y": 2021,
-        "n": 139
-      },
-      {
-        "y": 2022,
-        "n": 193
-      },
-      {
-        "y": 2023,
-        "n": 229
-      },
-      {
-        "y": 2024,
-        "n": 357
-      },
-      {
-        "y": 2025,
-        "n": 285
-      }
-    ],
-    "cites": 18.2,
-    "h": 315,
-    "oa": "https://openalex.org/S25538012",
-    "link": "https://dblp.org/db/journals/ijcv/index.html"
-  },
-  {
-    "title": "TKDE",
-    "name": "IEEE Transactions on Knowledge and Data Engineering",
-    "issn": "1041-4347",
-    "dblp": "tkde",
-    "area": "ai",
-    "pub": "IEEE",
-    "why": "data mining and databases",
-    "rank": "",
-    "ccf": "A",
-    "subs": [
-      {
-        "y": 2016,
-        "n": 220
-      },
-      {
-        "y": 2017,
-        "n": 238
-      },
-      {
-        "y": 2018,
-        "n": 290
-      },
-      {
-        "y": 2019,
-        "n": 370
-      },
-      {
-        "y": 2020,
-        "n": 403
-      },
-      {
-        "y": 2021,
-        "n": 398
-      },
-      {
-        "y": 2022,
-        "n": 431
-      },
-      {
-        "y": 2023,
-        "n": 465
-      },
-      {
-        "y": 2024,
-        "n": 502
-      },
-      {
-        "y": 2025,
-        "n": 509
-      }
-    ],
-    "cites": 15.5,
-    "h": 296,
-    "oa": "https://openalex.org/S30698027",
-    "link": "https://dblp.org/db/journals/tkde/index.html"
-  },
-  {
     "title": "TDSC",
     "name": "IEEE Transactions on Dependable and Secure Computing",
     "issn": "1545-5971",
@@ -19456,7 +19171,7 @@ export const journals = [
     "pub": "IEEE",
     "why": "systems security and dependability",
     "rank": "top",
-    "ccf": "A",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -19513,7 +19228,7 @@ export const journals = [
     "pub": "IEEE",
     "why": "forensics, biometrics, privacy",
     "rank": "top",
-    "ccf": "A",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -19570,7 +19285,7 @@ export const journals = [
     "pub": "Springer (IACR)",
     "why": "the cryptography journal",
     "rank": "IACR journal",
-    "ccf": "A",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -19627,7 +19342,7 @@ export const journals = [
     "pub": "ACM",
     "why": "security and privacy, ACM's journal",
     "rank": "",
-    "ccf": "B",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -19684,7 +19399,7 @@ export const journals = [
     "pub": "Elsevier",
     "why": "applied security, high volume",
     "rank": "",
-    "ccf": "B",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -19728,7 +19443,7 @@ export const journals = [
       }
     ],
     "cites": 13.0,
-    "h": 205,
+    "h": 206,
     "oa": "https://openalex.org/S12529635",
     "link": "https://dblp.org/db/journals/compsec/index.html"
   },
@@ -19741,7 +19456,7 @@ export const journals = [
     "pub": "IOS Press",
     "why": "formal and systems security",
     "rank": "",
-    "ccf": "B",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -19798,7 +19513,7 @@ export const journals = [
     "pub": "IEEE",
     "why": "long versions of DAC and ICCAD papers",
     "rank": "journal of record",
-    "ccf": "A",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -19855,7 +19570,7 @@ export const journals = [
     "pub": "IEEE",
     "why": "computer architecture and systems",
     "rank": "",
-    "ccf": "A",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -19912,7 +19627,7 @@ export const journals = [
     "pub": "ACM",
     "why": "design automation, ACM's journal",
     "rank": "",
-    "ccf": "B",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -19969,7 +19684,7 @@ export const journals = [
     "pub": "IEEE",
     "why": "circuits and VLSI design",
     "rank": "",
-    "ccf": "B",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -20026,7 +19741,7 @@ export const journals = [
     "pub": "IEEE / ACM",
     "why": "audio, speech and language, long form",
     "rank": "top",
-    "ccf": "B",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -20070,7 +19785,7 @@ export const journals = [
       }
     ],
     "cites": 10.8,
-    "h": 137,
+    "h": 138,
     "oa": "https://openalex.org/S4210169297",
     "link": "https://dblp.org/db/journals/taslp/index.html"
   },
@@ -20233,7 +19948,7 @@ export const journals = [
       }
     ],
     "cites": 2.6,
-    "h": 98,
+    "h": 99,
     "oa": "https://openalex.org/S62507282",
     "link": ""
   },
@@ -20517,7 +20232,7 @@ export const journals = [
         "n": 162
       }
     ],
-    "cites": 4.1,
+    "cites": 4.0,
     "h": 209,
     "oa": "https://openalex.org/S897311980",
     "link": "https://dblp.org/db/journals/siamco/index.html"
@@ -20632,7 +20347,7 @@ export const journals = [
       }
     ],
     "cites": 5.5,
-    "h": 103,
+    "h": 104,
     "oa": "https://openalex.org/S2502544478",
     "link": "https://dblp.org/db/journals/tcns/index.html"
   },
@@ -20746,7 +20461,7 @@ export const journals = [
       }
     ],
     "cites": 3.5,
-    "h": 200,
+    "h": 201,
     "oa": "https://openalex.org/S56603566",
     "link": "https://dblp.org/db/journals/scl/index.html"
   },
@@ -21087,7 +20802,7 @@ export const journals = [
         "n": 1145
       }
     ],
-    "cites": 6.2,
+    "cites": 6.3,
     "h": 180,
     "oa": "https://openalex.org/S138681734",
     "link": ""
@@ -21160,7 +20875,7 @@ export const journals = [
         "n": 777
       }
     ],
-    "cites": 4.1,
+    "cites": 4.2,
     "h": 253,
     "oa": "https://openalex.org/S24688465",
     "link": ""
@@ -21328,7 +21043,7 @@ export const journals = [
       }
     ],
     "cites": 1.3,
-    "h": 119,
+    "h": 120,
     "oa": "https://openalex.org/S207319443",
     "link": ""
   },
@@ -21727,7 +21442,7 @@ export const journals = [
       }
     ],
     "cites": 1.3,
-    "h": 46,
+    "h": 47,
     "oa": "https://openalex.org/S2764714110",
     "link": ""
   },
@@ -21954,7 +21669,7 @@ export const journals = [
         "n": 100
       }
     ],
-    "cites": 6.1,
+    "cites": 6.0,
     "h": 209,
     "oa": "https://openalex.org/S928796702",
     "link": "https://dblp.org/db/journals/siamjo/index.html"
@@ -22069,7 +21784,7 @@ export const journals = [
       }
     ],
     "cites": 9.5,
-    "h": 531,
+    "h": 532,
     "oa": "https://openalex.org/S33323087",
     "link": "https://dblp.org/db/journals/mansci/index.html"
   },
@@ -22082,7 +21797,7 @@ export const journals = [
     "pub": "INFORMS",
     "why": "computation in OR",
     "rank": "",
-    "ccf": "B",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -22354,7 +22069,7 @@ export const journals = [
       }
     ],
     "cites": 5.0,
-    "h": 454,
+    "h": 455,
     "oa": "https://openalex.org/S148709879",
     "link": "https://dblp.org/db/journals/jcphy/index.html"
   },
@@ -22411,7 +22126,7 @@ export const journals = [
       }
     ],
     "cites": 15.4,
-    "h": 745,
+    "h": 746,
     "oa": "https://openalex.org/S45757444",
     "link": ""
   },
@@ -22652,7 +22367,7 @@ export const journals = [
     "pub": "PLOS",
     "why": "computational neuroscience and biology",
     "rank": "",
-    "ccf": "B",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -22741,15 +22456,15 @@ export const journals = [
       },
       {
         "y": 2023,
-        "n": 10477
+        "n": 10478
       },
       {
         "y": 2024,
-        "n": 20681
+        "n": 20680
       },
       {
         "y": 2025,
-        "n": 18038
+        "n": 18035
       }
     ],
     "cites": 6.6,
@@ -22809,7 +22524,7 @@ export const journals = [
         "n": 93
       }
     ],
-    "cites": 8.3,
+    "cites": 8.4,
     "h": 537,
     "oa": "https://openalex.org/S35223124",
     "link": ""
@@ -22923,8 +22638,8 @@ export const journals = [
         "n": 183
       }
     ],
-    "cites": 14.7,
-    "h": 499,
+    "cites": 14.8,
+    "h": 500,
     "oa": "https://openalex.org/S192051125",
     "link": ""
   },
@@ -23038,7 +22753,7 @@ export const journals = [
       }
     ],
     "cites": 4.3,
-    "h": 390,
+    "h": 391,
     "oa": "https://openalex.org/S88198767",
     "link": ""
   },
@@ -23095,7 +22810,7 @@ export const journals = [
       }
     ],
     "cites": 3.9,
-    "h": 255,
+    "h": 256,
     "oa": "https://openalex.org/S78735424",
     "link": "https://dblp.org/db/journals/cogsci/index.html"
   },
@@ -23450,7 +23165,7 @@ export const journals = [
     "pub": "Oxford (AMIA)",
     "why": "clinical informatics",
     "rank": "AMIA journal",
-    "ccf": "B",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -23494,7 +23209,7 @@ export const journals = [
       }
     ],
     "cites": 10.9,
-    "h": 251,
+    "h": 252,
     "oa": "https://openalex.org/S129839026",
     "link": "https://dblp.org/db/journals/jamia/index.html"
   },
@@ -23621,7 +23336,7 @@ export const journals = [
     "pub": "Elsevier",
     "why": "medical imaging methods",
     "rank": "MICCAI journal",
-    "ccf": "C",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -23678,7 +23393,7 @@ export const journals = [
     "pub": "IEEE",
     "why": "medical imaging",
     "rank": "top",
-    "ccf": "B",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -23792,7 +23507,7 @@ export const journals = [
     "pub": "IEEE",
     "why": "health informatics and sensing",
     "rank": "",
-    "ccf": "C",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -23849,7 +23564,7 @@ export const journals = [
     "pub": "Elsevier",
     "why": "biomedical informatics methods",
     "rank": "",
-    "ccf": "C",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -24007,7 +23722,7 @@ export const journals = [
       }
     ],
     "cites": 9.4,
-    "h": 398,
+    "h": 399,
     "oa": "https://openalex.org/S23772524",
     "link": ""
   },
@@ -24336,7 +24051,7 @@ export const journals = [
         "n": 344
       }
     ],
-    "cites": 8.4,
+    "cites": 8.5,
     "h": 60,
     "oa": "https://openalex.org/S4210202120",
     "link": ""
@@ -24394,7 +24109,7 @@ export const journals = [
       }
     ],
     "cites": 10.6,
-    "h": 441,
+    "h": 442,
     "oa": "https://openalex.org/S64016596",
     "link": ""
   },
@@ -24565,7 +24280,7 @@ export const journals = [
       }
     ],
     "cites": 12.4,
-    "h": 304,
+    "h": 305,
     "oa": "https://openalex.org/S59604973",
     "link": ""
   },
@@ -24749,7 +24464,7 @@ export const journals = [
     "pub": "ACM",
     "why": "theory across computing",
     "rank": "theory flagship",
-    "ccf": "A",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -24806,7 +24521,7 @@ export const journals = [
     "pub": "SIAM",
     "why": "algorithms and complexity",
     "rank": "theory flagship",
-    "ccf": "A",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -24850,7 +24565,7 @@ export const journals = [
       }
     ],
     "cites": 3.1,
-    "h": 263,
+    "h": 264,
     "oa": "https://openalex.org/S153560523",
     "link": "https://dblp.org/db/journals/siamcomp/index.html"
   },
@@ -24973,7 +24688,7 @@ export const journals = [
     "pub": "ACM",
     "why": "algorithms, SODA's journal home",
     "rank": "",
-    "ccf": "B",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -25030,7 +24745,7 @@ export const journals = [
     "pub": "Springer",
     "why": "algorithms",
     "rank": "",
-    "ccf": "B",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -25302,7 +25017,7 @@ export const journals = [
       }
     ],
     "cites": 3.6,
-    "h": 491,
+    "h": 492,
     "oa": "https://openalex.org/S164566984",
     "link": ""
   },
@@ -25415,7 +25130,7 @@ export const journals = [
         "n": 40
       }
     ],
-    "cites": 13.5,
+    "cites": 13.6,
     "h": 44,
     "oa": "https://openalex.org/S4210170170",
     "link": ""
@@ -25530,7 +25245,7 @@ export const journals = [
       }
     ],
     "cites": 12.4,
-    "h": 446,
+    "h": 447,
     "oa": "https://openalex.org/S156274416",
     "link": ""
   },
@@ -26088,7 +25803,7 @@ export const journals = [
     "pub": "IEEE",
     "why": "visualization and graphics; carries the IEEE VIS papers",
     "rank": "VIS journal",
-    "ccf": "A",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -26145,7 +25860,7 @@ export const journals = [
     "pub": "Wiley (Eurographics)",
     "why": "graphics and visualization; carries the EuroVis papers",
     "rank": "EuroVis journal",
-    "ccf": "B",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -26873,7 +26588,7 @@ export const journals = [
       }
     ],
     "cites": 0.9,
-    "h": 69,
+    "h": 70,
     "oa": "https://openalex.org/S173718193",
     "link": ""
   },
@@ -26929,7 +26644,7 @@ export const journals = [
         "n": 44
       }
     ],
-    "cites": 2.8,
+    "cites": 2.9,
     "h": 187,
     "oa": "https://openalex.org/S207420867",
     "link": ""
@@ -27500,7 +27215,7 @@ export const journals = [
       }
     ],
     "cites": 1.0,
-    "h": 85,
+    "h": 84,
     "oa": "https://openalex.org/S55827047",
     "link": ""
   },
@@ -27737,6 +27452,234 @@ export const journals = [
     "link": ""
   },
   {
+    "title": "TPAMI",
+    "name": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "issn": "0162-8828",
+    "dblp": "pami",
+    "area": "ai",
+    "pub": "IEEE",
+    "why": "vision and learning, the field's top transactions",
+    "rank": "",
+    "ccf": "N",
+    "subs": [
+      {
+        "y": 2016,
+        "n": 268
+      },
+      {
+        "y": 2017,
+        "n": 303
+      },
+      {
+        "y": 2018,
+        "n": 314
+      },
+      {
+        "y": 2019,
+        "n": 366
+      },
+      {
+        "y": 2020,
+        "n": 442
+      },
+      {
+        "y": 2021,
+        "n": 591
+      },
+      {
+        "y": 2022,
+        "n": 656
+      },
+      {
+        "y": 2023,
+        "n": 680
+      },
+      {
+        "y": 2024,
+        "n": 675
+      },
+      {
+        "y": 2025,
+        "n": 942
+      }
+    ],
+    "cites": 28.9,
+    "h": 605,
+    "oa": "https://openalex.org/S199944782",
+    "link": "https://dblp.org/db/journals/pami/index.html"
+  },
+  {
+    "title": "JMLR",
+    "name": "Journal of Machine Learning Research",
+    "issn": "1532-4435",
+    "dblp": "jmlr",
+    "area": "ai",
+    "pub": "JMLR",
+    "why": "long-form ML theory and methods, open access",
+    "rank": "",
+    "ccf": "N",
+    "subs": [
+      {
+        "y": 2016,
+        "n": 110
+      },
+      {
+        "y": 2017,
+        "n": 68
+      },
+      {
+        "y": 2018,
+        "n": 50
+      },
+      {
+        "y": 2019,
+        "n": 46
+      },
+      {
+        "y": 2020,
+        "n": 46
+      },
+      {
+        "y": 2021,
+        "n": 34
+      },
+      {
+        "y": 2022,
+        "n": 0
+      },
+      {
+        "y": 2023,
+        "n": 0
+      },
+      {
+        "y": 2024,
+        "n": 4
+      },
+      {
+        "y": 2025,
+        "n": 0
+      }
+    ],
+    "cites": 8.5,
+    "h": 225,
+    "oa": "https://openalex.org/S118988714",
+    "link": "https://dblp.org/db/journals/jmlr/index.html"
+  },
+  {
+    "title": "TMLR",
+    "name": "Transactions on Machine Learning Research",
+    "issn": "2835-8856",
+    "dblp": "tmlr",
+    "area": "ai",
+    "pub": "OpenReview",
+    "why": "rolling review, judged on correctness rather than novelty",
+    "rank": "",
+    "ccf": "N",
+    "subs": [
+      {
+        "y": 2016,
+        "n": 0
+      },
+      {
+        "y": 2017,
+        "n": 0
+      },
+      {
+        "y": 2018,
+        "n": 0
+      },
+      {
+        "y": 2019,
+        "n": 0
+      },
+      {
+        "y": 2020,
+        "n": 0
+      },
+      {
+        "y": 2021,
+        "n": 0
+      },
+      {
+        "y": 2022,
+        "n": 221
+      },
+      {
+        "y": 2023,
+        "n": 592
+      },
+      {
+        "y": 2024,
+        "n": 931
+      },
+      {
+        "y": 2025,
+        "n": 1407
+      }
+    ],
+    "cites": 17.1,
+    "h": 145,
+    "oa": "https://openalex.org/S4393919742",
+    "link": "https://dblp.org/db/journals/tmlr/index.html"
+  },
+  {
+    "title": "AIJ",
+    "name": "Artificial Intelligence",
+    "issn": "0004-3702",
+    "dblp": "ai",
+    "area": "ai",
+    "pub": "Elsevier",
+    "why": "the oldest general AI journal",
+    "rank": "",
+    "ccf": "N",
+    "subs": [
+      {
+        "y": 2016,
+        "n": 89
+      },
+      {
+        "y": 2017,
+        "n": 74
+      },
+      {
+        "y": 2018,
+        "n": 69
+      },
+      {
+        "y": 2019,
+        "n": 112
+      },
+      {
+        "y": 2020,
+        "n": 106
+      },
+      {
+        "y": 2021,
+        "n": 123
+      },
+      {
+        "y": 2022,
+        "n": 116
+      },
+      {
+        "y": 2023,
+        "n": 140
+      },
+      {
+        "y": 2024,
+        "n": 133
+      },
+      {
+        "y": 2025,
+        "n": 110
+      }
+    ],
+    "cites": 7.4,
+    "h": 320,
+    "oa": "https://openalex.org/S196139623",
+    "link": "https://dblp.org/db/journals/ai/index.html"
+  },
+  {
     "title": "JAIR",
     "name": "Journal of Artificial Intelligence Research",
     "issn": "1076-9757",
@@ -27745,7 +27688,7 @@ export const journals = [
     "pub": "AI Access Foundation",
     "why": "general AI, open access",
     "rank": "",
-    "ccf": "B",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -27789,9 +27732,123 @@ export const journals = [
       }
     ],
     "cites": 8.9,
-    "h": 195,
+    "h": 196,
     "oa": "https://openalex.org/S139930977",
     "link": "https://dblp.org/db/journals/jair/index.html"
+  },
+  {
+    "title": "IJCV",
+    "name": "International Journal of Computer Vision",
+    "issn": "0920-5691",
+    "dblp": "ijcv",
+    "area": "ai",
+    "pub": "Springer",
+    "why": "computer vision",
+    "rank": "",
+    "ccf": "N",
+    "subs": [
+      {
+        "y": 2016,
+        "n": 103
+      },
+      {
+        "y": 2017,
+        "n": 78
+      },
+      {
+        "y": 2018,
+        "n": 83
+      },
+      {
+        "y": 2019,
+        "n": 129
+      },
+      {
+        "y": 2020,
+        "n": 127
+      },
+      {
+        "y": 2021,
+        "n": 139
+      },
+      {
+        "y": 2022,
+        "n": 193
+      },
+      {
+        "y": 2023,
+        "n": 229
+      },
+      {
+        "y": 2024,
+        "n": 357
+      },
+      {
+        "y": 2025,
+        "n": 285
+      }
+    ],
+    "cites": 18.2,
+    "h": 315,
+    "oa": "https://openalex.org/S25538012",
+    "link": "https://dblp.org/db/journals/ijcv/index.html"
+  },
+  {
+    "title": "TKDE",
+    "name": "IEEE Transactions on Knowledge and Data Engineering",
+    "issn": "1041-4347",
+    "dblp": "tkde",
+    "area": "ai",
+    "pub": "IEEE",
+    "why": "data mining and databases",
+    "rank": "",
+    "ccf": "N",
+    "subs": [
+      {
+        "y": 2016,
+        "n": 220
+      },
+      {
+        "y": 2017,
+        "n": 238
+      },
+      {
+        "y": 2018,
+        "n": 290
+      },
+      {
+        "y": 2019,
+        "n": 370
+      },
+      {
+        "y": 2020,
+        "n": 403
+      },
+      {
+        "y": 2021,
+        "n": 398
+      },
+      {
+        "y": 2022,
+        "n": 431
+      },
+      {
+        "y": 2023,
+        "n": 465
+      },
+      {
+        "y": 2024,
+        "n": 502
+      },
+      {
+        "y": 2025,
+        "n": 509
+      }
+    ],
+    "cites": 15.5,
+    "h": 297,
+    "oa": "https://openalex.org/S30698027",
+    "link": "https://dblp.org/db/journals/tkde/index.html"
   },
   {
     "title": "TKDD",
@@ -27802,7 +27859,7 @@ export const journals = [
     "pub": "ACM",
     "why": "data mining, the SIGKDD journal",
     "rank": "",
-    "ccf": "B",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -27859,7 +27916,7 @@ export const journals = [
     "pub": "Springer",
     "why": "data mining, with an ECML PKDD journal track",
     "rank": "",
-    "ccf": "B",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -27902,7 +27959,7 @@ export const journals = [
         "n": 94
       }
     ],
-    "cites": 9.7,
+    "cites": 9.8,
     "h": 157,
     "oa": "https://openalex.org/S121920818",
     "link": "https://dblp.org/db/journals/datamine/index.html"
@@ -27916,7 +27973,7 @@ export const journals = [
     "pub": "IEEE",
     "why": "neural networks, high volume",
     "rank": "",
-    "ccf": "B",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -27973,7 +28030,7 @@ export const journals = [
     "pub": "ACL",
     "why": "NLP, papers presented at ACL conferences",
     "rank": "",
-    "ccf": "B",
+    "ccf": "N",
     "subs": [
       {
         "y": 2016,
@@ -28020,62 +28077,5 @@ export const journals = [
     "h": 162,
     "oa": "https://openalex.org/S2729999759",
     "link": "https://dblp.org/db/journals/tacl/index.html"
-  },
-  {
-    "title": "TMLR",
-    "name": "Transactions on Machine Learning Research",
-    "issn": "2835-8856",
-    "dblp": "tmlr",
-    "area": "ai",
-    "pub": "OpenReview",
-    "why": "rolling review, judged on correctness rather than novelty",
-    "rank": "",
-    "ccf": "N",
-    "subs": [
-      {
-        "y": 2016,
-        "n": 0
-      },
-      {
-        "y": 2017,
-        "n": 0
-      },
-      {
-        "y": 2018,
-        "n": 0
-      },
-      {
-        "y": 2019,
-        "n": 0
-      },
-      {
-        "y": 2020,
-        "n": 0
-      },
-      {
-        "y": 2021,
-        "n": 0
-      },
-      {
-        "y": 2022,
-        "n": 222
-      },
-      {
-        "y": 2023,
-        "n": 591
-      },
-      {
-        "y": 2024,
-        "n": 931
-      },
-      {
-        "y": 2025,
-        "n": 1407
-      }
-    ],
-    "cites": 17.1,
-    "h": 145,
-    "oa": "https://openalex.org/S4393919742",
-    "link": "https://dblp.org/db/journals/tmlr/index.html"
   }
 ];
