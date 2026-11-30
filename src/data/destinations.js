@@ -3,7 +3,7 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-11-29.
+// Built 2026-11-30.
 export const destinations = {
  "items": [
   {
@@ -6990,6 +6990,38 @@ export const destinations = {
    "lon": -77.4343
   },
   {
+   "title": "SAT",
+   "desc": "International Conference on Theory and Applications of Satisfiability Testing",
+   "year": 2027,
+   "place": "Barcelona, Spain",
+   "date": "July 5-9, 2027",
+   "city": "Barcelona",
+   "country": "Spain",
+   "dest": "Spain & Portugal",
+   "icon": "sun",
+   "ccf": "B",
+   "core": "A",
+   "sub": "CT",
+   "deadline": "2027-02-22",
+   "open": true,
+   "link": "https://satisfiability.org/SAT27/",
+   "q": "barcelona, spain barcelona spain ",
+   "field": "Theory & logic",
+   "group": "computing",
+   "honors": [
+    {
+     "t": "CCF B",
+     "k": "ccf-b"
+    },
+    {
+     "t": "CORE A",
+     "k": "core-a"
+    }
+   ],
+   "lat": 41.3826,
+   "lon": 2.1771
+  },
+  {
    "title": "SBL",
    "desc": "Society of Biblical Literature Annual Meeting",
    "year": 2027,
@@ -7056,7 +7088,7 @@ export const destinations = {
    "ccf": "B",
    "core": "B",
    "sub": "NW",
-   "deadline": "2026-11-30",
+   "deadline": "2026-12-22",
    "open": true,
    "link": "https://secon2027.ieee-secon.org/",
    "q": "lisbon, portugal lisbon portugal ",
@@ -8368,7 +8400,7 @@ export const destinations = {
   {
    "name": "Spain & Portugal",
    "icon": "sun",
-   "n": 9
+   "n": 10
   },
   {
    "name": "Netherlands",
