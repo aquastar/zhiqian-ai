@@ -1727,7 +1727,7 @@ export const trends = {
    "built": "2026-10-20"
   },
   "opt": {
-   "total": 1095,
+   "total": 1040,
    "journals": 5,
    "confs": [],
    "missing": [],
@@ -1735,41 +1735,41 @@ export const trends = {
     {
      "label": "non-convex optimization",
      "id": "nonconvex-optimization",
-     "n": 40,
+     "n": 38,
      "share": 3.7,
-     "growth": 37,
+     "growth": 21,
      "papers": 10
     },
     {
      "label": "combinatorial optimization",
      "id": "combinatorial-optimization",
-     "n": 33,
-     "share": 3.0,
-     "growth": 52,
+     "n": 36,
+     "share": 3.5,
+     "growth": 94,
      "papers": 10
     },
     {
      "label": "approximation algorithms",
      "id": "approximation-algorithms",
-     "n": 21,
-     "share": 1.9,
-     "growth": -12,
+     "n": 19,
+     "share": 1.8,
+     "growth": -22,
      "papers": 10
     },
     {
      "label": "first-order methods",
      "id": "first-order-methods",
      "n": 19,
-     "share": 1.7,
-     "growth": 76,
+     "share": 1.8,
+     "growth": 64,
      "papers": 10
     },
     {
-     "label": "stochastic optimization",
-     "id": "stochastic-optimization",
-     "n": 18,
+     "label": "exact algorithms",
+     "id": "exact-algorithms",
+     "n": 17,
      "share": 1.6,
-     "growth": 85,
+     "growth": 109,
      "papers": 10
     },
     {
@@ -1777,23 +1777,7 @@ export const trends = {
      "id": "dynamic-pricing",
      "n": 16,
      "share": 1.5,
-     "growth": 34,
-     "papers": 10
-    },
-    {
-     "label": "exact algorithms",
-     "id": "exact-algorithms",
-     "n": 16,
-     "share": 1.5,
-     "growth": 111,
-     "papers": 10
-    },
-    {
-     "label": "information asymmetry",
-     "id": "information-asymmetry",
-     "n": 16,
-     "share": 1.5,
-     "growth": 23,
+     "growth": 38,
      "papers": 10
     },
     {
@@ -1801,7 +1785,15 @@ export const trends = {
      "id": "robust-optimization",
      "n": 16,
      "share": 1.5,
-     "growth": -18,
+     "growth": -24,
+     "papers": 10
+    },
+    {
+     "label": "stochastic optimization",
+     "id": "stochastic-optimization",
+     "n": 16,
+     "share": 1.5,
+     "growth": 53,
      "papers": 10
     },
     {
@@ -1809,15 +1801,7 @@ export const trends = {
      "id": "computational-complexity",
      "n": 15,
      "share": 1.4,
-     "growth": 54,
-     "papers": 10
-    },
-    {
-     "label": "distributionally robust optimization",
-     "id": "distributionally-robust-optimization",
-     "n": 15,
-     "share": 1.4,
-     "growth": -27,
+     "growth": 43,
      "papers": 10
     },
     {
@@ -1825,15 +1809,23 @@ export const trends = {
      "id": "column-generation",
      "n": 14,
      "share": 1.3,
-     "growth": 116,
+     "growth": 141,
      "papers": 10
     },
     {
-     "label": "semidefinite programming",
-     "id": "semidefinite-programming",
+     "label": "distributionally robust optimization",
+     "id": "distributionally-robust-optimization",
      "n": 14,
      "share": 1.3,
-     "growth": -24,
+     "growth": -29,
+     "papers": 10
+    },
+    {
+     "label": "nonsmooth optimization",
+     "id": "nonsmooth-optimization",
+     "n": 14,
+     "share": 1.3,
+     "growth": -7,
      "papers": 10
     },
     {
@@ -1841,14 +1833,6 @@ export const trends = {
      "id": "vehicle-routing-problem",
      "n": 14,
      "share": 1.3,
-     "growth": 8,
-     "papers": 10
-    },
-    {
-     "label": "mixed-integer linear programming",
-     "id": "mixed-integer-linear-programming",
-     "n": 13,
-     "share": 1.2,
      "growth": 20,
      "papers": 10
     },
@@ -1857,43 +1841,59 @@ export const trends = {
      "id": "mixed-integer-programming",
      "n": 13,
      "share": 1.2,
-     "growth": -29,
+     "growth": -25,
      "papers": 10
     },
     {
-     "label": "nonsmooth optimization",
-     "id": "nonsmooth-optimization",
+     "label": "semidefinite programming",
+     "id": "semidefinite-programming",
      "n": 13,
      "share": 1.2,
-     "growth": -8,
+     "growth": -34,
      "papers": 10
     },
     {
      "label": "branch and bound",
      "id": "branch-and-bound",
      "n": 12,
-     "share": 1.1,
-     "growth": 11,
+     "share": 1.2,
+     "growth": 3,
      "papers": 10
     },
     {
-     "label": "facility location",
-     "id": "facility-location",
+     "label": "mixed-integer linear programming",
+     "id": "mixed-integer-linear-programming",
      "n": 12,
-     "share": 1.1,
-     "growth": 23,
+     "share": 1.2,
+     "growth": 3,
      "papers": 10
     },
     {
      "label": "online algorithms",
      "id": "online-algorithms",
      "n": 12,
+     "share": 1.2,
+     "growth": 416,
+     "papers": 10
+    },
+    {
+     "label": "facility location",
+     "id": "facility-location",
+     "n": 11,
      "share": 1.1,
-     "growth": 455,
+     "growth": 5,
+     "papers": 10
+    },
+    {
+     "label": "global convergence",
+     "id": "global-convergence",
+     "n": 11,
+     "share": 1.1,
+     "growth": -41,
      "papers": 10
     }
    ],
-   "built": "2026-10-20"
+   "built": "2026-11-30"
   },
   "amath": {
    "total": 1124,
