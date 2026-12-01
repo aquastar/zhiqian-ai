@@ -6,7 +6,7 @@
     "opportunities": 20,
     "early_signals": 0,
     "registry": 335,
-    "watchlist": 276
+    "watchlist": 279
   },
   "opportunities": [
     {
@@ -6602,7 +6602,7 @@
       "source_tier": "L1",
       "logo_domain": "openai.com",
       "logo": "/funding/logos/openai.com.svg",
-      "logo_px": 10000,
+      "logo_px": 9999,
       "category": "Industry",
       "fit": [],
       "comp_score": 3,
@@ -6787,7 +6787,7 @@
       "pages": "unverified",
       "logo_domain": "news.hearingtracker.com",
       "logo": "/funding/logos/news.hearingtracker.com.svg",
-      "logo_px": 10000,
+      "logo_px": 9999,
       "category": "Industry",
       "fit": [],
       "comp_score": 4,
@@ -9366,6 +9366,33 @@
       "typical_cycle": "Rolling",
       "access": "open",
       "why_niche_or_notes": "Cloud credits for faculty, not capped, review 90 to 120 days"
+    },
+    {
+      "funder": "Kim & Glen Campbell Foundation",
+      "category": "health_accessibility",
+      "opportunities_url": "https://kim-glen-campbell-foundation.squarespace.com/grants-projects",
+      "url_verified": "Y",
+      "typical_cycle": "Irregular",
+      "access": "unknown",
+      "why_niche_or_notes": "Music as medicine for dementia. 2024 note says it is moving into a Kim and Glen Campbell Fund under Abe Garden. Psyche Loui (Northeastern, BROAD, full) lists it"
+    },
+    {
+      "funder": "Edward Mallinckrodt Jr. Foundation",
+      "category": "foundation_general",
+      "opportunities_url": "https://www.mallinckrodtfoundation.org",
+      "url_verified": "N",
+      "typical_cycle": "Annual, internal deadline in spring and due around Jul 1",
+      "access": "limited_submission",
+      "why_niche_or_notes": "75k total per year for 3 years reported, basic biomedical research, tenure track years 1 to 4 with MD or PhD, one nominee per institution. Allison Lopatkin (UR, ENG, assoc) lists it"
+    },
+    {
+      "funder": "Gordon and Betty Moore Foundation",
+      "category": "foundation_general",
+      "opportunities_url": "https://www.moore.org/",
+      "url_verified": "Y",
+      "typical_cycle": "Unknown",
+      "access": "unknown",
+      "why_niche_or_notes": "Past Data-Driven Discovery Investigator competition was open to US researchers but no current call found. Douglas Kelley (UR, ENG, full) lists it"
     }
   ]
 }
