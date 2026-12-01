@@ -125,24 +125,43 @@ const externalGrants = [
     link: '',
   },
   {
-    agency: 'Google', logo: '/icons/google_cloud.svg',
-    title: 'Google Cloud Research Credits',
-    awardNo: '', period: '11/2024–11/2026', amount: '$5,000', role: 'Sole PI',
-    desc: 'Cloud compute credits for research.',
-    link: '',
-  },
-  {
     agency: 'CRA', logo: '/icons/cra.svg',
     title: 'CRA REU',
     awardNo: '', period: '05/2026–08/2026', amount: '$10,000', role: 'Sole PI',
     desc: 'CRA-sponsored undergraduate research experience.',
     link: '',
   },
+];
+
+// In-kind awards: computing resources (GPU, TPU, cloud credits), listed apart
+// from external funding, the same as the "In-Kind Awards" block in the CV.
+const inKindAwards = [
+  {
+    agency: 'Google', logo: '/icons/google_cloud.svg',
+    title: 'TPU Research Cloud (TRC), Cloud TPU access',
+    awardNo: '', period: '2026, 6 months', amount: '6 months of Cloud TPU', role: 'Sole PI',
+    desc: 'Free Cloud TPU access through the TPU Research Cloud program.',
+    link: '',
+  },
+  {
+    agency: 'NSF ACCESS', logo: '/icons/nsf.svg',
+    title: 'ACCESS Discover allocation: Graph Dynamics, Geometry and Algebra of Operations on Large Language Models',
+    awardNo: 'CIS262555', period: '11/2026–11/2027', amount: '750,000 ACCESS Credits', role: 'Sole PI',
+    desc: 'Purdue Anvil: 4,000 GPU hours on H100 and A100 plus 60,000 CPU SUs, estimated value $3,179.60.',
+    link: '',
+  },
   {
     agency: 'NAIRR', logo: '/icons/nairr.svg',
-    title: 'NAIRR Start-up Project',
+    title: 'NAIRR Pilot Start-up Project',
     awardNo: '', period: '02/2026–05/2026', amount: '2,000 GPU Hours', role: 'Sole PI',
     desc: 'NAIRR pilot allocation for GPU-based research.',
+    link: '',
+  },
+  {
+    agency: 'Google', logo: '/icons/google_cloud.svg',
+    title: 'Google Cloud Research Credits',
+    awardNo: '', period: '11/2024–11/2026', amount: '$5,000', role: 'Sole PI',
+    desc: 'Cloud compute credits for research.',
     link: '',
   },
 ];
@@ -177,7 +196,7 @@ const internalSupport = [
     link: '',
   },
 ];
-// Research grants first, then the small awards and compute credits, so the
+// Research grants first, then the small awards, so the
 // table leads with what funds the work. Small means under $20,000 or not cash.
 const cash = (g) => Number(String(g.amount).replace(/[^0-9.]/g, '')) || 0;
 const isSmall = (g) => !String(g.amount).startsWith('$') || cash(g) < 20000;
@@ -420,7 +439,7 @@ const service = [
 
     <section class="section" id="funding">
       <h2>Grants</h2>
-      <p class="section-lead">Research grants first, then smaller awards and compute credits. Rows with a link open the award record.</p>
+      <p class="section-lead">Research grants first, then smaller awards, then in-kind awards of computing resources. Rows with a link open the award record.</p>
       <h4 class="aw-group">Research grants</h4>
       <div class="awards">
           {majorGrants.map((g) => {
@@ -436,7 +455,7 @@ const service = [
             );
           })}
         </div>
-      <h4 class="aw-group">Smaller awards and compute</h4>
+      <h4 class="aw-group">Smaller awards</h4>
       <div class="awards">
           {smallAwards.map((g) => {
             const RowTag = g.link && g.link !== '#' ? 'a' : 'div';
@@ -451,7 +470,22 @@ const service = [
             );
           })}
         </div>
-      <details class="internal">
+      <h4 class="aw-group">In-kind awards (computing resources)</h4>
+      <div class="awards">
+          {inKindAwards.map((g) => {
+            const RowTag = g.link && g.link !== '#' ? 'a' : 'div';
+            return (
+              <RowTag class="award" href={g.link && g.link !== '#' ? g.link : undefined} target={g.link && g.link !== '#' ? '_blank' : undefined} rel={g.link && g.link !== '#' ? 'noopener' : undefined}>
+                <span class="aw-agency">{g.agency}</span>
+                <span class="aw-title">{g.title}{g.awardNo && <span class="aw-no"> {g.awardNo}</span>}</span>
+                <span class="aw-role">{g.role}</span>
+                <span class="aw-period">{g.period}</span>
+                <span class="aw-amount">{g.amount}</span>
+              </RowTag>
+            );
+          })}
+        </div>
+            <details class="internal">
         <summary>Internal support at Mississippi State ({internalSupport.length})</summary>
         <div class="awards">
           {internalSupport.map((g) => {
