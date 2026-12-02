@@ -3421,7 +3421,7 @@ export const trends = {
    "built": "2026-11-27"
   },
   "physics": {
-   "total": 4069,
+   "total": 3794,
    "journals": 6,
    "confs": [],
    "missing": [],
@@ -3429,165 +3429,165 @@ export const trends = {
     {
      "label": "spin-orbit coupling",
      "id": "spin-orbit-coupling",
-     "n": 75,
+     "n": 68,
      "share": 1.8,
-     "growth": 64,
+     "growth": 60,
      "papers": 10
     },
     {
      "label": "quantum simulation",
      "id": "quantum-simulation",
-     "n": 56,
+     "n": 55,
      "share": 1.4,
-     "growth": -15,
+     "growth": -8,
      "papers": 10
     },
     {
      "label": "spintronics",
      "id": "spintronics",
-     "n": 56,
-     "share": 1.4,
-     "growth": 96,
+     "n": 50,
+     "share": 1.3,
+     "growth": 121,
      "papers": 10
     },
     {
      "label": "active matter",
      "id": "active-matter",
-     "n": 51,
-     "share": 1.3,
-     "growth": -9,
-     "papers": 10
-    },
-    {
-     "label": "open quantum systems",
-     "id": "open-quantum-systems",
-     "n": 49,
-     "share": 1.2,
-     "growth": -2,
-     "papers": 10
-    },
-    {
-     "label": "time-reversal symmetry breaking",
-     "id": "time-reversal-symmetry-breaking",
-     "n": 49,
-     "share": 1.2,
-     "growth": 14,
-     "papers": 10
-    },
-    {
-     "label": "quantum error correction",
-     "id": "quantum-error-correction",
      "n": 47,
      "share": 1.2,
-     "growth": 106,
+     "growth": -9,
      "papers": 10
     },
     {
      "label": "quantum many-body systems",
      "id": "quantum-many-body-systems",
-     "n": 45,
-     "share": 1.1,
-     "growth": 85,
+     "n": 46,
+     "share": 1.2,
+     "growth": 92,
      "papers": 10
     },
     {
-     "label": "Berry curvature",
-     "id": "berry-curvature",
-     "n": 43,
-     "share": 1.1,
-     "growth": 115,
+     "label": "time-reversal symmetry breaking",
+     "id": "time-reversal-symmetry-breaking",
+     "n": 46,
+     "share": 1.2,
+     "growth": 15,
      "papers": 10
     },
     {
-     "label": "strongly correlated electrons",
-     "id": "strongly-correlated-electron-systems",
+     "label": "open quantum systems",
+     "id": "open-quantum-systems",
+     "n": 44,
+     "share": 1.2,
+     "growth": -6,
+     "papers": 10
+    },
+    {
+     "label": "quantum error correction",
+     "id": "quantum-error-correction",
      "n": 43,
      "share": 1.1,
-     "growth": 58,
+     "growth": 102,
      "papers": 10
     },
     {
      "label": "electron-phonon coupling",
      "id": "electron-phonon-coupling",
-     "n": 42,
-     "share": 1.0,
-     "growth": 40,
+     "n": 41,
+     "share": 1.1,
+     "growth": 47,
+     "papers": 10
+    },
+    {
+     "label": "strongly correlated electrons",
+     "id": "strongly-correlated-electron-systems",
+     "n": 41,
+     "share": 1.1,
+     "growth": 62,
      "papers": 10
     },
     {
      "label": "phase diagram",
      "id": "phase-diagram",
-     "n": 42,
-     "share": 1.0,
-     "growth": 1,
-     "papers": 10
-    },
-    {
-     "label": "phase transitions",
-     "id": "phase-transitions",
-     "n": 41,
-     "share": 1.0,
-     "growth": -16,
-     "papers": 10
-    },
-    {
-     "label": "transition metal dichalcogenides",
-     "id": "transition-metal-dichalcogenides",
      "n": 40,
+     "share": 1.1,
+     "growth": 4,
+     "papers": 10
+    },
+    {
+     "label": "Berry curvature",
+     "id": "berry-curvature",
+     "n": 38,
      "share": 1.0,
-     "growth": 22,
+     "growth": 90,
      "papers": 10
     },
     {
      "label": "energy dissipation",
      "id": "energy-dissipation",
-     "n": 39,
+     "n": 37,
      "share": 1.0,
-     "growth": 36,
+     "growth": 32,
      "papers": 10
     },
     {
-     "label": "decoherence",
-     "id": "decoherence",
+     "label": "phase transitions",
+     "id": "phase-transitions",
      "n": 37,
-     "share": 0.9,
-     "growth": 13,
+     "share": 1.0,
+     "growth": -16,
      "papers": 10
     },
     {
      "label": "heavy-ion collisions",
      "id": "heavy-ion-collisions",
-     "n": 37,
+     "n": 36,
      "share": 0.9,
-     "growth": 44,
+     "growth": 42,
+     "papers": 10
+    },
+    {
+     "label": "decoherence",
+     "id": "decoherence",
+     "n": 34,
+     "share": 0.9,
+     "growth": 11,
+     "papers": 10
+    },
+    {
+     "label": "quantum metrology",
+     "id": "quantum-metrology",
+     "n": 34,
+     "share": 0.9,
+     "growth": -9,
+     "papers": 10
+    },
+    {
+     "label": "topological defects",
+     "id": "topological-defects",
+     "n": 34,
+     "share": 0.9,
+     "growth": -9,
+     "papers": 10
+    },
+    {
+     "label": "transition metal dichalcogenides",
+     "id": "transition-metal-dichalcogenides",
+     "n": 34,
+     "share": 0.9,
+     "growth": 16,
      "papers": 10
     },
     {
      "label": "charge density wave",
      "id": "charge-density-wave",
-     "n": 36,
+     "n": 33,
      "share": 0.9,
-     "growth": -7,
-     "papers": 10
-    },
-    {
-     "label": "quantum memory",
-     "id": "quantum-memory",
-     "n": 36,
-     "share": 0.9,
-     "growth": 80,
-     "papers": 10
-    },
-    {
-     "label": "flat bands",
-     "id": "flat-bands",
-     "n": 35,
-     "share": 0.9,
-     "growth": -2,
+     "growth": -5,
      "papers": 10
     }
    ],
-   "built": "2026-10-20"
+   "built": "2026-12-02"
   },
   "quantum": {
    "total": 3952,
