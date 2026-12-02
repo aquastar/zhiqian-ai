@@ -3,7 +3,7 @@
 // CORE ranks are cross-checked against the official CORE2023 export from
 // portal.core.edu.au. Acceptance rates and submission counts come from
 // github.com/Xovee/cs-conf-stats (main track only).
-// Built 2026-11-30.
+// Built 2026-12-02.
 export const ranked = [
   {
     "title": "SIGSPATIAL",
@@ -17718,7 +17718,7 @@ export const notable = [
     "proceedings": "none",
     "lastDeadline": "2026-12-01",
     "period": 1,
-    "note": "The flagship conference of the Network Science Society and the closest society meeting to graph machine learning. One page abstracts. Hosted by TU Dresden, with satellites and the school on 17 and 18 May, whose own proposals closed on 15 November 2026. The date shown is the abstract deadline.",
+    "note": "The flagship conference of the Network Science Society and the closest society meeting to graph machine learning. One page abstracts. Hosted by TU Dresden, with satellites and the school on 17 and 18 May, whose own proposals closed on 15 November 2026. The date shown is the abstract deadline. The meeting shown is the next one to attend, which is a cycle ahead of the estimated deadline beside it.",
     "field": "network science",
     "kind": "flagship, yearly",
     "why": "the closest society meeting to graph ML",
@@ -17744,9 +17744,9 @@ export const notable = [
     "csr": "",
     "edition": "",
     "sub": "",
-    "estimated": false,
-    "estFrom": "",
-    "nextDeadline": "2026-12-01",
+    "estimated": true,
+    "estFrom": "2026-12-01",
+    "nextDeadline": "2027-12-01",
     "nextYear": null,
     "notable": true,
     "cc": "de",
@@ -18268,7 +18268,7 @@ export const notable = [
     "field": "psychology",
     "kind": "flagship, yearly",
     "why": "the research side of psychology, broadly",
-    "note": "The main convention of the research wing of psychology, as distinct from the clinically oriented APA. Submissions are abstracts for posters and symposia, nothing archival. The date shown is the submission deadline, 5pm Eastern.",
+    "note": "The main convention of the research wing of psychology, as distinct from the clinically oriented APA. Submissions are abstracts for posters and symposia, nothing archival. The date shown is the submission deadline, 5pm Eastern. The meeting shown is the next one to attend, which is a cycle ahead of the estimated deadline beside it.",
     "link": "https://www.psychologicalscience.org/conventions/2027-aps-annual-convention",
     "frank": "",
     "equivalent": null,
@@ -18289,9 +18289,9 @@ export const notable = [
     "csr": "",
     "edition": "",
     "sub": "",
-    "estimated": false,
-    "estFrom": "",
-    "nextDeadline": "2026-12-01",
+    "estimated": true,
+    "estFrom": "2026-12-01",
+    "nextDeadline": "2027-12-01",
     "nextYear": null,
     "notable": true,
     "cc": "us",
@@ -19386,7 +19386,7 @@ export const journals = [
       }
     ],
     "cites": 7.2,
-    "h": 49,
+    "h": 50,
     "oa": "https://openalex.org/S4210174050",
     "link": "https://dblp.org/db/journals/tissec/index.html"
   },
@@ -19443,7 +19443,7 @@ export const journals = [
       }
     ],
     "cites": 13.1,
-    "h": 206,
+    "h": 207,
     "oa": "https://openalex.org/S12529635",
     "link": "https://dblp.org/db/journals/compsec/index.html"
   },
@@ -19785,7 +19785,7 @@ export const journals = [
       }
     ],
     "cites": 10.8,
-    "h": 138,
+    "h": 139,
     "oa": "https://openalex.org/S4210169297",
     "link": "https://dblp.org/db/journals/taslp/index.html"
   },
@@ -20005,7 +20005,7 @@ export const journals = [
       }
     ],
     "cites": 5.6,
-    "h": 200,
+    "h": 201,
     "oa": "https://openalex.org/S39841227",
     "link": ""
   },
@@ -20746,7 +20746,7 @@ export const journals = [
       }
     ],
     "cites": 2.6,
-    "h": 142,
+    "h": 143,
     "oa": "https://openalex.org/S158842918",
     "link": ""
   },
@@ -21157,7 +21157,7 @@ export const journals = [
       }
     ],
     "cites": 2.5,
-    "h": 50,
+    "h": 51,
     "oa": "https://openalex.org/S2531583244",
     "link": "https://dblp.org/db/journals/compnet/index.html"
   },
@@ -21613,7 +21613,7 @@ export const journals = [
       }
     ],
     "cites": 4.9,
-    "h": 268,
+    "h": 269,
     "oa": "https://openalex.org/S193920097",
     "link": "https://dblp.org/db/journals/mp/index.html"
   },
@@ -21669,7 +21669,7 @@ export const journals = [
         "n": 100
       }
     ],
-    "cites": 6.0,
+    "cites": 6.1,
     "h": 210,
     "oa": "https://openalex.org/S928796702",
     "link": "https://dblp.org/db/journals/siamjo/index.html"
@@ -21784,7 +21784,7 @@ export const journals = [
       }
     ],
     "cites": 9.6,
-    "h": 532,
+    "h": 533,
     "oa": "https://openalex.org/S33323087",
     "link": "https://dblp.org/db/journals/mansci/index.html"
   },
@@ -22068,7 +22068,7 @@ export const journals = [
         "n": 745
       }
     ],
-    "cites": 5.0,
+    "cites": 5.1,
     "h": 456,
     "oa": "https://openalex.org/S148709879",
     "link": "https://dblp.org/db/journals/jcphy/index.html"
@@ -22460,15 +22460,15 @@ export const journals = [
       },
       {
         "y": 2024,
-        "n": 20680
+        "n": 20679
       },
       {
         "y": 2025,
-        "n": 18035
+        "n": 18033
       }
     ],
     "cites": 6.7,
-    "h": 332,
+    "h": 333,
     "oa": "https://openalex.org/S1336409049",
     "link": ""
   },
@@ -22525,7 +22525,7 @@ export const journals = [
       }
     ],
     "cites": 8.4,
-    "h": 538,
+    "h": 539,
     "oa": "https://openalex.org/S35223124",
     "link": ""
   },
@@ -22582,7 +22582,7 @@ export const journals = [
       }
     ],
     "cites": 6.7,
-    "h": 473,
+    "h": 474,
     "oa": "https://openalex.org/S58854535",
     "link": ""
   },
@@ -22981,7 +22981,7 @@ export const journals = [
       }
     ],
     "cites": 11.4,
-    "h": 251,
+    "h": 252,
     "oa": "https://openalex.org/S28482811",
     "link": ""
   },
@@ -23037,7 +23037,7 @@ export const journals = [
         "n": 319
       }
     ],
-    "cites": 5.6,
+    "cites": 5.7,
     "h": 195,
     "oa": "https://openalex.org/S123151105",
     "link": ""
@@ -23379,8 +23379,8 @@ export const journals = [
         "n": 420
       }
     ],
-    "cites": 21.9,
-    "h": 248,
+    "cites": 22.0,
+    "h": 249,
     "oa": "https://openalex.org/S116571295",
     "link": "https://dblp.org/db/journals/mia/index.html"
   },
@@ -23437,7 +23437,7 @@ export const journals = [
       }
     ],
     "cites": 14.3,
-    "h": 349,
+    "h": 350,
     "oa": "https://openalex.org/S58069681",
     "link": "https://dblp.org/db/journals/tmi/index.html"
   },
@@ -23665,7 +23665,7 @@ export const journals = [
       }
     ],
     "cites": 3.4,
-    "h": 80,
+    "h": 81,
     "oa": "https://openalex.org/S24717195",
     "link": ""
   },
@@ -23950,7 +23950,7 @@ export const journals = [
       }
     ],
     "cites": 24.4,
-    "h": 677,
+    "h": 678,
     "oa": "https://openalex.org/S103895331",
     "link": ""
   },
@@ -24166,7 +24166,7 @@ export const journals = [
       }
     ],
     "cites": 7.2,
-    "h": 498,
+    "h": 499,
     "oa": "https://openalex.org/S66104727",
     "link": ""
   },
@@ -24223,7 +24223,7 @@ export const journals = [
       }
     ],
     "cites": 9.6,
-    "h": 398,
+    "h": 399,
     "oa": "https://openalex.org/S201921491",
     "link": ""
   },
@@ -24846,7 +24846,7 @@ export const journals = [
       }
     ],
     "cites": 18.0,
-    "h": 132,
+    "h": 133,
     "oa": "https://openalex.org/S4210195673",
     "link": ""
   },
@@ -25188,7 +25188,7 @@ export const journals = [
       }
     ],
     "cites": 11.7,
-    "h": 1078,
+    "h": 1079,
     "oa": "https://openalex.org/S24807848",
     "link": ""
   },
@@ -25302,7 +25302,7 @@ export const journals = [
       }
     ],
     "cites": 21.0,
-    "h": 272,
+    "h": 273,
     "oa": "https://openalex.org/S137042341",
     "link": ""
   },
@@ -25359,7 +25359,7 @@ export const journals = [
       }
     ],
     "cites": 59.5,
-    "h": 655,
+    "h": 656,
     "oa": "https://openalex.org/S73260565",
     "link": ""
   },
@@ -25448,7 +25448,7 @@ export const journals = [
       }
     ],
     "cites": 12.0,
-    "h": 370,
+    "h": 371,
     "oa": "https://openalex.org/S45918994",
     "link": ""
   },
@@ -25562,7 +25562,7 @@ export const journals = [
       }
     ],
     "cites": 9.6,
-    "h": 295,
+    "h": 296,
     "oa": "https://openalex.org/S98347115",
     "link": ""
   },
@@ -25847,7 +25847,7 @@ export const journals = [
       }
     ],
     "cites": 8.3,
-    "h": 236,
+    "h": 237,
     "oa": "https://openalex.org/S84775595",
     "link": "https://dblp.org/db/journals/tvcg/index.html"
   },
@@ -26531,7 +26531,7 @@ export const journals = [
       }
     ],
     "cites": 8.8,
-    "h": 105,
+    "h": 106,
     "oa": "https://openalex.org/S23735784",
     "link": ""
   },
@@ -27614,11 +27614,11 @@ export const journals = [
       },
       {
         "y": 2025,
-        "n": 1421
+        "n": 1422
       }
     ],
     "cites": 17.2,
-    "h": 147,
+    "h": 148,
     "oa": "https://openalex.org/S4393919742",
     "link": "https://dblp.org/db/journals/tmlr/index.html"
   },

@@ -3,41 +3,9 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-11-30.
+// Built 2026-12-02.
 export const destinations = {
  "items": [
-  {
-   "title": "ACM MM",
-   "desc": "ACM International Conference on Multimedia",
-   "year": 2026,
-   "place": "Rio de Janeiro, Brazil",
-   "date": "November 11-14, 2026",
-   "city": "Rio de Janeiro",
-   "country": "Brazil",
-   "dest": "South America",
-   "icon": "mountain-sun",
-   "ccf": "A",
-   "core": "A*",
-   "sub": "CG",
-   "deadline": "2026-04-01",
-   "open": false,
-   "link": "https://2026.acmmm.org/",
-   "q": "rio de janeiro, brazil rio de janeiro brazil ",
-   "field": "Graphics & multimedia",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "CCF A",
-     "k": "ccf-a"
-    },
-    {
-     "t": "CORE A*",
-     "k": "core-as"
-    }
-   ],
-   "lat": -22.911,
-   "lon": -43.2094
-  },
   {
    "title": "ACM SIGGRAPH ASIA",
    "desc": "ACM SIGGRAPH Annual Conference in Asia",
@@ -148,61 +116,6 @@ export const destinations = {
    "lon": 151.2083
   },
   {
-   "title": "AJCAI",
-   "honor": "Australasia's main AI conference",
-   "desc": "Australasian Joint Conference on Artificial Intelligence",
-   "year": 2026,
-   "place": "Auckland, New Zealand",
-   "date": "November 27-30, 2026",
-   "deadline": "",
-   "open": false,
-   "link": "https://ajcai26.org/",
-   "city": "Auckland",
-   "country": "New Zealand",
-   "dest": "Australia & NZ",
-   "icon": "kiwi-bird",
-   "q": "auckland, new zealand auckland new zealand ",
-   "ccf": "N",
-   "core": "N",
-   "field": "AI · ML · Data Mining",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "Australasia's main AI conference",
-     "k": "field"
-    }
-   ],
-   "lat": -36.8521,
-   "lon": 174.7632
-  },
-  {
-   "title": "APS DFD",
-   "desc": "APS Division of Fluid Dynamics Annual Meeting",
-   "year": 2026,
-   "place": "Orlando, Florida, USA",
-   "date": "November 22-24, 2026",
-   "city": "Orlando",
-   "country": "United States",
-   "dest": "Orlando",
-   "icon": "rocket",
-   "ccf": "N",
-   "core": "N",
-   "deadline": "",
-   "open": false,
-   "link": "https://dfd-meeting.aps.org/",
-   "q": "orlando, florida, usa orlando united states ",
-   "field": "Physics",
-   "group": "science",
-   "honors": [
-    {
-     "t": "fluid dynamics flagship",
-     "k": "field"
-    }
-   ],
-   "lat": 28.5421,
-   "lon": -81.379
-  },
-  {
    "title": "ASIACRYPT",
    "desc": "International Conference on the Theory and Application of Cryptology and Information Security",
    "year": 2026,
@@ -285,96 +198,6 @@ export const destinations = {
    "lon": -96.7969
   },
   {
-   "title": "BMVC",
-   "desc": "British Machine Vision Conference",
-   "year": 2026,
-   "place": "Lancaster, UK",
-   "date": "November 23-26, 2026",
-   "city": "Lancaster",
-   "country": "United Kingdom",
-   "dest": "UK & Ireland",
-   "icon": "crown",
-   "ccf": "C",
-   "core": "A",
-   "sub": "AI",
-   "deadline": "2026-05-29",
-   "open": false,
-   "link": "https://bmvc2026.bmva.org/",
-   "q": "lancaster, uk lancaster united kingdom ",
-   "field": "AI · ML · Data Mining",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "CORE A",
-     "k": "core-a"
-    },
-    {
-     "t": "CCF C",
-     "k": "ccf-c"
-    }
-   ],
-   "lat": 54.0488,
-   "lon": -2.8013
-  },
-  {
-   "title": "CASCON",
-   "desc": "IEEE International Conference on Collaborative Advances in Software and Computing",
-   "year": 2026,
-   "place": "Toronto, Ontario, Canada",
-   "date": "November 9-12, 2026",
-   "deadline": "2026-07-13",
-   "open": false,
-   "link": "https://conf.researchr.org/home/cascon-2026",
-   "city": "Toronto",
-   "country": "Canada",
-   "dest": "Toronto",
-   "icon": "tower-observation",
-   "q": "toronto, ontario, canada toronto canada ",
-   "ccf": "N",
-   "core": "N",
-   "field": "Software engineering",
-   "group": "computing",
-   "honors": [],
-   "lat": 43.6535,
-   "lon": -79.3839
-  },
-  {
-   "title": "CCS",
-   "desc": "ACM Conference on Computer and Communications Security",
-   "year": 2026,
-   "place": "World Forum, Hague, Netherlands",
-   "date": "November 16-18, 2026",
-   "city": "World Forum",
-   "country": "Netherlands",
-   "dest": "Netherlands",
-   "icon": "bicycle",
-   "ccf": "A",
-   "core": "A*",
-   "sub": "SC",
-   "deadline": "2026-04-29",
-   "open": false,
-   "link": "https://www.sigsac.org/ccs/CCS2026/",
-   "q": "world forum, hague, netherlands world forum netherlands ",
-   "field": "Security",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "Big Four",
-     "k": "field"
-    },
-    {
-     "t": "CCF A",
-     "k": "ccf-a"
-    },
-    {
-     "t": "CORE A*",
-     "k": "core-as"
-    }
-   ],
-   "lat": 52.0926,
-   "lon": 4.2828
-  },
-  {
    "title": "CDC",
    "honor": "CSS flagship",
    "desc": "IEEE Conference on Decision and Control",
@@ -401,38 +224,6 @@ export const destinations = {
    ],
    "lat": 21.3045,
    "lon": -157.8557
-  },
-  {
-   "title": "CIKM",
-   "desc": "ACM International Conference on Information and Knowledge Management",
-   "year": 2026,
-   "place": "Rome, Italy",
-   "date": "November 9-11, 2026",
-   "city": "Rome",
-   "country": "Italy",
-   "dest": "Italy",
-   "icon": "wine-glass",
-   "ccf": "B",
-   "core": "A",
-   "sub": "DB",
-   "deadline": "2026-05-23",
-   "open": false,
-   "link": "https://cikm2026.diag.uniroma1.it/",
-   "q": "rome, italy rome italy ",
-   "field": "AI · ML · Data Mining",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "CCF B",
-     "k": "ccf-b"
-    },
-    {
-     "t": "CORE A",
-     "k": "core-a"
-    }
-   ],
-   "lat": 41.8933,
-   "lon": 12.4829
   },
   {
    "title": "Complex Networks",
@@ -489,164 +280,6 @@ export const destinations = {
    "lon": 5.1216
   },
   {
-   "title": "ESCAIDE",
-   "desc": "European Scientific Conference on Applied Infectious Disease Epidemiology",
-   "year": 2026,
-   "place": "Stockholm, Sweden",
-   "date": "November 18-20, 2026",
-   "city": "Stockholm",
-   "country": "Sweden",
-   "dest": "",
-   "icon": "",
-   "ccf": "N",
-   "core": "N",
-   "deadline": "",
-   "open": false,
-   "link": "https://www.escaide.eu/en",
-   "q": "stockholm, sweden stockholm sweden ",
-   "field": "Epidemics",
-   "group": "science",
-   "honors": [],
-   "lat": 59.3251,
-   "lon": 18.0711
-  },
-  {
-   "title": "FOCS",
-   "desc": "IEEE Symposium on Foundations of Computer Science",
-   "year": 2026,
-   "place": "New York City, NY, USA",
-   "date": "November 8-11, 2026",
-   "city": "New York",
-   "country": "United States",
-   "dest": "",
-   "icon": "",
-   "ccf": "A",
-   "core": "A*",
-   "sub": "CT",
-   "deadline": "2026-04-01",
-   "open": false,
-   "link": "https://sanjeevkhanna.org/FOCS2026_CFP.html",
-   "q": "new york city, ny, usa new york united states new york",
-   "field": "Theoretical CS",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "theory top two",
-     "k": "field"
-    },
-    {
-     "t": "CCF A",
-     "k": "ccf-a"
-    },
-    {
-     "t": "CORE A*",
-     "k": "core-as"
-    }
-   ],
-   "lat": 40.7127,
-   "lon": -74.006
-  },
-  {
-   "title": "ICCAD",
-   "desc": "IEEE/ACM International Conference on Computer-Aided Design",
-   "year": 2026,
-   "place": "San Jose, California, USA",
-   "date": "November 8 - 12, 2026",
-   "city": "San Jose",
-   "country": "United States",
-   "dest": "California",
-   "icon": "sun",
-   "ccf": "B",
-   "core": "A",
-   "sub": "DS",
-   "deadline": "2026-04-14",
-   "open": false,
-   "link": "https://iccad.com/2026",
-   "q": "san jose, california, usa san jose united states ",
-   "field": "Hardware & EDA",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "EDA top two",
-     "k": "field"
-    },
-    {
-     "t": "CCF B",
-     "k": "ccf-b"
-    },
-    {
-     "t": "CORE A",
-     "k": "core-a"
-    }
-   ],
-   "lat": 37.3362,
-   "lon": -121.8906
-  },
-  {
-   "title": "ICCD",
-   "desc": "International Conference on Computer Design",
-   "year": 2026,
-   "place": "Hong Kong SAR, China",
-   "date": "November 16-18, 2026",
-   "city": "Hong Kong",
-   "country": "Hong Kong",
-   "dest": "Hong Kong",
-   "icon": "city",
-   "ccf": "B",
-   "core": "C",
-   "sub": "DS",
-   "deadline": "2026-06-10",
-   "open": false,
-   "link": "https://www.iccd-conf.com/2026/home.html",
-   "q": "hong kong sar, china hong kong hong kong ",
-   "field": "Architecture & systems",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "CCF B",
-     "k": "ccf-b"
-    },
-    {
-     "t": "CORE C",
-     "k": "core-c"
-    }
-   ],
-   "lat": 22.3492,
-   "lon": 114.1858
-  },
-  {
-   "title": "ICDM",
-   "desc": "IEEE International Conference on Data Mining",
-   "year": 2026,
-   "place": "Shenyang, China",
-   "date": "November 13-15, 2026",
-   "city": "Shenyang",
-   "country": "China",
-   "dest": "",
-   "icon": "",
-   "ccf": "B",
-   "core": "A*",
-   "sub": "DB",
-   "deadline": "2026-06-06",
-   "open": false,
-   "link": "http://icdm2026.neu.edu.cn/",
-   "q": "shenyang, china shenyang china ",
-   "field": "AI · ML · Data Mining",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "CORE A*",
-     "k": "core-as"
-    },
-    {
-     "t": "CCF B",
-     "k": "ccf-b"
-    }
-   ],
-   "lat": 41.8026,
-   "lon": 123.4279
-  },
-  {
    "title": "ICSOC",
    "desc": "International Conference on Service Oriented Computing",
    "year": 2026,
@@ -679,42 +312,6 @@ export const destinations = {
    "lon": 19.4785
   },
   {
-   "title": "IEEE VIS",
-   "desc": "IEEE Visualization Conference",
-   "year": 2026,
-   "place": "Boston, Massachusetts, USA",
-   "date": "November 10-13, 2026",
-   "city": "Boston",
-   "country": "United States",
-   "dest": "",
-   "icon": "",
-   "ccf": "A",
-   "core": "A",
-   "sub": "CG",
-   "deadline": "2026-03-31",
-   "open": false,
-   "link": "https://ieeevis.org/year/2026/welcome",
-   "q": "boston, massachusetts, usa boston united states ",
-   "field": "Visualization",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "vis flagship",
-     "k": "field"
-    },
-    {
-     "t": "CCF A",
-     "k": "ccf-a"
-    },
-    {
-     "t": "CORE A",
-     "k": "core-a"
-    }
-   ],
-   "lat": 42.3588,
-   "lon": -71.0578
-  },
-  {
    "title": "IEEM",
    "desc": "IEEE International Conference on Industrial Engineering and Engineering Management",
    "year": 2026,
@@ -735,119 +332,6 @@ export const destinations = {
    "honors": [],
    "lat": 1.3571,
    "lon": 103.8195
-  },
-  {
-   "title": "ISCSD",
-   "desc": "International Society for the Critical Study of Divination Conference",
-   "year": 2026,
-   "place": "Erlangen, Germany",
-   "date": "November 5-8, 2026",
-   "city": "Erlangen",
-   "country": "Germany",
-   "dest": "Germany",
-   "icon": "beer-mug-empty",
-   "ccf": "N",
-   "core": "N",
-   "deadline": "",
-   "open": false,
-   "link": "https://criticaldivination.org/2026/01/31/1st-international-iscsd-conference-predictive-practices-interpretations/",
-   "q": "erlangen, germany erlangen germany ",
-   "field": "Divination & astrology",
-   "group": "mind",
-   "honors": [],
-   "lat": 49.5892,
-   "lon": 10.9812
-  },
-  {
-   "title": "ISMIR",
-   "desc": "International Society for Music Information Retrieval Conference",
-   "year": 2026,
-   "place": "Abu Dhabi, United Arab Emirates",
-   "date": "November 8-12, 2026",
-   "city": "Abu Dhabi",
-   "country": "United Arab Emirates",
-   "dest": "",
-   "icon": "",
-   "ccf": "N",
-   "core": "N",
-   "deadline": "",
-   "open": false,
-   "link": "https://ismir2026.ismir.net/",
-   "q": "abu dhabi, united arab emirates abu dhabi united arab emirates ",
-   "field": "Music & Audio",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "MIR flagship",
-     "k": "field"
-    }
-   ],
-   "lat": 24.4538,
-   "lon": 54.3774
-  },
-  {
-   "title": "ISS",
-   "desc": "ACM International Conference on Interactive Surfaces and Spaces",
-   "year": 2026,
-   "place": "Turin, Italy",
-   "date": "November 23-26, 2026",
-   "city": "Turin",
-   "country": "Italy",
-   "dest": "Italy",
-   "icon": "wine-glass",
-   "ccf": "B",
-   "core": "N",
-   "sub": "HI",
-   "deadline": "2026-07-22",
-   "open": false,
-   "link": "https://iss.acm.org/2026/",
-   "q": "turin, italy turin italy ",
-   "field": "HCI",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "CCF B",
-     "k": "ccf-b"
-    }
-   ],
-   "lat": 45.0678,
-   "lon": 7.6825
-  },
-  {
-   "title": "MICRO",
-   "desc": "IEEE/ACM International Symposium on Microarchitecture",
-   "year": 2026,
-   "place": "Athens, Greece",
-   "date": "November 2-4, 2026",
-   "city": "Athens",
-   "country": "Greece",
-   "dest": "Greece",
-   "icon": "landmark",
-   "ccf": "A",
-   "core": "A",
-   "sub": "DS",
-   "deadline": "2026-04-07",
-   "open": false,
-   "link": "https://microarch.org/micro59/",
-   "q": "athens, greece athens greece ",
-   "field": "Hardware & EDA",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "architecture top four",
-     "k": "field"
-    },
-    {
-     "t": "CCF A",
-     "k": "ccf-a"
-    },
-    {
-     "t": "CORE A",
-     "k": "core-a"
-    }
-   ],
-   "lat": 37.9756,
-   "lon": 23.7348
   },
   {
    "title": "Middleware",
@@ -904,38 +388,6 @@ export const destinations = {
    "lon": 151.2083
   },
   {
-   "title": "MobiHoc",
-   "desc": "International Symposium on Mobile Ad Hoc Networking and Computing",
-   "year": 2026,
-   "place": "Tokyo, Japan",
-   "date": "November 23-25, 2026",
-   "city": "Tokyo",
-   "country": "Japan",
-   "dest": "Japan",
-   "icon": "torii-gate",
-   "ccf": "B",
-   "core": "A",
-   "sub": "NW",
-   "deadline": "",
-   "open": false,
-   "link": "https://www.sigmobile.org/mobihoc/2026/",
-   "q": "tokyo, japan tokyo japan ",
-   "field": "Networking",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "CCF B",
-     "k": "ccf-b"
-    },
-    {
-     "t": "CORE A",
-     "k": "core-a"
-    }
-   ],
-   "lat": 35.6769,
-   "lon": 139.7639
-  },
-  {
    "title": "NeurIPS",
    "desc": "Conference on Neural Information Processing Systems",
    "year": 2026,
@@ -982,61 +434,6 @@ export const destinations = {
    ]
   },
   {
-   "title": "Performance",
-   "desc": "International Symposium on Computer Performance, Modeling, Measurements and Evaluation",
-   "year": 2026,
-   "place": "Ghent, Belgium",
-   "date": "November 3-5, 2026",
-   "city": "Ghent",
-   "country": "Belgium",
-   "dest": "",
-   "icon": "",
-   "ccf": "B",
-   "core": "N",
-   "sub": "DS",
-   "deadline": "2026-05-22",
-   "open": false,
-   "link": "https://performance2026.github.io/call/",
-   "q": "ghent, belgium ghent belgium ",
-   "field": "Architecture & systems",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "CCF B",
-     "k": "ccf-b"
-    }
-   ],
-   "lat": 51.0538,
-   "lon": 3.725
-  },
-  {
-   "title": "PSA",
-   "desc": "Philosophy of Science Association Biennial Meeting",
-   "year": 2026,
-   "place": "San Diego, California, USA",
-   "date": "November 19-22, 2026",
-   "city": "San Diego",
-   "country": "United States",
-   "dest": "California",
-   "icon": "sun",
-   "ccf": "N",
-   "core": "N",
-   "deadline": "",
-   "open": false,
-   "link": "https://psa26.oa-event.com/",
-   "q": "san diego, california, usa san diego united states ",
-   "field": "Philosophy",
-   "group": "mind",
-   "honors": [
-    {
-     "t": "philosophy of science flagship",
-     "k": "field"
-    }
-   ],
-   "lat": 32.7157,
-   "lon": -117.1638
-  },
-  {
    "title": "RTSS",
    "desc": "The IEEE Real-Time Systems Symposium",
    "year": 2026,
@@ -1069,275 +466,6 @@ export const destinations = {
    "lon": 139.6344
   },
   {
-   "title": "SC",
-   "desc": "International Conference for High Performance Computing, Networking, Storage, and Analysis",
-   "year": 2026,
-   "place": "McCormick Place, Chicago, Illinois, USA",
-   "date": "November 16-20, 2026",
-   "city": "McCormick Place",
-   "country": "United States",
-   "dest": "",
-   "icon": "",
-   "ccf": "A",
-   "core": "A",
-   "sub": "DS",
-   "deadline": "2026-04-08",
-   "open": false,
-   "link": "https://sc26.supercomputing.org/",
-   "q": "mccormick place, chicago, illinois, usa mccormick place united states ",
-   "field": "Architecture & systems",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "CCF A",
-     "k": "ccf-a"
-    },
-    {
-     "t": "CORE A",
-     "k": "core-a"
-    }
-   ],
-   "lat": 41.8517,
-   "lon": -87.6165
-  },
-  {
-   "title": "SDM",
-   "desc": "SIAM International Conference on Data Mining",
-   "year": 2026,
-   "place": "Salt Lake City, Utah, USA",
-   "date": "November 19-20, 2026",
-   "city": "Salt Lake City",
-   "country": "United States",
-   "dest": "",
-   "icon": "",
-   "ccf": "B",
-   "core": "A",
-   "sub": "DB",
-   "deadline": "2026-04-17",
-   "open": false,
-   "link": "https://www.siam.org/conferences-events/siam-conferences/sdm26/",
-   "q": "salt lake city, utah, usa salt lake city united states ",
-   "field": "AI · ML · Data Mining",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "CCF B",
-     "k": "ccf-b"
-    },
-    {
-     "t": "CORE A",
-     "k": "core-a"
-    }
-   ],
-   "lat": 40.7596,
-   "lon": -111.8868
-  },
-  {
-   "title": "SIAM MDS",
-   "desc": "SIAM Conference on Mathematics of Data Science",
-   "year": 2026,
-   "place": "Salt Lake City, Utah, USA",
-   "date": "November 16-20, 2026",
-   "city": "Salt Lake City",
-   "country": "United States",
-   "dest": "",
-   "icon": "",
-   "ccf": "N",
-   "core": "N",
-   "deadline": "",
-   "open": false,
-   "link": "https://www.siam.org/conferences-events/siam-conferences/mds26/",
-   "q": "salt lake city, utah, usa salt lake city united states ",
-   "field": "Applied math",
-   "group": "math",
-   "honors": [],
-   "lat": 40.7596,
-   "lon": -111.8868
-  },
-  {
-   "title": "SIGOPS ATC",
-   "desc": "ACM SIGOPS Annual Technical Conference",
-   "year": 2026,
-   "place": "Hyatt Hotel, Shatin, Hong Kong, China",
-   "date": "November 16-18, 2026",
-   "city": "Shatin",
-   "country": "Hong Kong",
-   "dest": "Hong Kong",
-   "icon": "city",
-   "ccf": "A",
-   "core": "A",
-   "sub": "DS",
-   "deadline": "2026-06-11",
-   "open": false,
-   "link": "https://sigops.org/s/conferences/atc/2026/index.html",
-   "q": "hyatt hotel, shatin, hong kong, china shatin hong kong ",
-   "field": "Architecture & systems",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "CCF A",
-     "k": "ccf-a"
-    },
-    {
-     "t": "CORE A",
-     "k": "core-a"
-    }
-   ],
-   "lat": 22.3816,
-   "lon": 114.1905
-  },
-  {
-   "title": "SIGSPATIAL",
-   "desc": "ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems",
-   "year": 2026,
-   "place": "Riverside, CA, USA",
-   "date": "November 3-6, 2026",
-   "city": "Riverside",
-   "country": "United States",
-   "dest": "California",
-   "icon": "sun",
-   "ccf": "C",
-   "core": "A",
-   "sub": "MX",
-   "deadline": "2026-06-05",
-   "open": false,
-   "link": "https://sigspatial2026.sigspatial.org/",
-   "q": "riverside, ca, usa riverside united states california",
-   "field": "AI · ML · Data Mining",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "CORE A",
-     "k": "core-a"
-    },
-    {
-     "t": "CCF C",
-     "k": "ccf-c"
-    }
-   ],
-   "lat": 33.9825,
-   "lon": -117.3742
-  },
-  {
-   "title": "SoCC",
-   "desc": "ACM Symposium on Cloud Computing",
-   "year": 2026,
-   "place": "Singapore",
-   "date": "November 18-20, 2026",
-   "city": "Singapore",
-   "country": "Singapore",
-   "dest": "",
-   "icon": "",
-   "ccf": "B",
-   "core": "N",
-   "sub": "DS",
-   "deadline": "2026-07-14",
-   "open": false,
-   "link": "https://acmsocc.org/2026/",
-   "q": "singapore singapore singapore ",
-   "field": "Architecture & systems",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "CCF B",
-     "k": "ccf-b"
-    }
-   ],
-   "lat": 1.3571,
-   "lon": 103.8195
-  },
-  {
-   "title": "SSSR",
-   "desc": "Society for the Scientific Study of Religion Annual Meeting (with RRA)",
-   "year": 2026,
-   "place": "Denver, Colorado, USA",
-   "date": "October 30 - November 1, 2026",
-   "city": "Denver",
-   "country": "United States",
-   "dest": "",
-   "icon": "",
-   "ccf": "N",
-   "core": "N",
-   "deadline": "",
-   "open": false,
-   "link": "https://sssreligion.org/annual-meeting/",
-   "q": "denver, colorado, usa denver united states ",
-   "field": "Religious studies",
-   "group": "mind",
-   "honors": [
-    {
-     "t": "social science of religion flagship",
-     "k": "field"
-    }
-   ],
-   "lat": 39.7392,
-   "lon": -104.9849
-  },
-  {
-   "title": "TCC",
-   "desc": "Theory of Cryptography Conference",
-   "year": 2026,
-   "place": "New York City, USA",
-   "date": "November 10-13, 2026",
-   "city": "New York",
-   "country": "United States",
-   "dest": "",
-   "icon": "",
-   "ccf": "B",
-   "core": "A",
-   "sub": "SC",
-   "deadline": "2026-05-19",
-   "open": false,
-   "link": "https://tcc.iacr.org/2026/",
-   "q": "new york city, usa new york united states ",
-   "field": "Security, other",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "CCF B",
-     "k": "ccf-b"
-    },
-    {
-     "t": "CORE A",
-     "k": "core-a"
-    }
-   ],
-   "lat": 40.7127,
-   "lon": -74.006
-  },
-  {
-   "title": "UIST",
-   "desc": "ACM Symposium on User Interface Software and Technology",
-   "year": 2026,
-   "place": "GM Renaissance Center, Detroit, MI, USA",
-   "date": "November 2 - 5, 2026",
-   "city": "Detroit",
-   "country": "United States",
-   "dest": "",
-   "icon": "",
-   "ccf": "A",
-   "core": "A*",
-   "sub": "HI",
-   "deadline": "2026-03-31",
-   "open": false,
-   "link": "https://uist.acm.org/2026/",
-   "q": "gm renaissance center, detroit, mi, usa detroit united states michigan",
-   "field": "HCI",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "CCF A",
-     "k": "ccf-a"
-    },
-    {
-     "t": "CORE A*",
-     "k": "core-as"
-    }
-   ],
-   "lat": 42.3289,
-   "lon": -83.0397
-  },
-  {
    "title": "WINE",
    "desc": "Conference on Web and Internet Economics",
    "year": 2026,
@@ -1364,38 +492,6 @@ export const destinations = {
    ],
    "lat": 22.2818,
    "lon": 114.1583
-  },
-  {
-   "title": "WISE",
-   "desc": "International Conference on Web Information Systems Engineering",
-   "year": 2026,
-   "place": "Venice, Italy",
-   "date": "November 1-5, 2026",
-   "city": "Venice",
-   "country": "Italy",
-   "dest": "Italy",
-   "icon": "wine-glass",
-   "ccf": "B",
-   "core": "B",
-   "sub": "DB",
-   "deadline": "2026-06-30",
-   "open": false,
-   "link": "https://conferences.sigappfr.org/wise2026/",
-   "q": "venice, italy venice italy ",
-   "field": "AI · ML · Data Mining",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "CCF B",
-     "k": "ccf-b"
-    },
-    {
-     "t": "CORE B",
-     "k": "core-b"
-    }
-   ],
-   "lat": 45.4372,
-   "lon": 12.3346
   },
   {
    "title": "AAAI",
@@ -1978,8 +1074,8 @@ export const destinations = {
    "icon": "",
    "ccf": "N",
    "core": "N",
-   "deadline": "2026-12-01",
-   "open": true,
+   "deadline": "",
+   "open": false,
    "link": "https://www.psychologicalscience.org/conventions/2027-aps-annual-convention",
    "q": "seattle, washington, usa seattle united states ",
    "field": "Psychology",
@@ -3960,7 +3056,7 @@ export const destinations = {
    "core": "B",
    "sub": "SC",
    "deadline": "2026-12-01",
-   "open": true,
+   "open": false,
    "link": "https://fse.iacr.org/2027/",
    "q": "maastricht, netherlands maastricht netherlands ",
    "field": "Security, other",
@@ -5435,7 +4531,7 @@ export const destinations = {
    "desc": "International Symposium on Mixed and Augmented Reality",
    "year": 2027,
    "place": "Kobe, Japan",
-   "date": "TBD",
+   "date": "October 11-15, 2027",
    "city": "Kobe",
    "country": "Japan",
    "dest": "Japan",
@@ -6183,8 +5279,8 @@ export const destinations = {
    "icon": "beer-mug-empty",
    "ccf": "N",
    "core": "N",
-   "deadline": "2026-12-01",
-   "open": true,
+   "deadline": "",
+   "open": false,
    "link": "https://netsci2027.github.io/",
    "q": "dresden, germany dresden germany ",
    "field": "Network science",
@@ -6457,7 +5553,7 @@ export const destinations = {
    "ccf": "C",
    "core": "A",
    "sub": "SC",
-   "deadline": "2026-11-30",
+   "deadline": "2027-02-28",
    "open": true,
    "link": "https://petsymposium.org/cfp27.php",
    "q": "delft, the netherlands delft netherlands ",
@@ -7950,7 +7046,7 @@ export const destinations = {
    "ccf": "A",
    "core": "A*",
    "sub": "DB",
-   "deadline": "2026-12-01",
+   "deadline": "2027-01-01",
    "open": true,
    "link": "https://www.vldb.org/2027/",
    "q": "athens, greece athens greece ",
@@ -8360,7 +7456,7 @@ export const destinations = {
   {
    "name": "Hong Kong",
    "icon": "city",
-   "n": 7
+   "n": 5
   },
   {
    "name": "Montreal",
@@ -8370,32 +7466,32 @@ export const destinations = {
   {
    "name": "Toronto",
    "icon": "tower-observation",
-   "n": 5
+   "n": 4
   },
   {
    "name": "Orlando",
    "icon": "rocket",
-   "n": 3
+   "n": 2
   },
   {
    "name": "Japan",
    "icon": "torii-gate",
-   "n": 12
+   "n": 11
   },
   {
    "name": "California",
    "icon": "sun",
-   "n": 17
+   "n": 14
   },
   {
    "name": "Italy",
    "icon": "wine-glass",
-   "n": 8
+   "n": 5
   },
   {
    "name": "Greece",
    "icon": "landmark",
-   "n": 9
+   "n": 8
   },
   {
    "name": "Spain & Portugal",
@@ -8405,7 +7501,7 @@ export const destinations = {
   {
    "name": "Netherlands",
    "icon": "bicycle",
-   "n": 13
+   "n": 12
   },
   {
    "name": "France",
@@ -8415,22 +7511,22 @@ export const destinations = {
   {
    "name": "Germany",
    "icon": "beer-mug-empty",
-   "n": 6
+   "n": 5
   },
   {
    "name": "UK & Ireland",
    "icon": "crown",
-   "n": 13
+   "n": 12
   },
   {
    "name": "Australia & NZ",
    "icon": "kiwi-bird",
-   "n": 9
+   "n": 8
   },
   {
    "name": "South America",
    "icon": "mountain-sun",
-   "n": 9
+   "n": 8
   },
   {
    "name": "Southeast Asia",
