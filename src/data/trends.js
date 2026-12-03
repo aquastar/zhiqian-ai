@@ -3083,7 +3083,7 @@ export const trends = {
    "built": "2026-11-26"
   },
   "power": {
-   "total": 4086,
+   "total": 4083,
    "journals": 5,
    "confs": [],
    "missing": [],
@@ -3091,17 +3091,17 @@ export const trends = {
     {
      "label": "renewable energy integration",
      "id": "renewable-energy-integration",
-     "n": 301,
+     "n": 303,
      "share": 7.4,
-     "growth": 21,
+     "growth": 23,
      "papers": 10
     },
     {
      "label": "distributed energy resources",
      "id": "distributed-energy-resources",
-     "n": 146,
+     "n": 147,
      "share": 3.6,
-     "growth": -6,
+     "growth": -5,
      "papers": 10
     },
     {
@@ -3115,41 +3115,41 @@ export const trends = {
     {
      "label": "battery energy storage",
      "id": "battery-energy-storage",
-     "n": 116,
-     "share": 2.8,
-     "growth": -15,
+     "n": 119,
+     "share": 2.9,
+     "growth": -13,
      "papers": 10
     },
     {
      "label": "distribution networks",
      "id": "distribution-networks",
-     "n": 112,
+     "n": 111,
      "share": 2.7,
-     "growth": 1,
+     "growth": -1,
      "papers": 10
     },
     {
      "label": "demand response",
      "id": "demand-response",
-     "n": 103,
+     "n": 101,
      "share": 2.5,
-     "growth": -4,
+     "growth": -6,
      "papers": 10
     },
     {
      "label": "renewable energy uncertainty",
      "id": "renewable-energy-uncertainty",
-     "n": 95,
+     "n": 92,
      "share": 2.3,
-     "growth": 1,
+     "growth": -2,
      "papers": 10
     },
     {
      "label": "electric vehicles",
      "id": "electric-vehicles",
-     "n": 88,
-     "share": 2.2,
-     "growth": 3,
+     "n": 86,
+     "share": 2.1,
+     "growth": 1,
      "papers": 10
     },
     {
@@ -3157,63 +3157,71 @@ export const trends = {
      "id": "bi-level-optimization",
      "n": 84,
      "share": 2.1,
-     "growth": 19,
-     "papers": 10
-    },
-    {
-     "label": "lithium-ion batteries",
-     "id": "lithium-ion-batteries",
-     "n": 82,
-     "share": 2.0,
-     "growth": 23,
+     "growth": 18,
      "papers": 10
     },
     {
      "label": "inverter-based resources",
      "id": "inverter-based-resources",
-     "n": 80,
+     "n": 81,
      "share": 2.0,
-     "growth": 65,
+     "growth": 68,
+     "papers": 10
+    },
+    {
+     "label": "lithium-ion batteries",
+     "id": "lithium-ion-batteries",
+     "n": 81,
+     "share": 2.0,
+     "growth": 22,
      "papers": 10
     },
     {
      "label": "hydrogen production",
      "id": "hydrogen-production",
-     "n": 79,
-     "share": 1.9,
-     "growth": 63,
+     "n": 80,
+     "share": 2.0,
+     "growth": 66,
      "papers": 10
     },
     {
      "label": "energy efficiency",
      "id": "energy-efficiency",
-     "n": 77,
+     "n": 76,
      "share": 1.9,
-     "growth": 109,
+     "growth": 107,
      "papers": 10
     },
     {
      "label": "model predictive control",
      "id": "model-predictive-control",
-     "n": 73,
+     "n": 74,
      "share": 1.8,
-     "growth": 10,
-     "papers": 10
-    },
-    {
-     "label": "carbon emission reduction",
-     "id": "carbon-emission-reduction",
-     "n": 71,
-     "share": 1.7,
-     "growth": 53,
+     "growth": 14,
      "papers": 10
     },
     {
      "label": "electric vehicle charging",
      "id": "electric-vehicle-charging",
+     "n": 71,
+     "share": 1.7,
+     "growth": 19,
+     "papers": 10
+    },
+    {
+     "label": "grid-forming inverters",
+     "id": "grid-forming-inverters",
      "n": 69,
      "share": 1.7,
-     "growth": 13,
+     "growth": 119,
+     "papers": 10
+    },
+    {
+     "label": "carbon emission reduction",
+     "id": "carbon-emission-reduction",
+     "n": 68,
+     "share": 1.7,
+     "growth": 51,
      "papers": 10
     },
     {
@@ -3225,19 +3233,11 @@ export const trends = {
      "papers": 10
     },
     {
-     "label": "frequency regulation",
-     "id": "frequency-regulation",
+     "label": "energy storage",
+     "id": "energy-storage",
      "n": 68,
      "share": 1.7,
-     "growth": -15,
-     "papers": 10
-    },
-    {
-     "label": "grid-forming inverters",
-     "id": "grid-forming-inverters",
-     "n": 68,
-     "share": 1.7,
-     "growth": 115,
+     "growth": -30,
      "papers": 10
     },
     {
@@ -3245,11 +3245,11 @@ export const trends = {
      "id": "integrated-energy-systems",
      "n": 68,
      "share": 1.7,
-     "growth": -12,
+     "growth": -10,
      "papers": 10
     }
    ],
-   "built": "2026-10-20"
+   "built": "2026-12-03"
   },
   "math": {
    "total": 671,
