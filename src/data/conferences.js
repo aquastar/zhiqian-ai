@@ -3,260 +3,8 @@
 // CORE ranks are cross-checked against the official CORE2023 export from
 // portal.core.edu.au. Acceptance rates and submission counts come from
 // github.com/Xovee/cs-conf-stats (main track only).
-// Built 2026-12-02.
+// Built 2026-12-03.
 export const ranked = [
-  {
-    "title": "SIGSPATIAL",
-    "desc": "ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems",
-    "area": "ai",
-    "sub": "MX",
-    "frank": "",
-    "ccf": "C",
-    "core": "A",
-    "coreVerified": true,
-    "nextDeadline": "2026-06-05",
-    "nextYear": 2026,
-    "nextAbstract": "",
-    "estimated": false,
-    "estFrom": "",
-    "rounds": [
-      {
-        "d": "2026-06-05",
-        "label": "",
-        "est": false,
-        "year": 2026,
-        "link": "https://sigspatial2026.sigspatial.org/",
-        "abs": "2026-05-29"
-      }
-    ],
-    "dblp": "sigspatial",
-    "csr": "",
-    "edition": "34th",
-    "best": "",
-    "link": "https://sigspatial2026.sigspatial.org/",
-    "date": "November 3-6, 2026",
-    "place": "Riverside, CA, USA",
-    "cc": "us",
-    "city": "the Mission Inn at Christmas, citrus groves, Joshua Tree stargazing",
-    "cycles": 1,
-    "roundLabels": [],
-    "proceedings": "full",
-    "rates": [
-      {
-        "y": 1998,
-        "r": 47.2
-      },
-      {
-        "y": 2001,
-        "r": 31.2
-      },
-      {
-        "y": 2002,
-        "r": 34.6
-      },
-      {
-        "y": 2003,
-        "r": 26.8
-      },
-      {
-        "y": 2004,
-        "r": 33.3
-      },
-      {
-        "y": 2005,
-        "r": 36.5
-      },
-      {
-        "y": 2006,
-        "r": 31.3
-      },
-      {
-        "y": 2007,
-        "r": 28.7
-      },
-      {
-        "y": 2008,
-        "r": 19.7
-      },
-      {
-        "y": 2009,
-        "r": 20.5
-      },
-      {
-        "y": 2010,
-        "r": 20.9
-      },
-      {
-        "y": 2011,
-        "r": 21.9
-      },
-      {
-        "y": 2012,
-        "r": 17.0
-      },
-      {
-        "y": 2013,
-        "r": 19.3
-      },
-      {
-        "y": 2014,
-        "r": 21.2
-      },
-      {
-        "y": 2015,
-        "r": 17.9
-      },
-      {
-        "y": 2016,
-        "r": 18.5
-      },
-      {
-        "y": 2017,
-        "r": 20.2
-      },
-      {
-        "y": 2018,
-        "r": 20.0
-      },
-      {
-        "y": 2019,
-        "r": 21.1
-      },
-      {
-        "y": 2020,
-        "r": 22.1
-      },
-      {
-        "y": 2021,
-        "r": 22.4
-      },
-      {
-        "y": 2022,
-        "r": 23.8
-      },
-      {
-        "y": 2023,
-        "r": 20.1
-      },
-      {
-        "y": 2024,
-        "r": 30.3
-      },
-      {
-        "y": 2025,
-        "r": 25.1
-      }
-    ],
-    "subs": [
-      {
-        "y": 1998,
-        "n": 53
-      },
-      {
-        "y": 2001,
-        "n": 93
-      },
-      {
-        "y": 2002,
-        "n": 81
-      },
-      {
-        "y": 2003,
-        "n": 82
-      },
-      {
-        "y": 2004,
-        "n": 90
-      },
-      {
-        "y": 2005,
-        "n": 85
-      },
-      {
-        "y": 2006,
-        "n": 99
-      },
-      {
-        "y": 2007,
-        "n": 129
-      },
-      {
-        "y": 2008,
-        "n": 193
-      },
-      {
-        "y": 2009,
-        "n": 185
-      },
-      {
-        "y": 2010,
-        "n": 172
-      },
-      {
-        "y": 2011,
-        "n": 160
-      },
-      {
-        "y": 2012,
-        "n": 206
-      },
-      {
-        "y": 2013,
-        "n": 202
-      },
-      {
-        "y": 2014,
-        "n": 184
-      },
-      {
-        "y": 2015,
-        "n": 212
-      },
-      {
-        "y": 2016,
-        "n": 216
-      },
-      {
-        "y": 2017,
-        "n": 193
-      },
-      {
-        "y": 2018,
-        "n": 150
-      },
-      {
-        "y": 2019,
-        "n": 161
-      },
-      {
-        "y": 2020,
-        "n": 149
-      },
-      {
-        "y": 2021,
-        "n": 152
-      },
-      {
-        "y": 2022,
-        "n": 160
-      },
-      {
-        "y": 2023,
-        "n": 189
-      },
-      {
-        "y": 2024,
-        "n": 122
-      },
-      {
-        "y": 2025,
-        "n": 199
-      }
-    ],
-    "rateSrc": "csc",
-    "rateSlug": "sigspatial",
-    "tier": 2
-  },
   {
     "title": "ICDM",
     "desc": "IEEE International Conference on Data Mining",
@@ -12119,6 +11867,48 @@ export const ranked = [
     "tier": 2
   },
   {
+    "title": "MICCAI",
+    "desc": "International Conference on Medical Image Computing and Computer Assisted Intervention",
+    "area": "biomed",
+    "sub": "MX",
+    "frank": "imaging flagship",
+    "ccf": "B",
+    "core": "A",
+    "coreVerified": true,
+    "nextDeadline": "2027-02-25",
+    "nextYear": 2027,
+    "nextAbstract": "",
+    "estimated": false,
+    "estFrom": "",
+    "rounds": [
+      {
+        "d": "2027-02-25",
+        "label": "",
+        "est": false,
+        "year": 2027,
+        "link": "https://conferences.miccai.org/2027/en/",
+        "abs": "2027-02-11"
+      }
+    ],
+    "dblp": "miccai",
+    "csr": "",
+    "edition": "",
+    "best": "",
+    "link": "https://conferences.miccai.org/2027/en/",
+    "date": "September 28-30, 2027",
+    "place": "Auckland, New Zealand",
+    "cc": "nz",
+    "city": "Waiheke Island wineries by ferry, a fish and chips sunset at Mission Bay, Hobbiton two hours south",
+    "cycles": 1,
+    "roundLabels": [],
+    "proceedings": "full",
+    "rates": [],
+    "subs": [],
+    "rateSrc": "",
+    "rateSlug": "",
+    "tier": 2
+  },
+  {
     "title": "ICCBR",
     "desc": "International Conference on Case-Based Reasoning",
     "area": "ai",
@@ -12157,47 +11947,6 @@ export const ranked = [
     "place": "",
     "cc": "",
     "city": "",
-    "cycles": 1,
-    "roundLabels": [],
-    "proceedings": "full",
-    "rates": [],
-    "subs": [],
-    "rateSrc": "",
-    "rateSlug": "",
-    "tier": 2
-  },
-  {
-    "title": "MICCAI",
-    "desc": "International Conference on Medical Image Computing and Computer Assisted Intervention",
-    "area": "biomed",
-    "sub": "MX",
-    "frank": "imaging flagship",
-    "ccf": "B",
-    "core": "A",
-    "coreVerified": true,
-    "nextDeadline": "2027-02-27",
-    "nextYear": 2027,
-    "nextAbstract": "",
-    "estimated": true,
-    "estFrom": "2025-02-27",
-    "rounds": [
-      {
-        "d": "2027-02-27",
-        "label": "",
-        "est": true,
-        "from": "2025-02-27",
-        "abs": "2027-02-13"
-      }
-    ],
-    "dblp": "miccai",
-    "csr": "",
-    "edition": "",
-    "best": "",
-    "link": "https://conferences.miccai.org/2028/en/",
-    "date": "September 26 - October 1, 2027",
-    "place": "Auckland, New Zealand",
-    "cc": "nz",
-    "city": "Waiheke Island wineries by ferry, a fish and chips sunset at Mission Bay, Hobbiton two hours south",
     "cycles": 1,
     "roundLabels": [],
     "proceedings": "full",
@@ -15130,6 +14879,257 @@ export const ranked = [
     ],
     "rateSrc": "csc",
     "rateSlug": "cikm",
+    "tier": 2
+  },
+  {
+    "title": "SIGSPATIAL",
+    "desc": "ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems",
+    "area": "ai",
+    "sub": "MX",
+    "frank": "",
+    "ccf": "C",
+    "core": "A",
+    "coreVerified": true,
+    "nextDeadline": "2027-06-06",
+    "nextYear": 2027,
+    "nextAbstract": "",
+    "estimated": true,
+    "estFrom": "2025-06-06",
+    "rounds": [
+      {
+        "d": "2027-06-06",
+        "label": "",
+        "est": true,
+        "from": "2025-06-06",
+        "abs": "2027-05-30"
+      }
+    ],
+    "dblp": "sigspatial",
+    "csr": "",
+    "edition": "35th",
+    "best": "",
+    "link": "https://sigspatial2026.sigspatial.org/",
+    "date": "",
+    "place": "",
+    "cc": "",
+    "city": "",
+    "cycles": 1,
+    "roundLabels": [],
+    "proceedings": "full",
+    "rates": [
+      {
+        "y": 1998,
+        "r": 47.2
+      },
+      {
+        "y": 2001,
+        "r": 31.2
+      },
+      {
+        "y": 2002,
+        "r": 34.6
+      },
+      {
+        "y": 2003,
+        "r": 26.8
+      },
+      {
+        "y": 2004,
+        "r": 33.3
+      },
+      {
+        "y": 2005,
+        "r": 36.5
+      },
+      {
+        "y": 2006,
+        "r": 31.3
+      },
+      {
+        "y": 2007,
+        "r": 28.7
+      },
+      {
+        "y": 2008,
+        "r": 19.7
+      },
+      {
+        "y": 2009,
+        "r": 20.5
+      },
+      {
+        "y": 2010,
+        "r": 20.9
+      },
+      {
+        "y": 2011,
+        "r": 21.9
+      },
+      {
+        "y": 2012,
+        "r": 17.0
+      },
+      {
+        "y": 2013,
+        "r": 19.3
+      },
+      {
+        "y": 2014,
+        "r": 21.2
+      },
+      {
+        "y": 2015,
+        "r": 17.9
+      },
+      {
+        "y": 2016,
+        "r": 18.5
+      },
+      {
+        "y": 2017,
+        "r": 20.2
+      },
+      {
+        "y": 2018,
+        "r": 20.0
+      },
+      {
+        "y": 2019,
+        "r": 21.1
+      },
+      {
+        "y": 2020,
+        "r": 22.1
+      },
+      {
+        "y": 2021,
+        "r": 22.4
+      },
+      {
+        "y": 2022,
+        "r": 23.8
+      },
+      {
+        "y": 2023,
+        "r": 20.1
+      },
+      {
+        "y": 2024,
+        "r": 30.3
+      },
+      {
+        "y": 2025,
+        "r": 25.1
+      }
+    ],
+    "subs": [
+      {
+        "y": 1998,
+        "n": 53
+      },
+      {
+        "y": 2001,
+        "n": 93
+      },
+      {
+        "y": 2002,
+        "n": 81
+      },
+      {
+        "y": 2003,
+        "n": 82
+      },
+      {
+        "y": 2004,
+        "n": 90
+      },
+      {
+        "y": 2005,
+        "n": 85
+      },
+      {
+        "y": 2006,
+        "n": 99
+      },
+      {
+        "y": 2007,
+        "n": 129
+      },
+      {
+        "y": 2008,
+        "n": 193
+      },
+      {
+        "y": 2009,
+        "n": 185
+      },
+      {
+        "y": 2010,
+        "n": 172
+      },
+      {
+        "y": 2011,
+        "n": 160
+      },
+      {
+        "y": 2012,
+        "n": 206
+      },
+      {
+        "y": 2013,
+        "n": 202
+      },
+      {
+        "y": 2014,
+        "n": 184
+      },
+      {
+        "y": 2015,
+        "n": 212
+      },
+      {
+        "y": 2016,
+        "n": 216
+      },
+      {
+        "y": 2017,
+        "n": 193
+      },
+      {
+        "y": 2018,
+        "n": 150
+      },
+      {
+        "y": 2019,
+        "n": 161
+      },
+      {
+        "y": 2020,
+        "n": 149
+      },
+      {
+        "y": 2021,
+        "n": 152
+      },
+      {
+        "y": 2022,
+        "n": 160
+      },
+      {
+        "y": 2023,
+        "n": 189
+      },
+      {
+        "y": 2024,
+        "n": 122
+      },
+      {
+        "y": 2025,
+        "n": 199
+      }
+    ],
+    "rateSrc": "csc",
+    "rateSlug": "sigspatial",
     "tier": 2
   },
   {
@@ -19199,11 +19199,11 @@ export const journals = [
       },
       {
         "y": 2022,
-        "n": 304
+        "n": 303
       },
       {
         "y": 2023,
-        "n": 323
+        "n": 324
       },
       {
         "y": 2024,
@@ -19423,7 +19423,7 @@ export const journals = [
       },
       {
         "y": 2021,
-        "n": 339
+        "n": 338
       },
       {
         "y": 2022,
@@ -19431,7 +19431,7 @@ export const journals = [
       },
       {
         "y": 2023,
-        "n": 495
+        "n": 496
       },
       {
         "y": 2024,
@@ -19769,11 +19769,11 @@ export const journals = [
       },
       {
         "y": 2022,
-        "n": 268
+        "n": 267
       },
       {
         "y": 2023,
-        "n": 341
+        "n": 342
       },
       {
         "y": 2024,
@@ -19810,7 +19810,7 @@ export const journals = [
       },
       {
         "y": 2020,
-        "n": 18
+        "n": 19
       },
       {
         "y": 2021,
@@ -19875,15 +19875,15 @@ export const journals = [
       },
       {
         "y": 2022,
-        "n": 35
+        "n": 33
       },
       {
         "y": 2023,
-        "n": 54
+        "n": 55
       },
       {
         "y": 2024,
-        "n": 65
+        "n": 66
       },
       {
         "y": 2025,
@@ -19965,43 +19965,43 @@ export const journals = [
     "subs": [
       {
         "y": 2016,
-        "n": 109
+        "n": 108
       },
       {
         "y": 2017,
-        "n": 84
+        "n": 81
       },
       {
         "y": 2018,
-        "n": 110
+        "n": 106
       },
       {
         "y": 2019,
-        "n": 150
+        "n": 157
       },
       {
         "y": 2020,
-        "n": 140
+        "n": 132
       },
       {
         "y": 2021,
-        "n": 142
+        "n": 147
       },
       {
         "y": 2022,
-        "n": 116
+        "n": 125
       },
       {
         "y": 2023,
-        "n": 91
+        "n": 93
       },
       {
         "y": 2024,
-        "n": 94
+        "n": 95
       },
       {
         "y": 2025,
-        "n": 83
+        "n": 85
       }
     ],
     "cites": 5.6,
@@ -20038,7 +20038,7 @@ export const journals = [
       },
       {
         "y": 2020,
-        "n": 59
+        "n": 56
       },
       {
         "y": 2021,
@@ -20046,7 +20046,7 @@ export const journals = [
       },
       {
         "y": 2022,
-        "n": 44
+        "n": 43
       },
       {
         "y": 2023,
@@ -20054,7 +20054,7 @@ export const journals = [
       },
       {
         "y": 2024,
-        "n": 81
+        "n": 84
       },
       {
         "y": 2025,
@@ -20099,7 +20099,7 @@ export const journals = [
       },
       {
         "y": 2021,
-        "n": 674
+        "n": 673
       },
       {
         "y": 2022,
@@ -20111,7 +20111,7 @@ export const journals = [
       },
       {
         "y": 2024,
-        "n": 781
+        "n": 782
       },
       {
         "y": 2025,
@@ -20119,7 +20119,7 @@ export const journals = [
       }
     ],
     "cites": 7.7,
-    "h": 494,
+    "h": 495,
     "oa": "https://openalex.org/S184954342",
     "link": "https://dblp.org/db/journals/tac/index.html"
   },
@@ -20140,15 +20140,15 @@ export const journals = [
       },
       {
         "y": 2017,
-        "n": 542
+        "n": 541
       },
       {
         "y": 2018,
-        "n": 561
+        "n": 559
       },
       {
         "y": 2019,
-        "n": 571
+        "n": 574
       },
       {
         "y": 2020,
@@ -20193,35 +20193,35 @@ export const journals = [
     "subs": [
       {
         "y": 2016,
-        "n": 140
+        "n": 138
       },
       {
         "y": 2017,
-        "n": 157
+        "n": 162
       },
       {
         "y": 2018,
-        "n": 178
+        "n": 176
       },
       {
         "y": 2019,
-        "n": 165
+        "n": 163
       },
       {
         "y": 2020,
-        "n": 147
+        "n": 150
       },
       {
         "y": 2021,
-        "n": 190
+        "n": 193
       },
       {
         "y": 2022,
-        "n": 157
+        "n": 155
       },
       {
         "y": 2023,
-        "n": 147
+        "n": 149
       },
       {
         "y": 2024,
@@ -20232,7 +20232,7 @@ export const journals = [
         "n": 162
       }
     ],
-    "cites": 4.0,
+    "cites": 4.1,
     "h": 209,
     "oa": "https://openalex.org/S897311980",
     "link": "https://dblp.org/db/journals/siamco/index.html"
@@ -20445,15 +20445,15 @@ export const journals = [
       },
       {
         "y": 2022,
-        "n": 170
+        "n": 161
       },
       {
         "y": 2023,
-        "n": 173
+        "n": 181
       },
       {
         "y": 2024,
-        "n": 221
+        "n": 223
       },
       {
         "y": 2025,
@@ -20604,7 +20604,7 @@ export const journals = [
       },
       {
         "y": 2019,
-        "n": 499
+        "n": 498
       },
       {
         "y": 2020,
@@ -20612,7 +20612,7 @@ export const journals = [
       },
       {
         "y": 2021,
-        "n": 545
+        "n": 544
       },
       {
         "y": 2022,
@@ -20624,11 +20624,11 @@ export const journals = [
       },
       {
         "y": 2024,
-        "n": 651
+        "n": 652
       },
       {
         "y": 2025,
-        "n": 663
+        "n": 664
       }
     ],
     "cites": 4.0,
@@ -20673,15 +20673,15 @@ export const journals = [
       },
       {
         "y": 2022,
-        "n": 257
+        "n": 252
       },
       {
         "y": 2023,
-        "n": 305
+        "n": 310
       },
       {
         "y": 2024,
-        "n": 376
+        "n": 377
       },
       {
         "y": 2025,
@@ -20783,15 +20783,15 @@ export const journals = [
       },
       {
         "y": 2021,
-        "n": 967
+        "n": 966
       },
       {
         "y": 2022,
-        "n": 1121
+        "n": 1120
       },
       {
         "y": 2023,
-        "n": 973
+        "n": 975
       },
       {
         "y": 2024,
@@ -20840,11 +20840,11 @@ export const journals = [
       },
       {
         "y": 2017,
-        "n": 1191
+        "n": 1188
       },
       {
         "y": 2018,
-        "n": 1396
+        "n": 1399
       },
       {
         "y": 2019,
@@ -20852,19 +20852,19 @@ export const journals = [
       },
       {
         "y": 2020,
-        "n": 903
+        "n": 905
       },
       {
         "y": 2021,
-        "n": 838
+        "n": 835
       },
       {
         "y": 2022,
-        "n": 857
+        "n": 846
       },
       {
         "y": 2023,
-        "n": 767
+        "n": 786
       },
       {
         "y": 2024,
@@ -20875,8 +20875,8 @@ export const journals = [
         "n": 777
       }
     ],
-    "cites": 4.2,
-    "h": 253,
+    "cites": 4.1,
+    "h": 254,
     "oa": "https://openalex.org/S24688465",
     "link": ""
   },
@@ -20913,19 +20913,19 @@ export const journals = [
       },
       {
         "y": 2022,
-        "n": 57
+        "n": 56
       },
       {
         "y": 2023,
-        "n": 62
+        "n": 61
       },
       {
         "y": 2024,
-        "n": 82
+        "n": 83
       },
       {
         "y": 2025,
-        "n": 77
+        "n": 78
       }
     ],
     "cites": 3.5,
@@ -21003,7 +21003,7 @@ export const journals = [
     "subs": [
       {
         "y": 2016,
-        "n": 109
+        "n": 108
       },
       {
         "y": 2017,
@@ -21011,7 +21011,7 @@ export const journals = [
       },
       {
         "y": 2018,
-        "n": 789
+        "n": 790
       },
       {
         "y": 2019,
@@ -21023,11 +21023,11 @@ export const journals = [
       },
       {
         "y": 2021,
-        "n": 1612
+        "n": 1611
       },
       {
         "y": 2022,
-        "n": 626
+        "n": 627
       },
       {
         "y": 2023,
@@ -21080,7 +21080,7 @@ export const journals = [
       },
       {
         "y": 2021,
-        "n": 29
+        "n": 28
       },
       {
         "y": 2022,
@@ -21096,7 +21096,7 @@ export const journals = [
       },
       {
         "y": 2025,
-        "n": 22
+        "n": 23
       }
     ],
     "cites": 2.1,
@@ -21182,11 +21182,11 @@ export const journals = [
       },
       {
         "y": 2018,
-        "n": 52
+        "n": 51
       },
       {
         "y": 2019,
-        "n": 130
+        "n": 131
       },
       {
         "y": 2020,
@@ -21194,11 +21194,11 @@ export const journals = [
       },
       {
         "y": 2021,
-        "n": 100
+        "n": 99
       },
       {
         "y": 2022,
-        "n": 85
+        "n": 86
       },
       {
         "y": 2023,
@@ -21235,7 +21235,7 @@ export const journals = [
       },
       {
         "y": 2017,
-        "n": 75
+        "n": 76
       },
       {
         "y": 2018,
@@ -21251,7 +21251,7 @@ export const journals = [
       },
       {
         "y": 2021,
-        "n": 85
+        "n": 86
       },
       {
         "y": 2022,
@@ -21292,7 +21292,7 @@ export const journals = [
       },
       {
         "y": 2017,
-        "n": 32
+        "n": 31
       },
       {
         "y": 2018,
@@ -21304,7 +21304,7 @@ export const journals = [
       },
       {
         "y": 2020,
-        "n": 37
+        "n": 36
       },
       {
         "y": 2021,
@@ -21312,7 +21312,7 @@ export const journals = [
       },
       {
         "y": 2022,
-        "n": 60
+        "n": 62
       },
       {
         "y": 2023,
@@ -21369,7 +21369,7 @@ export const journals = [
       },
       {
         "y": 2022,
-        "n": 63
+        "n": 62
       },
       {
         "y": 2023,
@@ -21377,7 +21377,7 @@ export const journals = [
       },
       {
         "y": 2024,
-        "n": 49
+        "n": 50
       },
       {
         "y": 2025,
@@ -21467,11 +21467,11 @@ export const journals = [
       },
       {
         "y": 2018,
-        "n": 230
+        "n": 231
       },
       {
         "y": 2019,
-        "n": 210
+        "n": 209
       },
       {
         "y": 2020,
@@ -21532,15 +21532,15 @@ export const journals = [
       },
       {
         "y": 2020,
-        "n": 158
+        "n": 155
       },
       {
         "y": 2021,
-        "n": 149
+        "n": 151
       },
       {
         "y": 2022,
-        "n": 140
+        "n": 142
       },
       {
         "y": 2023,
@@ -21577,11 +21577,11 @@ export const journals = [
       },
       {
         "y": 2017,
-        "n": 118
+        "n": 117
       },
       {
         "y": 2018,
-        "n": 136
+        "n": 135
       },
       {
         "y": 2019,
@@ -21589,11 +21589,11 @@ export const journals = [
       },
       {
         "y": 2020,
-        "n": 147
+        "n": 145
       },
       {
         "y": 2021,
-        "n": 136
+        "n": 140
       },
       {
         "y": 2022,
@@ -21642,11 +21642,11 @@ export const journals = [
       },
       {
         "y": 2019,
-        "n": 123
+        "n": 122
       },
       {
         "y": 2020,
-        "n": 127
+        "n": 128
       },
       {
         "y": 2021,
@@ -21687,46 +21687,46 @@ export const journals = [
     "subs": [
       {
         "y": 2016,
-        "n": 134
+        "n": 124
       },
       {
         "y": 2017,
-        "n": 119
+        "n": 113
       },
       {
         "y": 2018,
-        "n": 103
+        "n": 92
       },
       {
         "y": 2019,
-        "n": 109
+        "n": 104
       },
       {
         "y": 2020,
-        "n": 148
+        "n": 142
       },
       {
         "y": 2021,
-        "n": 174
+        "n": 183
       },
       {
         "y": 2022,
-        "n": 206
+        "n": 221
       },
       {
         "y": 2023,
-        "n": 154
+        "n": 171
       },
       {
         "y": 2024,
-        "n": 138
+        "n": 146
       },
       {
         "y": 2025,
-        "n": 146
+        "n": 148
       }
     ],
-    "cites": 5.9,
+    "cites": 6.1,
     "h": 334,
     "oa": "https://openalex.org/S125775545",
     "link": "https://dblp.org/db/journals/ior/index.html"
@@ -21744,46 +21744,46 @@ export const journals = [
     "subs": [
       {
         "y": 2016,
-        "n": 408
+        "n": 377
       },
       {
         "y": 2017,
-        "n": 390
+        "n": 327
       },
       {
         "y": 2018,
-        "n": 266
+        "n": 188
       },
       {
         "y": 2019,
-        "n": 406
+        "n": 308
       },
       {
         "y": 2020,
-        "n": 481
+        "n": 421
       },
       {
         "y": 2021,
-        "n": 410
+        "n": 452
       },
       {
         "y": 2022,
-        "n": 382
+        "n": 439
       },
       {
         "y": 2023,
-        "n": 328
+        "n": 465
       },
       {
         "y": 2024,
-        "n": 366
+        "n": 482
       },
       {
         "y": 2025,
-        "n": 458
+        "n": 529
       }
     ],
-    "cites": 9.6,
+    "cites": 10.5,
     "h": 533,
     "oa": "https://openalex.org/S33323087",
     "link": "https://dblp.org/db/journals/mansci/index.html"
@@ -21801,35 +21801,35 @@ export const journals = [
     "subs": [
       {
         "y": 2016,
-        "n": 64
+        "n": 63
       },
       {
         "y": 2017,
-        "n": 49
+        "n": 50
       },
       {
         "y": 2018,
-        "n": 47
+        "n": 44
       },
       {
         "y": 2019,
-        "n": 81
+        "n": 83
       },
       {
         "y": 2020,
-        "n": 110
+        "n": 107
       },
       {
         "y": 2021,
-        "n": 124
+        "n": 123
       },
       {
         "y": 2022,
-        "n": 169
+        "n": 170
       },
       {
         "y": 2023,
-        "n": 178
+        "n": 182
       },
       {
         "y": 2024,
@@ -21837,7 +21837,7 @@ export const journals = [
       },
       {
         "y": 2025,
-        "n": 215
+        "n": 217
       }
     ],
     "cites": 2.5,
@@ -21858,7 +21858,7 @@ export const journals = [
     "subs": [
       {
         "y": 2016,
-        "n": 45
+        "n": 44
       },
       {
         "y": 2017,
@@ -21866,7 +21866,7 @@ export const journals = [
       },
       {
         "y": 2018,
-        "n": 45
+        "n": 46
       },
       {
         "y": 2019,
@@ -21898,7 +21898,7 @@ export const journals = [
       }
     ],
     "cites": 7.9,
-    "h": 247,
+    "h": 248,
     "oa": "https://openalex.org/S160107561",
     "link": "https://dblp.org/db/journals/siamrev/index.html"
   },
@@ -21931,7 +21931,7 @@ export const journals = [
       },
       {
         "y": 2020,
-        "n": 241
+        "n": 240
       },
       {
         "y": 2021,
@@ -21939,7 +21939,7 @@ export const journals = [
       },
       {
         "y": 2022,
-        "n": 224
+        "n": 225
       },
       {
         "y": 2023,
@@ -22049,15 +22049,15 @@ export const journals = [
       },
       {
         "y": 2021,
-        "n": 682
+        "n": 676
       },
       {
         "y": 2022,
-        "n": 811
+        "n": 823
       },
       {
         "y": 2023,
-        "n": 659
+        "n": 680
       },
       {
         "y": 2024,
@@ -22069,7 +22069,7 @@ export const journals = [
       }
     ],
     "cites": 5.1,
-    "h": 456,
+    "h": 457,
     "oa": "https://openalex.org/S148709879",
     "link": "https://dblp.org/db/journals/jcphy/index.html"
   },
@@ -22094,31 +22094,31 @@ export const journals = [
       },
       {
         "y": 2018,
-        "n": 550
+        "n": 544
       },
       {
         "y": 2019,
-        "n": 500
+        "n": 499
       },
       {
         "y": 2020,
-        "n": 433
+        "n": 435
       },
       {
         "y": 2021,
-        "n": 409
+        "n": 404
       },
       {
         "y": 2022,
-        "n": 369
-      },
-      {
-        "y": 2023,
         "n": 372
       },
       {
+        "y": 2023,
+        "n": 378
+      },
+      {
         "y": 2024,
-        "n": 339
+        "n": 340
       },
       {
         "y": 2025,
@@ -22167,11 +22167,11 @@ export const journals = [
       },
       {
         "y": 2022,
-        "n": 248
+        "n": 247
       },
       {
         "y": 2023,
-        "n": 294
+        "n": 295
       },
       {
         "y": 2024,
@@ -22183,7 +22183,7 @@ export const journals = [
       }
     ],
     "cites": 18.1,
-    "h": 643,
+    "h": 644,
     "oa": "https://openalex.org/S2298632",
     "link": ""
   },
@@ -22240,7 +22240,7 @@ export const journals = [
       }
     ],
     "cites": 4.0,
-    "h": 331,
+    "h": 332,
     "oa": "https://openalex.org/S123144817",
     "link": ""
   },
@@ -22338,7 +22338,7 @@ export const journals = [
       },
       {
         "y": 2022,
-        "n": 460
+        "n": 459
       },
       {
         "y": 2023,
@@ -22346,7 +22346,7 @@ export const journals = [
       },
       {
         "y": 2024,
-        "n": 393
+        "n": 394
       },
       {
         "y": 2025,
@@ -22383,11 +22383,11 @@ export const journals = [
       },
       {
         "y": 2019,
-        "n": 713
+        "n": 710
       },
       {
         "y": 2020,
-        "n": 771
+        "n": 773
       },
       {
         "y": 2021,
@@ -22395,7 +22395,7 @@ export const journals = [
       },
       {
         "y": 2022,
-        "n": 910
+        "n": 911
       },
       {
         "y": 2023,
@@ -22436,35 +22436,35 @@ export const journals = [
       },
       {
         "y": 2018,
-        "n": 4061
+        "n": 4060
       },
       {
         "y": 2019,
-        "n": 4867
+        "n": 4864
       },
       {
         "y": 2020,
-        "n": 6199
+        "n": 6198
       },
       {
         "y": 2021,
-        "n": 7293
+        "n": 7290
       },
       {
         "y": 2022,
-        "n": 7486
+        "n": 7488
       },
       {
         "y": 2023,
-        "n": 10478
+        "n": 10482
       },
       {
         "y": 2024,
-        "n": 20679
+        "n": 20681
       },
       {
         "y": 2025,
-        "n": 18033
+        "n": 18036
       }
     ],
     "cites": 6.7,
@@ -22501,7 +22501,7 @@ export const journals = [
       },
       {
         "y": 2020,
-        "n": 64
+        "n": 63
       },
       {
         "y": 2021,
@@ -22513,7 +22513,7 @@ export const journals = [
       },
       {
         "y": 2023,
-        "n": 79
+        "n": 80
       },
       {
         "y": 2024,
@@ -22546,7 +22546,7 @@ export const journals = [
       },
       {
         "y": 2017,
-        "n": 231
+        "n": 230
       },
       {
         "y": 2018,
@@ -22554,7 +22554,7 @@ export const journals = [
       },
       {
         "y": 2019,
-        "n": 224
+        "n": 225
       },
       {
         "y": 2020,
@@ -22656,7 +22656,7 @@ export const journals = [
     "subs": [
       {
         "y": 2016,
-        "n": 191
+        "n": 190
       },
       {
         "y": 2017,
@@ -22664,7 +22664,7 @@ export const journals = [
       },
       {
         "y": 2018,
-        "n": 201
+        "n": 202
       },
       {
         "y": 2019,
@@ -22672,23 +22672,23 @@ export const journals = [
       },
       {
         "y": 2020,
-        "n": 237
+        "n": 236
       },
       {
         "y": 2021,
-        "n": 271
+        "n": 270
       },
       {
         "y": 2022,
-        "n": 305
+        "n": 306
       },
       {
         "y": 2023,
-        "n": 331
+        "n": 332
       },
       {
         "y": 2024,
-        "n": 302
+        "n": 303
       },
       {
         "y": 2025,
@@ -22713,15 +22713,15 @@ export const journals = [
     "subs": [
       {
         "y": 2016,
-        "n": 246
+        "n": 244
       },
       {
         "y": 2017,
-        "n": 261
+        "n": 264
       },
       {
         "y": 2018,
-        "n": 253
+        "n": 254
       },
       {
         "y": 2019,
@@ -22729,19 +22729,19 @@ export const journals = [
       },
       {
         "y": 2020,
-        "n": 321
+        "n": 320
       },
       {
         "y": 2021,
-        "n": 339
+        "n": 336
       },
       {
         "y": 2022,
-        "n": 273
+        "n": 274
       },
       {
         "y": 2023,
-        "n": 240
+        "n": 246
       },
       {
         "y": 2024,
@@ -22752,7 +22752,7 @@ export const journals = [
         "n": 284
       }
     ],
-    "cites": 4.4,
+    "cites": 4.3,
     "h": 392,
     "oa": "https://openalex.org/S88198767",
     "link": ""
@@ -22786,7 +22786,7 @@ export const journals = [
       },
       {
         "y": 2020,
-        "n": 202
+        "n": 201
       },
       {
         "y": 2021,
@@ -22794,7 +22794,7 @@ export const journals = [
       },
       {
         "y": 2022,
-        "n": 158
+        "n": 157
       },
       {
         "y": 2023,
@@ -22802,7 +22802,7 @@ export const journals = [
       },
       {
         "y": 2024,
-        "n": 145
+        "n": 147
       },
       {
         "y": 2025,
@@ -22892,19 +22892,19 @@ export const journals = [
       },
       {
         "y": 2018,
-        "n": 1423
+        "n": 1422
       },
       {
         "y": 2019,
-        "n": 1378
+        "n": 1379
       },
       {
         "y": 2020,
-        "n": 1563
+        "n": 1562
       },
       {
         "y": 2021,
-        "n": 1174
+        "n": 1175
       },
       {
         "y": 2022,
@@ -23014,11 +23014,11 @@ export const journals = [
       },
       {
         "y": 2020,
-        "n": 247
+        "n": 246
       },
       {
         "y": 2021,
-        "n": 247
+        "n": 248
       },
       {
         "y": 2022,
@@ -23189,7 +23189,7 @@ export const journals = [
       },
       {
         "y": 2021,
-        "n": 329
+        "n": 328
       },
       {
         "y": 2022,
@@ -23197,7 +23197,7 @@ export const journals = [
       },
       {
         "y": 2023,
-        "n": 249
+        "n": 250
       },
       {
         "y": 2024,
@@ -23209,7 +23209,7 @@ export const journals = [
       }
     ],
     "cites": 10.9,
-    "h": 252,
+    "h": 253,
     "oa": "https://openalex.org/S129839026",
     "link": "https://dblp.org/db/journals/jamia/index.html"
   },
@@ -23238,7 +23238,7 @@ export const journals = [
       },
       {
         "y": 2019,
-        "n": 112
+        "n": 111
       },
       {
         "y": 2020,
@@ -23250,23 +23250,23 @@ export const journals = [
       },
       {
         "y": 2022,
-        "n": 138
+        "n": 134
       },
       {
         "y": 2023,
-        "n": 137
+        "n": 141
       },
       {
         "y": 2024,
-        "n": 149
+        "n": 150
       },
       {
         "y": 2025,
         "n": 107
       }
     ],
-    "cites": 20.4,
-    "h": 146,
+    "cites": 20.5,
+    "h": 147,
     "oa": "https://openalex.org/S4210237014",
     "link": ""
   },
@@ -23295,7 +23295,7 @@ export const journals = [
       },
       {
         "y": 2019,
-        "n": 133
+        "n": 132
       },
       {
         "y": 2020,
@@ -23311,7 +23311,7 @@ export const journals = [
       },
       {
         "y": 2023,
-        "n": 238
+        "n": 239
       },
       {
         "y": 2024,
@@ -23364,11 +23364,11 @@ export const journals = [
       },
       {
         "y": 2022,
-        "n": 302
+        "n": 301
       },
       {
         "y": 2023,
-        "n": 272
+        "n": 273
       },
       {
         "y": 2024,
@@ -23494,7 +23494,7 @@ export const journals = [
       }
     ],
     "cites": 4.4,
-    "h": 335,
+    "h": 336,
     "oa": "https://openalex.org/S5240358",
     "link": "https://dblp.org/db/journals/tbe/index.html"
   },
@@ -23535,7 +23535,7 @@ export const journals = [
       },
       {
         "y": 2022,
-        "n": 554
+        "n": 553
       },
       {
         "y": 2023,
@@ -23543,7 +23543,7 @@ export const journals = [
       },
       {
         "y": 2024,
-        "n": 874
+        "n": 875
       },
       {
         "y": 2025,
@@ -23584,19 +23584,19 @@ export const journals = [
       },
       {
         "y": 2020,
-        "n": 273
+        "n": 272
       },
       {
         "y": 2021,
-        "n": 262
+        "n": 263
       },
       {
         "y": 2022,
-        "n": 249
+        "n": 248
       },
       {
         "y": 2023,
-        "n": 269
+        "n": 270
       },
       {
         "y": 2024,
@@ -23637,15 +23637,15 @@ export const journals = [
       },
       {
         "y": 2019,
-        "n": 61
+        "n": 60
       },
       {
         "y": 2020,
-        "n": 39
+        "n": 38
       },
       {
         "y": 2021,
-        "n": 68
+        "n": 70
       },
       {
         "y": 2022,
@@ -23690,27 +23690,27 @@ export const journals = [
       },
       {
         "y": 2018,
-        "n": 492
+        "n": 491
       },
       {
         "y": 2019,
-        "n": 538
+        "n": 539
       },
       {
         "y": 2020,
-        "n": 687
+        "n": 686
       },
       {
         "y": 2021,
-        "n": 580
+        "n": 579
       },
       {
         "y": 2022,
-        "n": 594
+        "n": 596
       },
       {
         "y": 2023,
-        "n": 518
+        "n": 520
       },
       {
         "y": 2024,
@@ -23755,11 +23755,11 @@ export const journals = [
       },
       {
         "y": 2020,
-        "n": 281
+        "n": 280
       },
       {
         "y": 2021,
-        "n": 251
+        "n": 250
       },
       {
         "y": 2022,
@@ -23767,7 +23767,7 @@ export const journals = [
       },
       {
         "y": 2023,
-        "n": 242
+        "n": 244
       },
       {
         "y": 2024,
@@ -23779,7 +23779,7 @@ export const journals = [
       }
     ],
     "cites": 8.1,
-    "h": 182,
+    "h": 183,
     "oa": "https://openalex.org/S50690046",
     "link": ""
   },
@@ -23877,11 +23877,11 @@ export const journals = [
       },
       {
         "y": 2022,
-        "n": 80
+        "n": 77
       },
       {
         "y": 2023,
-        "n": 83
+        "n": 86
       },
       {
         "y": 2024,
@@ -24032,15 +24032,15 @@ export const journals = [
       },
       {
         "y": 2021,
-        "n": 2
+        "n": 1
       },
       {
         "y": 2022,
-        "n": 103
+        "n": 102
       },
       {
         "y": 2023,
-        "n": 182
+        "n": 184
       },
       {
         "y": 2024,
@@ -24077,27 +24077,27 @@ export const journals = [
       },
       {
         "y": 2018,
-        "n": 820
+        "n": 817
       },
       {
         "y": 2019,
-        "n": 677
+        "n": 707
       },
       {
         "y": 2020,
-        "n": 873
+        "n": 880
       },
       {
         "y": 2021,
-        "n": 794
+        "n": 816
       },
       {
         "y": 2022,
-        "n": 819
+        "n": 838
       },
       {
         "y": 2023,
-        "n": 780
+        "n": 801
       },
       {
         "y": 2024,
@@ -24109,7 +24109,7 @@ export const journals = [
       }
     ],
     "cites": 10.6,
-    "h": 442,
+    "h": 443,
     "oa": "https://openalex.org/S64016596",
     "link": ""
   },
@@ -24150,11 +24150,11 @@ export const journals = [
       },
       {
         "y": 2022,
-        "n": 1074
+        "n": 1073
       },
       {
         "y": 2023,
-        "n": 1074
+        "n": 1075
       },
       {
         "y": 2024,
@@ -24187,11 +24187,11 @@ export const journals = [
       },
       {
         "y": 2017,
-        "n": 615
+        "n": 614
       },
       {
         "y": 2018,
-        "n": 564
+        "n": 565
       },
       {
         "y": 2019,
@@ -24336,8 +24336,8 @@ export const journals = [
         "n": 315
       }
     ],
-    "cites": 10.5,
-    "h": 214,
+    "cites": 10.6,
+    "h": 215,
     "oa": "https://openalex.org/S201762130",
     "link": ""
   },
@@ -24374,19 +24374,19 @@ export const journals = [
       },
       {
         "y": 2021,
-        "n": 660
+        "n": 655
       },
       {
         "y": 2022,
-        "n": 1069
+        "n": 1059
       },
       {
         "y": 2023,
-        "n": 880
+        "n": 896
       },
       {
         "y": 2024,
-        "n": 1197
+        "n": 1199
       },
       {
         "y": 2025,
@@ -24415,7 +24415,7 @@ export const journals = [
       },
       {
         "y": 2017,
-        "n": 1654
+        "n": 1653
       },
       {
         "y": 2018,
@@ -24427,19 +24427,19 @@ export const journals = [
       },
       {
         "y": 2020,
-        "n": 1679
+        "n": 1677
       },
       {
         "y": 2021,
-        "n": 1498
+        "n": 1499
       },
       {
         "y": 2022,
-        "n": 1734
+        "n": 1726
       },
       {
         "y": 2023,
-        "n": 1793
+        "n": 1803
       },
       {
         "y": 2024,
@@ -24451,7 +24451,7 @@ export const journals = [
       }
     ],
     "cites": 15.0,
-    "h": 420,
+    "h": 421,
     "oa": "https://openalex.org/S109565702",
     "link": ""
   },
@@ -24761,7 +24761,7 @@ export const journals = [
       },
       {
         "y": 2019,
-        "n": 124
+        "n": 125
       },
       {
         "y": 2020,
@@ -24960,7 +24960,7 @@ export const journals = [
       }
     ],
     "cites": 13.2,
-    "h": 136,
+    "h": 137,
     "oa": "https://openalex.org/S2738600312",
     "link": ""
   },
@@ -25001,11 +25001,11 @@ export const journals = [
       },
       {
         "y": 2022,
-        "n": 2415
+        "n": 2414
       },
       {
         "y": 2023,
-        "n": 2144
+        "n": 2145
       },
       {
         "y": 2024,
@@ -25156,11 +25156,11 @@ export const journals = [
       },
       {
         "y": 2018,
-        "n": 2948
+        "n": 2947
       },
       {
         "y": 2019,
-        "n": 2774
+        "n": 2775
       },
       {
         "y": 2020,
@@ -25831,11 +25831,11 @@ export const journals = [
       },
       {
         "y": 2022,
-        "n": 462
+        "n": 461
       },
       {
         "y": 2023,
-        "n": 511
+        "n": 512
       },
       {
         "y": 2024,
@@ -25900,7 +25900,7 @@ export const journals = [
       },
       {
         "y": 2025,
-        "n": 316
+        "n": 318
       }
     ],
     "cites": 4.2,
@@ -26002,11 +26002,11 @@ export const journals = [
       },
       {
         "y": 2022,
-        "n": 19
+        "n": 18
       },
       {
         "y": 2023,
-        "n": 18
+        "n": 19
       },
       {
         "y": 2024,
@@ -26017,7 +26017,7 @@ export const journals = [
         "n": 26
       }
     ],
-    "cites": 4.1,
+    "cites": 4.0,
     "h": 73,
     "oa": "https://openalex.org/S55152591",
     "link": "https://dblp.org/db/journals/ivs/index.html"
@@ -26055,7 +26055,7 @@ export const journals = [
       },
       {
         "y": 2021,
-        "n": 49
+        "n": 48
       },
       {
         "y": 2022,
@@ -26063,7 +26063,7 @@ export const journals = [
       },
       {
         "y": 2023,
-        "n": 42
+        "n": 43
       },
       {
         "y": 2024,
@@ -26074,7 +26074,7 @@ export const journals = [
         "n": 44
       }
     ],
-    "cites": 1.5,
+    "cites": 1.8,
     "h": 214,
     "oa": "https://openalex.org/S35579339",
     "link": ""
@@ -26108,7 +26108,7 @@ export const journals = [
       },
       {
         "y": 2020,
-        "n": 46
+        "n": 45
       },
       {
         "y": 2021,
@@ -26120,7 +26120,7 @@ export const journals = [
       },
       {
         "y": 2023,
-        "n": 38
+        "n": 39
       },
       {
         "y": 2024,
@@ -26381,11 +26381,11 @@ export const journals = [
       },
       {
         "y": 2017,
-        "n": 95
+        "n": 94
       },
       {
         "y": 2018,
-        "n": 89
+        "n": 90
       },
       {
         "y": 2019,
@@ -26417,7 +26417,7 @@ export const journals = [
       }
     ],
     "cites": 2.6,
-    "h": 179,
+    "h": 180,
     "oa": "https://openalex.org/S147691735",
     "link": ""
   },
@@ -26458,7 +26458,7 @@ export const journals = [
       },
       {
         "y": 2022,
-        "n": 35
+        "n": 34
       },
       {
         "y": 2023,
@@ -26466,14 +26466,14 @@ export const journals = [
       },
       {
         "y": 2024,
-        "n": 50
+        "n": 51
       },
       {
         "y": 2025,
         "n": 51
       }
     ],
-    "cites": 11.9,
+    "cites": 11.8,
     "h": 97,
     "oa": "https://openalex.org/S160466889",
     "link": ""
@@ -26495,7 +26495,7 @@ export const journals = [
       },
       {
         "y": 2017,
-        "n": 48
+        "n": 49
       },
       {
         "y": 2018,
@@ -26503,23 +26503,23 @@ export const journals = [
       },
       {
         "y": 2019,
-        "n": 48
+        "n": 47
       },
       {
         "y": 2020,
-        "n": 52
+        "n": 51
       },
       {
         "y": 2021,
-        "n": 52
+        "n": 54
       },
       {
         "y": 2022,
-        "n": 112
+        "n": 111
       },
       {
         "y": 2023,
-        "n": 86
+        "n": 87
       },
       {
         "y": 2024,
@@ -26530,7 +26530,7 @@ export const journals = [
         "n": 183
       }
     ],
-    "cites": 8.8,
+    "cites": 8.9,
     "h": 106,
     "oa": "https://openalex.org/S23735784",
     "link": ""
@@ -27175,7 +27175,7 @@ export const journals = [
     "subs": [
       {
         "y": 2016,
-        "n": 66
+        "n": 65
       },
       {
         "y": 2017,
@@ -27525,7 +27525,7 @@ export const journals = [
       },
       {
         "y": 2017,
-        "n": 138
+        "n": 139
       },
       {
         "y": 2018,
@@ -27675,7 +27675,7 @@ export const journals = [
       }
     ],
     "cites": 7.4,
-    "h": 320,
+    "h": 321,
     "oa": "https://openalex.org/S196139623",
     "link": "https://dblp.org/db/journals/ai/index.html"
   },
@@ -27788,7 +27788,7 @@ export const journals = [
         "n": 285
       }
     ],
-    "cites": 18.2,
+    "cites": 18.3,
     "h": 316,
     "oa": "https://openalex.org/S25538012",
     "link": "https://dblp.org/db/journals/ijcv/index.html"
@@ -28001,11 +28001,11 @@ export const journals = [
       },
       {
         "y": 2022,
-        "n": 1093
+        "n": 1092
       },
       {
         "y": 2023,
-        "n": 1036
+        "n": 1037
       },
       {
         "y": 2024,
@@ -28017,7 +28017,7 @@ export const journals = [
       }
     ],
     "cites": 13.0,
-    "h": 266,
+    "h": 267,
     "oa": "https://openalex.org/S4210175523",
     "link": "https://dblp.org/db/journals/tnn/index.html"
   },

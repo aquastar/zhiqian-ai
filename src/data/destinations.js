@@ -3,7 +3,7 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-12-02.
+// Built 2026-12-03.
 export const destinations = {
  "items": [
   {
@@ -2222,7 +2222,7 @@ export const destinations = {
    "core": "A",
    "sub": "SC",
    "deadline": "2026-12-02",
-   "open": true,
+   "open": false,
    "link": "https://dsn2027-berlin.github.io/",
    "q": "berlin, germany berlin germany ",
    "field": "Security, other",
@@ -2778,7 +2778,7 @@ export const destinations = {
    "core": "A",
    "sub": "SC",
    "deadline": "2026-12-02",
-   "open": true,
+   "open": false,
    "link": "https://eurosp2027.ieee-security.org/",
    "q": "madrid, spain madrid spain ",
    "field": "Security, other",
@@ -2842,7 +2842,7 @@ export const destinations = {
    "core": "B",
    "sub": "CG",
    "deadline": "2026-12-02",
-   "open": true,
+   "open": false,
    "link": "https://eurovis27.github.io/web/",
    "q": "stuttgart, germany stuttgart germany ",
    "field": "Visualization",
@@ -4863,7 +4863,7 @@ export const destinations = {
    "desc": "International Conference on Medical Image Computing and Computer Assisted Intervention",
    "year": 2027,
    "place": "Auckland, New Zealand",
-   "date": "September 26 - October 1, 2027",
+   "date": "September 28-30, 2027",
    "city": "Auckland",
    "country": "New Zealand",
    "dest": "Australia & NZ",
@@ -4871,8 +4871,8 @@ export const destinations = {
    "ccf": "B",
    "core": "A",
    "sub": "MX",
-   "deadline": "",
-   "open": false,
+   "deadline": "2027-02-25",
+   "open": true,
    "link": "https://conferences.miccai.org/2027/en/",
    "q": "auckland, new zealand auckland new zealand ",
    "field": "Biomedical",
@@ -5571,6 +5571,34 @@ export const destinations = {
    ],
    "lat": 52.0114,
    "lon": 4.3584
+  },
+  {
+   "title": "PG",
+   "desc": "Pacific Graphics, The Pacific Conference on Computer Graphics and Applications",
+   "year": 2027,
+   "place": "Hong Kong, China",
+   "date": "October 10-13, 2027",
+   "city": "Hong Kong",
+   "country": "Hong Kong",
+   "dest": "Hong Kong",
+   "icon": "city",
+   "ccf": "B",
+   "core": "N",
+   "sub": "CG",
+   "deadline": "",
+   "open": false,
+   "link": "https://pacificgraphics2027.github.io/",
+   "q": "hong kong, china hong kong hong kong ",
+   "field": "Graphics & multimedia",
+   "group": "computing",
+   "honors": [
+    {
+     "t": "CCF B",
+     "k": "ccf-b"
+    }
+   ],
+   "lat": 22.2818,
+   "lon": 114.1583
   },
   {
    "title": "PKC",
@@ -6626,7 +6654,7 @@ export const destinations = {
    "core": "A",
    "sub": "CT",
    "deadline": "2026-12-02",
-   "open": true,
+   "open": false,
    "link": "https://cgweek27.computational-geometry.org/",
    "q": "bengaluru, india bengaluru india ",
    "field": "Theoretical CS",
@@ -7456,7 +7484,7 @@ export const destinations = {
   {
    "name": "Hong Kong",
    "icon": "city",
-   "n": 5
+   "n": 6
   },
   {
    "name": "Montreal",
