@@ -6,7 +6,7 @@
     "opportunities": 20,
     "early_signals": 0,
     "registry": 335,
-    "watchlist": 279
+    "watchlist": 280
   },
   "opportunities": [
     {
@@ -9393,6 +9393,15 @@
       "typical_cycle": "Unknown",
       "access": "unknown",
       "why_niche_or_notes": "Past Data-Driven Discovery Investigator competition was open to US researchers but no current call found. Douglas Kelley (UR, ENG, full) lists it"
+    },
+    {
+      "funder": "DoD SBIR/STTR (DSIP topics)",
+      "category": "defense_niche",
+      "opportunities_url": "https://www.dodsbirsttr.mil/topics-app/",
+      "url_verified": "Y",
+      "typical_cycle": "Monthly topic releases on the first Wednesday, about 3 to 4 weeks pre-release then about 4 weeks open",
+      "access": "partner",
+      "why_niche_or_notes": "All DoD SBIR and STTR topics in one portal. Awards go to a US small business. STTR needs a research institution doing at least 30 percent of the work, so RIT joins as the partner. JS page, use the topics-api JSON or component pages. Swept every week by Layer 2d"
     }
   ]
 }
