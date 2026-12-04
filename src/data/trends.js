@@ -2234,7 +2234,7 @@ export const trends = {
    "built": "2026-11-29"
   },
   "psych": {
-   "total": 1280,
+   "total": 1261,
    "journals": 7,
    "confs": [],
    "missing": [],
@@ -2242,57 +2242,57 @@ export const trends = {
     {
      "label": "individual differences",
      "id": "individual-differences",
-     "n": 62,
-     "share": 4.8,
-     "growth": 48,
+     "n": 65,
+     "share": 5.2,
+     "growth": 36,
      "papers": 10
     },
     {
      "label": "decision-making",
      "id": "decision-making",
-     "n": 41,
-     "share": 3.2,
-     "growth": 18,
+     "n": 45,
+     "share": 3.6,
+     "growth": 28,
      "papers": 10
     },
     {
      "label": "working memory",
      "id": "working-memory",
-     "n": 37,
-     "share": 2.9,
-     "growth": 13,
+     "n": 35,
+     "share": 2.8,
+     "growth": 5,
      "papers": 10
     },
     {
      "label": "episodic memory",
      "id": "episodic-memory",
-     "n": 33,
-     "share": 2.6,
-     "growth": 54,
+     "n": 34,
+     "share": 2.7,
+     "growth": 66,
      "papers": 10
     },
     {
      "label": "eye movements",
      "id": "eye-movements",
-     "n": 32,
+     "n": 31,
      "share": 2.5,
-     "growth": 65,
-     "papers": 10
-    },
-    {
-     "label": "metacognition",
-     "id": "metacognition",
-     "n": 27,
-     "share": 2.1,
-     "growth": 6,
+     "growth": 59,
      "papers": 10
     },
     {
      "label": "cognitive control",
      "id": "cognitive-control",
-     "n": 26,
-     "share": 2.0,
-     "growth": 59,
+     "n": 30,
+     "share": 2.4,
+     "growth": 92,
+     "papers": 10
+    },
+    {
+     "label": "metacognition",
+     "id": "metacognition",
+     "n": 29,
+     "share": 2.3,
+     "growth": 10,
      "papers": 10
     },
     {
@@ -2308,99 +2308,99 @@ export const trends = {
      "id": "memory-retrieval",
      "n": 23,
      "share": 1.8,
-     "growth": 3,
+     "growth": 18,
      "papers": 10
     },
     {
      "label": "recognition memory",
      "id": "recognition-memory",
-     "n": 22,
-     "share": 1.7,
-     "growth": 8,
+     "n": 23,
+     "share": 1.8,
+     "growth": 18,
      "papers": 10
     },
     {
      "label": "social cognition",
      "id": "social-cognition",
-     "n": 22,
-     "share": 1.7,
-     "growth": -20,
-     "papers": 10
-    },
-    {
-     "label": "reaction time (psychology)",
-     "id": "reaction-time-psychology",
-     "n": 20,
-     "share": 1.6,
-     "growth": -2,
+     "n": 23,
+     "share": 1.8,
+     "growth": -16,
      "papers": 10
     },
     {
      "label": "visual attention",
      "id": "visual-attention",
-     "n": 20,
-     "share": 1.6,
-     "growth": 9,
+     "n": 21,
+     "share": 1.7,
+     "growth": 13,
+     "papers": 10
+    },
+    {
+     "label": "reaction time (psychology)",
+     "id": "reaction-time-psychology",
+     "n": 19,
+     "share": 1.5,
+     "growth": 8,
      "papers": 10
     },
     {
      "label": "attentional control",
      "id": "attentional-control",
+     "n": 18,
+     "share": 1.4,
+     "growth": 15,
+     "papers": 10
+    },
+    {
+     "label": "social learning",
+     "id": "social-learning",
      "n": 17,
      "share": 1.3,
-     "growth": 4,
+     "growth": 94,
      "papers": 10
     },
     {
      "label": "cognitive development",
      "id": "cognitive-development",
-     "n": 17,
+     "n": 16,
      "share": 1.3,
-     "growth": 19,
+     "growth": -9,
+     "papers": 10
+    },
+    {
+     "label": "language comprehension",
+     "id": "language-comprehension",
+     "n": 16,
+     "share": 1.3,
+     "growth": 64,
      "papers": 10
     },
     {
      "label": "large language models",
      "id": "large-language-models",
      "n": 16,
-     "share": 1.2,
-     "growth": 124,
-     "papers": 10
-    },
-    {
-     "label": "cross-cultural comparison",
-     "id": "cross-cultural-comparison",
-     "n": 15,
-     "share": 1.2,
-     "growth": 23,
-     "papers": 10
-    },
-    {
-     "label": "language comprehension",
-     "id": "language-comprehension",
-     "n": 15,
-     "share": 1.2,
-     "growth": 64,
-     "papers": 10
-    },
-    {
-     "label": "speech perception",
-     "id": "speech-perception",
-     "n": 15,
-     "share": 1.2,
-     "growth": 64,
+     "share": 1.3,
+     "growth": 134,
      "papers": 10
     },
     {
      "label": "visual perception",
      "id": "visual-perception",
+     "n": 16,
+     "share": 1.3,
+     "growth": 9,
+     "papers": 10
+    },
+    {
+     "label": "language acquisition",
+     "id": "language-acquisition",
      "n": 15,
      "share": 1.2,
-     "growth": 5,
+     "growth": 28,
      "papers": 10
     }
    ],
-   "built": "2026-10-20"
+   "built": "2026-12-04"
   },
   "sleep": {
    "total": 2445,
