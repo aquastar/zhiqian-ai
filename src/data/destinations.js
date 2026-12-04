@@ -3,7 +3,7 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-12-03.
+// Built 2026-12-04.
 export const destinations = {
  "items": [
   {
@@ -1357,7 +1357,7 @@ export const destinations = {
    "core": "B",
    "sub": "SE",
    "deadline": "2026-12-03",
-   "open": true,
+   "open": false,
    "link": "https://conf.researchr.org/home/CC-2027",
    "q": "salt lake city, utah, usa salt lake city united states ",
    "field": "Software engineering",
@@ -6171,6 +6171,38 @@ export const destinations = {
    ],
    "lat": 38.8951,
    "lon": -77.0364
+  },
+  {
+   "title": "SC",
+   "desc": "International Conference for High Performance Computing, Networking, Storage, and Analysis",
+   "year": 2027,
+   "place": "Denver, Colorado, USA",
+   "date": "November 14-19, 2027",
+   "city": "Denver",
+   "country": "United States",
+   "dest": "",
+   "icon": "",
+   "ccf": "A",
+   "core": "A",
+   "sub": "DS",
+   "deadline": "2027-04-01",
+   "open": true,
+   "link": "https://sc27.supercomputing.org/",
+   "q": "denver, colorado, usa denver united states ",
+   "field": "Architecture & systems",
+   "group": "computing",
+   "honors": [
+    {
+     "t": "CCF A",
+     "k": "ccf-a"
+    },
+    {
+     "t": "CORE A",
+     "k": "core-a"
+    }
+   ],
+   "lat": 39.7392,
+   "lon": -104.9849
   },
   {
    "title": "SCE",

@@ -3,260 +3,8 @@
 // CORE ranks are cross-checked against the official CORE2023 export from
 // portal.core.edu.au. Acceptance rates and submission counts come from
 // github.com/Xovee/cs-conf-stats (main track only).
-// Built 2026-12-03.
+// Built 2026-12-04.
 export const ranked = [
-  {
-    "title": "ICDM",
-    "desc": "IEEE International Conference on Data Mining",
-    "area": "ai",
-    "sub": "DB",
-    "frank": "",
-    "ccf": "B",
-    "core": "A*",
-    "coreVerified": true,
-    "nextDeadline": "2026-06-06",
-    "nextYear": 2026,
-    "nextAbstract": "",
-    "estimated": false,
-    "estFrom": "",
-    "rounds": [
-      {
-        "d": "2026-06-06",
-        "label": "",
-        "est": false,
-        "year": 2026,
-        "link": "http://icdm2026.neu.edu.cn/",
-        "abs": ""
-      },
-      {
-        "d": "2027-06-06",
-        "label": "Full papers; dates are tentative and subject to change",
-        "est": false,
-        "year": 2027,
-        "link": "https://icdm2027-website.onrender.com/",
-        "abs": ""
-      }
-    ],
-    "dblp": "icdm",
-    "csr": "",
-    "edition": "26th",
-    "best": "",
-    "link": "http://icdm2026.neu.edu.cn/",
-    "date": "November 13-15, 2026",
-    "place": "Shenyang, China",
-    "cc": "cn",
-    "city": "northeastern barbecue, Mukden Palace, skiing at Qipanshan",
-    "cycles": 1,
-    "roundLabels": [],
-    "proceedings": "full",
-    "rates": [
-      {
-        "y": 2001,
-        "r": 30.7
-      },
-      {
-        "y": 2002,
-        "r": 32.8
-      },
-      {
-        "y": 2003,
-        "r": 25.6
-      },
-      {
-        "y": 2004,
-        "r": 23.3
-      },
-      {
-        "y": 2005,
-        "r": 22.4
-      },
-      {
-        "y": 2006,
-        "r": 19.6
-      },
-      {
-        "y": 2007,
-        "r": 19.1
-      },
-      {
-        "y": 2008,
-        "r": 19.9
-      },
-      {
-        "y": 2009,
-        "r": 17.7
-      },
-      {
-        "y": 2010,
-        "r": 19.4
-      },
-      {
-        "y": 2011,
-        "r": 18.8
-      },
-      {
-        "y": 2012,
-        "r": 20.0
-      },
-      {
-        "y": 2013,
-        "r": 19.7
-      },
-      {
-        "y": 2014,
-        "r": 19.7
-      },
-      {
-        "y": 2015,
-        "r": 18.1
-      },
-      {
-        "y": 2016,
-        "r": 19.7
-      },
-      {
-        "y": 2017,
-        "r": 19.9
-      },
-      {
-        "y": 2018,
-        "r": 19.8
-      },
-      {
-        "y": 2019,
-        "r": 18.5
-      },
-      {
-        "y": 2020,
-        "r": 19.7
-      },
-      {
-        "y": 2021,
-        "r": 20.0
-      },
-      {
-        "y": 2022,
-        "r": 20.0
-      },
-      {
-        "y": 2023,
-        "r": 21.6
-      },
-      {
-        "y": 2024,
-        "r": 19.9
-      },
-      {
-        "y": 2025,
-        "r": 23.3
-      }
-    ],
-    "subs": [
-      {
-        "y": 2001,
-        "n": 365
-      },
-      {
-        "y": 2002,
-        "n": 369
-      },
-      {
-        "y": 2003,
-        "n": 500
-      },
-      {
-        "y": 2004,
-        "n": 451
-      },
-      {
-        "y": 2005,
-        "n": 630
-      },
-      {
-        "y": 2006,
-        "n": 776
-      },
-      {
-        "y": 2007,
-        "n": 530
-      },
-      {
-        "y": 2008,
-        "n": 724
-      },
-      {
-        "y": 2009,
-        "n": 786
-      },
-      {
-        "y": 2010,
-        "n": 797
-      },
-      {
-        "y": 2011,
-        "n": 786
-      },
-      {
-        "y": 2012,
-        "n": 756
-      },
-      {
-        "y": 2013,
-        "n": 809
-      },
-      {
-        "y": 2014,
-        "n": 727
-      },
-      {
-        "y": 2015,
-        "n": 807
-      },
-      {
-        "y": 2016,
-        "n": 904
-      },
-      {
-        "y": 2017,
-        "n": 778
-      },
-      {
-        "y": 2018,
-        "n": 948
-      },
-      {
-        "y": 2019,
-        "n": 1046
-      },
-      {
-        "y": 2020,
-        "n": 930
-      },
-      {
-        "y": 2021,
-        "n": 990
-      },
-      {
-        "y": 2022,
-        "n": 870
-      },
-      {
-        "y": 2023,
-        "n": 926
-      },
-      {
-        "y": 2024,
-        "n": 594
-      },
-      {
-        "y": 2025,
-        "n": 750
-      }
-    ],
-    "rateSrc": "csc",
-    "rateSlug": "icdm",
-    "tier": 1
-  },
   {
     "title": "EDBT",
     "desc": "International Conference on Extending Database Technology",
@@ -14882,6 +14630,250 @@ export const ranked = [
     "tier": 2
   },
   {
+    "title": "ICDM",
+    "desc": "IEEE International Conference on Data Mining",
+    "area": "ai",
+    "sub": "DB",
+    "frank": "",
+    "ccf": "B",
+    "core": "A*",
+    "coreVerified": true,
+    "nextDeadline": "2027-06-06",
+    "nextYear": 2027,
+    "nextAbstract": "",
+    "estimated": false,
+    "estFrom": "",
+    "rounds": [
+      {
+        "d": "2027-06-06",
+        "label": "Full papers; dates are tentative and subject to change",
+        "est": false,
+        "year": 2027,
+        "link": "https://icdm2027-website.onrender.com/",
+        "abs": ""
+      }
+    ],
+    "dblp": "icdm",
+    "csr": "",
+    "edition": "27th",
+    "best": "",
+    "link": "https://icdm2027-website.onrender.com/",
+    "date": "November 15-18, 2027",
+    "place": "Brisbane, Australia",
+    "cc": "au",
+    "city": "sandboarding Moreton Island, holding a koala at Lone Pine, Eat Street shipping-container markets",
+    "cycles": 1,
+    "roundLabels": [],
+    "proceedings": "full",
+    "rates": [
+      {
+        "y": 2001,
+        "r": 30.7
+      },
+      {
+        "y": 2002,
+        "r": 32.8
+      },
+      {
+        "y": 2003,
+        "r": 25.6
+      },
+      {
+        "y": 2004,
+        "r": 23.3
+      },
+      {
+        "y": 2005,
+        "r": 22.4
+      },
+      {
+        "y": 2006,
+        "r": 19.6
+      },
+      {
+        "y": 2007,
+        "r": 19.1
+      },
+      {
+        "y": 2008,
+        "r": 19.9
+      },
+      {
+        "y": 2009,
+        "r": 17.7
+      },
+      {
+        "y": 2010,
+        "r": 19.4
+      },
+      {
+        "y": 2011,
+        "r": 18.8
+      },
+      {
+        "y": 2012,
+        "r": 20.0
+      },
+      {
+        "y": 2013,
+        "r": 19.7
+      },
+      {
+        "y": 2014,
+        "r": 19.7
+      },
+      {
+        "y": 2015,
+        "r": 18.1
+      },
+      {
+        "y": 2016,
+        "r": 19.7
+      },
+      {
+        "y": 2017,
+        "r": 19.9
+      },
+      {
+        "y": 2018,
+        "r": 19.8
+      },
+      {
+        "y": 2019,
+        "r": 18.5
+      },
+      {
+        "y": 2020,
+        "r": 19.7
+      },
+      {
+        "y": 2021,
+        "r": 20.0
+      },
+      {
+        "y": 2022,
+        "r": 20.0
+      },
+      {
+        "y": 2023,
+        "r": 21.6
+      },
+      {
+        "y": 2024,
+        "r": 19.9
+      },
+      {
+        "y": 2025,
+        "r": 23.3
+      }
+    ],
+    "subs": [
+      {
+        "y": 2001,
+        "n": 365
+      },
+      {
+        "y": 2002,
+        "n": 369
+      },
+      {
+        "y": 2003,
+        "n": 500
+      },
+      {
+        "y": 2004,
+        "n": 451
+      },
+      {
+        "y": 2005,
+        "n": 630
+      },
+      {
+        "y": 2006,
+        "n": 776
+      },
+      {
+        "y": 2007,
+        "n": 530
+      },
+      {
+        "y": 2008,
+        "n": 724
+      },
+      {
+        "y": 2009,
+        "n": 786
+      },
+      {
+        "y": 2010,
+        "n": 797
+      },
+      {
+        "y": 2011,
+        "n": 786
+      },
+      {
+        "y": 2012,
+        "n": 756
+      },
+      {
+        "y": 2013,
+        "n": 809
+      },
+      {
+        "y": 2014,
+        "n": 727
+      },
+      {
+        "y": 2015,
+        "n": 807
+      },
+      {
+        "y": 2016,
+        "n": 904
+      },
+      {
+        "y": 2017,
+        "n": 778
+      },
+      {
+        "y": 2018,
+        "n": 948
+      },
+      {
+        "y": 2019,
+        "n": 1046
+      },
+      {
+        "y": 2020,
+        "n": 930
+      },
+      {
+        "y": 2021,
+        "n": 990
+      },
+      {
+        "y": 2022,
+        "n": 870
+      },
+      {
+        "y": 2023,
+        "n": 926
+      },
+      {
+        "y": 2024,
+        "n": 594
+      },
+      {
+        "y": 2025,
+        "n": 750
+      }
+    ],
+    "rateSrc": "csc",
+    "rateSlug": "icdm",
+    "tier": 1
+  },
+  {
     "title": "SIGSPATIAL",
     "desc": "ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems",
     "area": "ai",
@@ -19272,7 +19264,7 @@ export const journals = [
       }
     ],
     "cites": 12.2,
-    "h": 223,
+    "h": 224,
     "oa": "https://openalex.org/S61310614",
     "link": "https://dblp.org/db/journals/tifs/index.html"
   },
@@ -20289,8 +20281,8 @@ export const journals = [
         "n": 181
       }
     ],
-    "cites": 6.1,
-    "h": 230,
+    "cites": 6.2,
+    "h": 231,
     "oa": "https://openalex.org/S133363738",
     "link": "https://dblp.org/db/journals/tcst/index.html"
   },
@@ -21556,7 +21548,7 @@ export const journals = [
       }
     ],
     "cites": 9.9,
-    "h": 371,
+    "h": 372,
     "oa": "https://openalex.org/S119757635",
     "link": ""
   },
@@ -21669,7 +21661,7 @@ export const journals = [
         "n": 100
       }
     ],
-    "cites": 6.1,
+    "cites": 6.0,
     "h": 210,
     "oa": "https://openalex.org/S928796702",
     "link": "https://dblp.org/db/journals/siamjo/index.html"
@@ -22126,7 +22118,7 @@ export const journals = [
       }
     ],
     "cites": 15.5,
-    "h": 747,
+    "h": 748,
     "oa": "https://openalex.org/S45757444",
     "link": ""
   },
@@ -22297,7 +22289,7 @@ export const journals = [
       }
     ],
     "cites": 7.0,
-    "h": 564,
+    "h": 565,
     "oa": "https://openalex.org/S103225281",
     "link": ""
   },
@@ -22464,7 +22456,7 @@ export const journals = [
       },
       {
         "y": 2025,
-        "n": 18036
+        "n": 18034
       }
     ],
     "cites": 6.7,
@@ -22639,7 +22631,7 @@ export const journals = [
       }
     ],
     "cites": 14.8,
-    "h": 501,
+    "h": 502,
     "oa": "https://openalex.org/S192051125",
     "link": ""
   },
@@ -22753,7 +22745,7 @@ export const journals = [
       }
     ],
     "cites": 4.3,
-    "h": 392,
+    "h": 393,
     "oa": "https://openalex.org/S88198767",
     "link": ""
   },
@@ -22810,7 +22802,7 @@ export const journals = [
       }
     ],
     "cites": 3.9,
-    "h": 256,
+    "h": 257,
     "oa": "https://openalex.org/S78735424",
     "link": "https://dblp.org/db/journals/cogsci/index.html"
   },
@@ -22981,7 +22973,7 @@ export const journals = [
       }
     ],
     "cites": 11.4,
-    "h": 252,
+    "h": 253,
     "oa": "https://openalex.org/S28482811",
     "link": ""
   },
@@ -23380,7 +23372,7 @@ export const journals = [
       }
     ],
     "cites": 22.0,
-    "h": 249,
+    "h": 250,
     "oa": "https://openalex.org/S116571295",
     "link": "https://dblp.org/db/journals/mia/index.html"
   },
@@ -23779,7 +23771,7 @@ export const journals = [
       }
     ],
     "cites": 8.1,
-    "h": 183,
+    "h": 184,
     "oa": "https://openalex.org/S50690046",
     "link": ""
   },
@@ -24052,7 +24044,7 @@ export const journals = [
       }
     ],
     "cites": 8.4,
-    "h": 60,
+    "h": 61,
     "oa": "https://openalex.org/S4210202120",
     "link": ""
   },
@@ -24280,7 +24272,7 @@ export const journals = [
       }
     ],
     "cites": 12.4,
-    "h": 305,
+    "h": 306,
     "oa": "https://openalex.org/S59604973",
     "link": ""
   },
@@ -24394,7 +24386,7 @@ export const journals = [
       }
     ],
     "cites": 6.1,
-    "h": 187,
+    "h": 188,
     "oa": "https://openalex.org/S151498627",
     "link": ""
   },
@@ -25017,7 +25009,7 @@ export const journals = [
       }
     ],
     "cites": 3.6,
-    "h": 492,
+    "h": 493,
     "oa": "https://openalex.org/S164566984",
     "link": ""
   },
@@ -25074,7 +25066,7 @@ export const journals = [
       }
     ],
     "cites": 8.2,
-    "h": 60,
+    "h": 61,
     "oa": "https://openalex.org/S4210182817",
     "link": ""
   },
@@ -25131,7 +25123,7 @@ export const journals = [
       }
     ],
     "cites": 13.6,
-    "h": 44,
+    "h": 45,
     "oa": "https://openalex.org/S4210170170",
     "link": ""
   },
@@ -25188,7 +25180,7 @@ export const journals = [
       }
     ],
     "cites": 11.7,
-    "h": 1079,
+    "h": 1080,
     "oa": "https://openalex.org/S24807848",
     "link": ""
   },
@@ -25245,7 +25237,7 @@ export const journals = [
       }
     ],
     "cites": 12.4,
-    "h": 447,
+    "h": 448,
     "oa": "https://openalex.org/S156274416",
     "link": ""
   },
@@ -25448,7 +25440,7 @@ export const journals = [
       }
     ],
     "cites": 12.0,
-    "h": 371,
+    "h": 372,
     "oa": "https://openalex.org/S45918994",
     "link": ""
   },
@@ -25676,7 +25668,7 @@ export const journals = [
       }
     ],
     "cites": 7.9,
-    "h": 176,
+    "h": 177,
     "oa": "https://openalex.org/S25010850",
     "link": ""
   },
@@ -25790,7 +25782,7 @@ export const journals = [
       }
     ],
     "cites": 3.1,
-    "h": 223,
+    "h": 224,
     "oa": "https://openalex.org/S122441808",
     "link": ""
   },
@@ -25904,7 +25896,7 @@ export const journals = [
       }
     ],
     "cites": 4.2,
-    "h": 190,
+    "h": 191,
     "oa": "https://openalex.org/S67831204",
     "link": "https://dblp.org/db/journals/cgf/index.html"
   },
@@ -26074,8 +26066,8 @@ export const journals = [
         "n": 44
       }
     ],
-    "cites": 1.8,
-    "h": 214,
+    "cites": 1.9,
+    "h": 215,
     "oa": "https://openalex.org/S35579339",
     "link": ""
   },
@@ -26246,7 +26238,7 @@ export const journals = [
       }
     ],
     "cites": 2.3,
-    "h": 175,
+    "h": 176,
     "oa": "https://openalex.org/S37480348",
     "link": ""
   },
@@ -26359,7 +26351,7 @@ export const journals = [
         "n": 79
       }
     ],
-    "cites": 1.1,
+    "cites": 1.2,
     "h": 202,
     "oa": "https://openalex.org/S184849641",
     "link": ""
@@ -26473,8 +26465,8 @@ export const journals = [
         "n": 51
       }
     ],
-    "cites": 11.8,
-    "h": 97,
+    "cites": 11.9,
+    "h": 98,
     "oa": "https://openalex.org/S160466889",
     "link": ""
   },
@@ -26702,7 +26694,7 @@ export const journals = [
       }
     ],
     "cites": 0.7,
-    "h": 59,
+    "h": 60,
     "oa": "https://openalex.org/S16595306",
     "link": ""
   },
@@ -26816,7 +26808,7 @@ export const journals = [
       }
     ],
     "cites": 0.2,
-    "h": 66,
+    "h": 67,
     "oa": "https://openalex.org/S99675065",
     "link": ""
   },
@@ -27503,7 +27495,7 @@ export const journals = [
         "n": 942
       }
     ],
-    "cites": 28.9,
+    "cites": 29.0,
     "h": 605,
     "oa": "https://openalex.org/S199944782",
     "link": "https://dblp.org/db/journals/pami/index.html"
@@ -27561,7 +27553,7 @@ export const journals = [
       }
     ],
     "cites": 8.5,
-    "h": 250,
+    "h": 251,
     "oa": "https://openalex.org/S118988714",
     "link": "https://dblp.org/db/journals/jmlr/index.html"
   },
@@ -27618,7 +27610,7 @@ export const journals = [
       }
     ],
     "cites": 17.2,
-    "h": 148,
+    "h": 149,
     "oa": "https://openalex.org/S4393919742",
     "link": "https://dblp.org/db/journals/tmlr/index.html"
   },
@@ -27789,7 +27781,7 @@ export const journals = [
       }
     ],
     "cites": 18.3,
-    "h": 316,
+    "h": 317,
     "oa": "https://openalex.org/S25538012",
     "link": "https://dblp.org/db/journals/ijcv/index.html"
   },
@@ -27903,7 +27895,7 @@ export const journals = [
       }
     ],
     "cites": 11.0,
-    "h": 102,
+    "h": 103,
     "oa": "https://openalex.org/S41523882",
     "link": "https://dblp.org/db/journals/tkdd/index.html"
   },
