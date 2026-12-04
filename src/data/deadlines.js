@@ -61,6 +61,7 @@ export const deadlines = [
     { d: 12, name: 'MICCAI 2027 abstract registration', kind: 'paper', est: true, href: 'https://miccai.org/2026/02/18/announcing-miccai-2027-and-miccai-2028-locations/' },
     { d: 26, name: 'MICCAI 2027 submission', kind: 'paper', est: true, href: 'https://miccai.org/2026/02/18/announcing-miccai-2027-and-miccai-2028-locations/' },
     { d: 25, name: 'NIH R15 AREA new (standing date)', kind: 'nih', star: true },
+    { d: 27, name: 'NEMISIG 2027, Northeast music information workshop (date and host not announced, usually Jan to Mar)', kind: 'paper', est: true, href: 'https://groups.google.com/g/nemisig' },
   ]},
   { month: 'Mar 2027', y: 2027, m: 2, items: [
     { d: 15, name: 'ACL 2027 commitment (follows the Jan 4 ARR cycle)', kind: 'paper', est: true, href: 'https://2027.aclweb.org/' },
@@ -73,6 +74,9 @@ export const deadlines = [
   ]},
   { month: 'Sep 2027', y: 2027, m: 8, items: [
     { d: 6, name: 'ISMIR 2027 conference, London, Queen Mary (Sep 6 to 10)', kind: 'paper', href: 'https://ismir2027.ismir.net/' },
+  ]},
+  { month: 'Oct 2027', y: 2027, m: 9, items: [
+    { d: 29, name: 'SANE 2027, Speech and Audio in the Northeast (date not announced, usually late Oct or early Nov, alternates Boston and New York)', kind: 'paper', est: true, href: 'https://groups.google.com/g/nemisig' },
   ]},
 ];
 
