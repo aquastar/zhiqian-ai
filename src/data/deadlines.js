@@ -65,6 +65,14 @@ export const deadlines = [
   { month: 'Mar 2027', y: 2027, m: 2, items: [
     { d: 15, name: 'ACL 2027 commitment (follows the Jan 4 ARR cycle)', kind: 'paper', est: true, href: 'https://2027.aclweb.org/' },
     { d: 31, name: 'CVPR 2027 demo (historically spring)', kind: 'paper', est: true },
+    { d: 9, name: 'ISMIR 2027 abstract (tentative)', kind: 'paper', href: 'https://ismir2027.ismir.net/', star: true },
+    { d: 16, name: 'ISMIR 2027 full paper (tentative)', kind: 'paper', href: 'https://ismir2027.ismir.net/', star: true },
+  ]},
+  { month: 'Jun 2027', y: 2027, m: 5, items: [
+    { d: 2, name: 'ISMIR 2027 notification (tentative)', kind: 'paper', href: 'https://ismir2027.ismir.net/' },
+  ]},
+  { month: 'Sep 2027', y: 2027, m: 8, items: [
+    { d: 6, name: 'ISMIR 2027 conference, London, Queen Mary (Sep 6 to 10)', kind: 'paper', href: 'https://ismir2027.ismir.net/' },
   ]},
 ];
 
