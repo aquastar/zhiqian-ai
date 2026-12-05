@@ -3,7 +3,7 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-12-04.
+// Built 2026-12-05.
 export const destinations = {
  "items": [
   {
@@ -1442,8 +1442,8 @@ export const destinations = {
    "ccf": "A",
    "core": "A*",
    "sub": "SC",
-   "deadline": "",
-   "open": false,
+   "deadline": "2027-01-15",
+   "open": true,
    "link": "https://www.sigsac.org/ccs/CCS2027/",
    "q": "atlanta, usa atlanta united states ",
    "field": "Security",
@@ -1822,7 +1822,7 @@ export const destinations = {
    "ccf": "B",
    "core": "A",
    "sub": "NW",
-   "deadline": "2026-12-04",
+   "deadline": "2027-06-04",
    "open": true,
    "link": "https://conferences.sigcomm.org/co-next/2027/#!/home",
    "q": "rio de janeiro, brazil rio de janeiro brazil ",
@@ -4907,7 +4907,7 @@ export const destinations = {
    "ccf": "B",
    "core": "A",
    "sub": "SE",
-   "deadline": "2026-12-04",
+   "deadline": "2027-06-04",
    "open": true,
    "link": "https://middleware-conf.github.io/2027/",
    "q": "kyoto, japan kyoto japan ",
@@ -4938,8 +4938,8 @@ export const destinations = {
    "icon": "sun",
    "ccf": "N",
    "core": "N",
-   "deadline": "2026-12-04",
-   "open": true,
+   "deadline": "",
+   "open": false,
    "link": "https://2027.midl.io/",
    "q": "porto, portugal porto portugal ",
    "field": "Biomedical",
@@ -5041,7 +5041,7 @@ export const destinations = {
    "core": "A",
    "sub": "NW",
    "deadline": "2026-12-04",
-   "open": true,
+   "open": false,
    "link": "https://www.sigmobile.org/mobisys/2027/",
    "q": "ho chi minh city, vietnam ho chi minh city vietnam ",
    "field": "Networking",
@@ -5854,8 +5854,8 @@ export const destinations = {
    "icon": "",
    "ccf": "N",
    "core": "N",
-   "deadline": "2026-12-04",
-   "open": true,
+   "deadline": "",
+   "open": false,
    "link": "https://qipconference.org/2027/",
    "q": "singapore singapore singapore ",
    "field": "Quantum computing",
@@ -5979,7 +5979,7 @@ export const destinations = {
    "core": "A*",
    "sub": "AI",
    "deadline": "2026-12-04",
-   "open": true,
+   "open": false,
    "link": "https://roboticsconference.org/",
    "q": "athens, greece athens greece ",
    "field": "AI, other",
