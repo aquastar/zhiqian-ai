@@ -3590,7 +3590,7 @@ export const trends = {
    "built": "2026-12-02"
   },
   "quantum": {
-   "total": 3952,
+   "total": 3643,
    "journals": 6,
    "confs": [],
    "missing": [],
@@ -3598,165 +3598,165 @@ export const trends = {
     {
      "label": "open quantum systems",
      "id": "open-quantum-systems",
-     "n": 177,
-     "share": 4.5,
-     "growth": 32,
+     "n": 159,
+     "share": 4.4,
+     "growth": 29,
      "papers": 10
     },
     {
      "label": "quantum error correction",
      "id": "quantum-error-correction",
-     "n": 129,
-     "share": 3.3,
-     "growth": 73,
-     "papers": 10
-    },
-    {
-     "label": "quantum metrology",
-     "id": "quantum-metrology",
-     "n": 93,
-     "share": 2.4,
-     "growth": 43,
-     "papers": 10
-    },
-    {
-     "label": "quantum simulation",
-     "id": "quantum-simulation",
-     "n": 91,
-     "share": 2.3,
-     "growth": -18,
+     "n": 113,
+     "share": 3.1,
+     "growth": 68,
      "papers": 10
     },
     {
      "label": "quantum advantage",
      "id": "quantum-advantage",
-     "n": 87,
-     "share": 2.2,
-     "growth": 5,
+     "n": 88,
+     "share": 2.4,
+     "growth": 14,
+     "papers": 10
+    },
+    {
+     "label": "quantum simulation",
+     "id": "quantum-simulation",
+     "n": 82,
+     "share": 2.3,
+     "growth": -18,
      "papers": 10
     },
     {
      "label": "fault-tolerant quantum computing",
      "id": "fault-tolerant-quantum-computation",
-     "n": 83,
-     "share": 2.1,
-     "growth": 37,
-     "papers": 10
-    },
-    {
-     "label": "quantum networks",
-     "id": "quantum-networks",
-     "n": 78,
-     "share": 2.0,
-     "growth": 15,
+     "n": 80,
+     "share": 2.2,
+     "growth": 47,
      "papers": 10
     },
     {
      "label": "decoherence",
      "id": "decoherence",
-     "n": 76,
-     "share": 1.9,
-     "growth": 2,
+     "n": 73,
+     "share": 2.0,
+     "growth": 9,
      "papers": 10
     },
     {
-     "label": "ultracold atoms",
-     "id": "ultracold-atoms",
+     "label": "quantum metrology",
+     "id": "quantum-metrology",
      "n": 73,
-     "share": 1.8,
-     "growth": -9,
+     "share": 2.0,
+     "growth": 25,
+     "papers": 10
+    },
+    {
+     "label": "quantum networks",
+     "id": "quantum-networks",
+     "n": 71,
+     "share": 1.9,
+     "growth": 14,
      "papers": 10
     },
     {
      "label": "quantum machine learning",
      "id": "quantum-machine-learning",
-     "n": 68,
+     "n": 62,
      "share": 1.7,
-     "growth": 15,
-     "papers": 10
-    },
-    {
-     "label": "quantum correlations",
-     "id": "quantum-correlations",
-     "n": 63,
-     "share": 1.6,
-     "growth": -10,
-     "papers": 10
-    },
-    {
-     "label": "quantum entanglement",
-     "id": "quantum-entanglement",
-     "n": 62,
-     "share": 1.6,
-     "growth": 55,
-     "papers": 10
-    },
-    {
-     "label": "quantum memory",
-     "id": "quantum-memory",
-     "n": 62,
-     "share": 1.6,
-     "growth": 7,
-     "papers": 10
-    },
-    {
-     "label": "variational quantum algorithms",
-     "id": "variational-quantum-algorithms",
-     "n": 62,
-     "share": 1.6,
-     "growth": 12,
-     "papers": 10
-    },
-    {
-     "label": "Bose-Einstein condensate",
-     "id": "bose-einstein-condensate",
-     "n": 60,
-     "share": 1.5,
-     "growth": -3,
-     "papers": 10
-    },
-    {
-     "label": "quantum algorithms",
-     "id": "quantum-algorithms",
-     "n": 59,
-     "share": 1.5,
-     "growth": 10,
-     "papers": 10
-    },
-    {
-     "label": "superconducting qubits",
-     "id": "superconducting-qubits",
-     "n": 59,
-     "share": 1.5,
-     "growth": 7,
+     "growth": 11,
      "papers": 10
     },
     {
      "label": "quantum Fisher information",
      "id": "quantum-fisher-information",
-     "n": 57,
-     "share": 1.4,
-     "growth": 33,
+     "n": 61,
+     "share": 1.7,
+     "growth": 55,
+     "papers": 10
+    },
+    {
+     "label": "ultracold atoms",
+     "id": "ultracold-atoms",
+     "n": 58,
+     "share": 1.6,
+     "growth": -23,
      "papers": 10
     },
     {
      "label": "quantum sensing",
      "id": "quantum-sensing",
      "n": 57,
-     "share": 1.4,
-     "growth": 25,
+     "share": 1.6,
+     "growth": 36,
+     "papers": 10
+    },
+    {
+     "label": "variational quantum algorithms",
+     "id": "variational-quantum-algorithms",
+     "n": 57,
+     "share": 1.6,
+     "growth": 10,
      "papers": 10
     },
     {
      "label": "entanglement",
      "id": "entanglement",
      "n": 56,
+     "share": 1.5,
+     "growth": 38,
+     "papers": 10
+    },
+    {
+     "label": "Bose-Einstein condensate",
+     "id": "bose-einstein-condensate",
+     "n": 54,
+     "share": 1.5,
+     "growth": -5,
+     "papers": 10
+    },
+    {
+     "label": "superconducting qubits",
+     "id": "superconducting-qubits",
+     "n": 54,
+     "share": 1.5,
+     "growth": 6,
+     "papers": 10
+    },
+    {
+     "label": "quantum algorithms",
+     "id": "quantum-algorithms",
+     "n": 52,
      "share": 1.4,
-     "growth": 23,
+     "growth": 2,
+     "papers": 10
+    },
+    {
+     "label": "quantum correlations",
+     "id": "quantum-correlations",
+     "n": 50,
+     "share": 1.4,
+     "growth": -23,
+     "papers": 10
+    },
+    {
+     "label": "surface code",
+     "id": "surface-code",
+     "n": 50,
+     "share": 1.4,
+     "growth": 79,
+     "papers": 10
+    },
+    {
+     "label": "quantum memory",
+     "id": "quantum-memory",
+     "n": 49,
+     "share": 1.3,
+     "growth": -8,
      "papers": 10
     }
    ],
-   "built": "2026-10-20"
+   "built": "2026-12-05"
   },
   "theory": {
    "total": 613,
