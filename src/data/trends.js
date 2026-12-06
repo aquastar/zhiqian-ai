@@ -184,7 +184,7 @@ export const trends = {
    "built": "2026-11-17"
   },
   "security": {
-   "total": 2815,
+   "total": 2811,
    "journals": 6,
    "confs": [
     "CCS",
@@ -198,33 +198,33 @@ export const trends = {
     {
      "label": "federated learning",
      "id": "federated-learning",
-     "n": 120,
-     "share": 4.3,
-     "growth": 26,
+     "n": 119,
+     "share": 4.2,
+     "growth": 27,
      "papers": 10
     },
     {
      "label": "differential privacy",
      "id": "differential-privacy",
-     "n": 100,
-     "share": 3.6,
-     "growth": 23,
+     "n": 99,
+     "share": 3.5,
+     "growth": 22,
      "papers": 10
     },
     {
      "label": "privacy preservation",
      "id": "privacy-protection",
-     "n": 98,
-     "share": 3.5,
-     "growth": 40,
+     "n": 96,
+     "share": 3.4,
+     "growth": 42,
      "papers": 10
     },
     {
      "label": "large language models",
      "id": "large-language-models",
-     "n": 86,
-     "share": 3.1,
-     "growth": 1463,
+     "n": 89,
+     "share": 3.2,
+     "growth": 1516,
      "papers": 10
     },
     {
@@ -238,9 +238,9 @@ export const trends = {
     {
      "label": "privacy-utility trade-off",
      "id": "privacy-utility-trade-off",
-     "n": 70,
-     "share": 2.5,
-     "growth": 50,
+     "n": 73,
+     "share": 2.6,
+     "growth": 56,
      "papers": 10
     },
     {
@@ -248,23 +248,23 @@ export const trends = {
      "id": "adversarial-attacks",
      "n": 69,
      "share": 2.5,
-     "growth": -28,
+     "growth": -27,
      "papers": 10
     },
     {
      "label": "adversarial robustness",
      "id": "adversarial-robustness",
-     "n": 69,
-     "share": 2.5,
-     "growth": -2,
+     "n": 67,
+     "share": 2.4,
+     "growth": -1,
      "papers": 10
     },
     {
      "label": "secure multi-party computation",
      "id": "secure-multi-party-computation",
-     "n": 65,
-     "share": 2.3,
-     "growth": -11,
+     "n": 63,
+     "share": 2.2,
+     "growth": -10,
      "papers": 10
     },
     {
@@ -272,15 +272,23 @@ export const trends = {
      "id": "iot-security",
      "n": 56,
      "share": 2.0,
-     "growth": -22,
+     "growth": -25,
      "papers": 10
     },
     {
      "label": "privacy-preserving machine learning",
      "id": "privacy-preserving-machine-learning",
-     "n": 53,
-     "share": 1.9,
-     "growth": -1,
+     "n": 55,
+     "share": 2.0,
+     "growth": -5,
+     "papers": 10
+    },
+    {
+     "label": "anomaly detection",
+     "id": "anomaly-detection",
+     "n": 50,
+     "share": 1.8,
+     "growth": 4,
      "papers": 10
     },
     {
@@ -292,35 +300,35 @@ export const trends = {
      "papers": 10
     },
     {
-     "label": "anomaly detection",
-     "id": "anomaly-detection",
-     "n": 46,
+     "label": "graph neural networks",
+     "id": "graph-neural-networks",
+     "n": 45,
      "share": 1.6,
-     "growth": -2,
+     "growth": 63,
      "papers": 10
     },
     {
      "label": "side-channel attacks",
      "id": "side-channel-attacks",
-     "n": 46,
+     "n": 45,
      "share": 1.6,
-     "growth": -4,
+     "growth": -7,
      "papers": 10
     },
     {
      "label": "attack detection",
      "id": "attack-detection",
-     "n": 45,
-     "share": 1.6,
-     "growth": 26,
+     "n": 43,
+     "share": 1.5,
+     "growth": 12,
      "papers": 10
     },
     {
-     "label": "graph neural networks",
-     "id": "graph-neural-networks",
-     "n": 45,
-     "share": 1.6,
-     "growth": 82,
+     "label": "data poisoning",
+     "id": "data-poisoning-attacks",
+     "n": 43,
+     "share": 1.5,
+     "growth": 73,
      "papers": 10
     },
     {
@@ -328,7 +336,15 @@ export const trends = {
      "id": "intrusion-detection",
      "n": 43,
      "share": 1.5,
-     "growth": 1,
+     "growth": -2,
+     "papers": 10
+    },
+    {
+     "label": "post-quantum cryptography",
+     "id": "post-quantum-cryptography",
+     "n": 43,
+     "share": 1.5,
+     "growth": 140,
      "papers": 10
     },
     {
@@ -336,27 +352,11 @@ export const trends = {
      "id": "vulnerability-detection",
      "n": 43,
      "share": 1.5,
-     "growth": 8,
-     "papers": 10
-    },
-    {
-     "label": "black-box attacks",
-     "id": "black-box-attacks",
-     "n": 41,
-     "share": 1.5,
-     "growth": -39,
-     "papers": 10
-    },
-    {
-     "label": "data poisoning",
-     "id": "data-poisoning-attacks",
-     "n": 41,
-     "share": 1.5,
-     "growth": 75,
+     "growth": 12,
      "papers": 10
     }
    ],
-   "built": "2026-10-20"
+   "built": "2026-12-06"
   },
   "eda": {
    "total": 2225,
