@@ -3,7 +3,7 @@
 // CORE ranks are cross-checked against the official CORE2023 export from
 // portal.core.edu.au. Acceptance rates and submission counts come from
 // github.com/Xovee/cs-conf-stats (main track only).
-// Built 2026-12-05.
+// Built 2026-12-06.
 export const ranked = [
   {
     "title": "EDBT",
@@ -2452,6 +2452,10 @@ export const ranked = [
       {
         "y": 2026,
         "r": 17.6
+      },
+      {
+        "y": 2027,
+        "r": 13.2
       }
     ],
     "subs": [
@@ -2598,6 +2602,10 @@ export const ranked = [
       {
         "y": 2026,
         "n": 23680
+      },
+      {
+        "y": 2027,
+        "n": 42024
       }
     ],
     "rateSrc": "csc",
@@ -3574,6 +3582,10 @@ export const ranked = [
       {
         "y": 2026,
         "r": 16.3
+      },
+      {
+        "y": 2027,
+        "r": 15.8
       }
     ],
     "subs": [
@@ -3652,6 +3664,10 @@ export const ranked = [
       {
         "y": 2026,
         "n": 613
+      },
+      {
+        "y": 2027,
+        "n": 1756
       }
     ],
     "rateSrc": "csc",
