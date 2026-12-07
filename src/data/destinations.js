@@ -3,7 +3,7 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-12-06.
+// Built 2026-12-07.
 export const destinations = {
  "items": [
   {
@@ -2267,7 +2267,7 @@ export const destinations = {
    "desc": "The Annual Conference of the European Chapter of the Association for Computational Linguistics",
    "year": 2027,
    "place": "Athens, Greece",
-   "date": "March 9-14, 2027",
+   "date": "March 10-12, 2027",
    "city": "Athens",
    "country": "Greece",
    "dest": "Greece",
@@ -2335,7 +2335,7 @@ export const destinations = {
    "ccf": "B",
    "core": "A",
    "sub": "AI",
-   "deadline": "2027-04-14",
+   "deadline": "2027-04-30",
    "open": true,
    "link": "https://ecai2027.org/",
    "q": "athens, greece athens greece ",
@@ -4953,7 +4953,7 @@ export const destinations = {
    "desc": "Conference on Machine Learning and Systems",
    "year": 2027,
    "place": "Bellevue, Washington, USA",
-   "date": "June 21-25, 2027",
+   "date": "June 22-24, 2027",
    "city": "Bellevue",
    "country": "United States",
    "dest": "",
@@ -7311,8 +7311,8 @@ export const destinations = {
    "ccf": "A",
    "core": "A",
    "sub": "DS",
-   "deadline": "",
-   "open": false,
+   "deadline": "2027-03-16",
+   "open": true,
    "link": "https://www.usenix.org/conference/fast28",
    "q": "seattle, wa, usa seattle united states washington",
    "field": "Architecture & systems",
