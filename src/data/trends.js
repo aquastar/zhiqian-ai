@@ -2403,7 +2403,7 @@ export const trends = {
    "built": "2026-12-04"
   },
   "sleep": {
-   "total": 2445,
+   "total": 2423,
    "journals": 5,
    "confs": [],
    "missing": [],
@@ -2411,73 +2411,73 @@ export const trends = {
     {
      "label": "obstructive sleep apnea",
      "id": "obstructive-sleep-apnea",
-     "n": 513,
-     "share": 21.0,
-     "growth": 3,
+     "n": 514,
+     "share": 21.2,
+     "growth": 5,
      "papers": 10
     },
     {
      "label": "sleep disorders",
      "id": "sleep-disturbance",
-     "n": 351,
+     "n": 348,
      "share": 14.4,
-     "growth": 16,
+     "growth": 15,
      "papers": 10
     },
     {
      "label": "sleep quality",
      "id": "sleep-quality",
-     "n": 324,
-     "share": 13.3,
-     "growth": -10,
+     "n": 338,
+     "share": 13.9,
+     "growth": -6,
      "papers": 10
     },
     {
      "label": "insomnia",
      "id": "insomnia",
-     "n": 308,
-     "share": 12.6,
-     "growth": -29,
+     "n": 316,
+     "share": 13.0,
+     "growth": -27,
      "papers": 10
     },
     {
      "label": "sleep duration",
      "id": "sleep-duration",
-     "n": 275,
-     "share": 11.2,
-     "growth": -4,
-     "papers": 10
-    },
-    {
-     "label": "sleep-disordered breathing",
-     "id": "sleep-disordered-breathing",
-     "n": 149,
-     "share": 6.1,
-     "growth": -16,
+     "n": 289,
+     "share": 11.9,
+     "growth": 3,
      "papers": 10
     },
     {
      "label": "REM sleep",
      "id": "rem-sleep",
-     "n": 144,
+     "n": 148,
+     "share": 6.1,
+     "growth": -3,
+     "papers": 10
+    },
+    {
+     "label": "sleep-disordered breathing",
+     "id": "sleep-disordered-breathing",
+     "n": 142,
      "share": 5.9,
-     "growth": -8,
+     "growth": -23,
      "papers": 10
     },
     {
      "label": "circadian rhythm",
      "id": "circadian-rhythm",
-     "n": 138,
-     "share": 5.6,
+     "n": 139,
+     "share": 5.7,
      "growth": -2,
      "papers": 10
     },
     {
      "label": "sleep deprivation",
      "id": "sleep-deprivation",
-     "n": 124,
-     "share": 5.1,
-     "growth": 15,
+     "n": 122,
+     "share": 5.0,
+     "growth": 14,
      "papers": 10
     },
     {
@@ -2485,71 +2485,71 @@ export const trends = {
      "id": "daytime-sleepiness",
      "n": 115,
      "share": 4.7,
-     "growth": -7,
+     "growth": -6,
      "papers": 10
     },
     {
      "label": "sleep timing",
      "id": "sleep-timing",
-     "n": 109,
-     "share": 4.5,
-     "growth": -10,
+     "n": 105,
+     "share": 4.3,
+     "growth": -12,
      "papers": 10
     },
     {
      "label": "sleep health",
      "id": "sleep-health",
-     "n": 97,
-     "share": 4.0,
-     "growth": 24,
-     "papers": 10
-    },
-    {
-     "label": "cognitive behavioral therapy for insomnia",
-     "id": "cognitive-behavioral-therapy-for-insomnia",
-     "n": 95,
+     "n": 94,
      "share": 3.9,
-     "growth": -3,
+     "growth": 23,
      "papers": 10
     },
     {
      "label": "excessive daytime sleepiness",
      "id": "excessive-daytime-sleepiness",
-     "n": 94,
+     "n": 93,
      "share": 3.8,
-     "growth": -16,
+     "growth": -17,
+     "papers": 10
+    },
+    {
+     "label": "cognitive behavioral therapy for insomnia",
+     "id": "cognitive-behavioral-therapy-for-insomnia",
+     "n": 91,
+     "share": 3.8,
+     "growth": -5,
      "papers": 10
     },
     {
      "label": "NREM sleep",
      "id": "nrem-sleep",
-     "n": 89,
-     "share": 3.6,
+     "n": 84,
+     "share": 3.5,
+     "growth": -2,
+     "papers": 10
+    },
+    {
+     "label": "sleep apnea",
+     "id": "sleep-apnea",
+     "n": 80,
+     "share": 3.3,
      "growth": 0,
      "papers": 10
     },
     {
      "label": "slow-wave sleep",
      "id": "slow-wave-sleep",
-     "n": 75,
-     "share": 3.1,
-     "growth": -3,
+     "n": 80,
+     "share": 3.3,
+     "growth": 5,
      "papers": 10
     },
     {
      "label": "chronotype",
      "id": "chronotype",
-     "n": 74,
-     "share": 3.0,
-     "growth": -4,
-     "papers": 10
-    },
-    {
-     "label": "sleep apnea",
-     "id": "sleep-apnea",
-     "n": 74,
-     "share": 3.0,
-     "growth": -10,
+     "n": 70,
+     "share": 2.9,
+     "growth": -8,
      "papers": 10
     },
     {
@@ -2557,19 +2557,19 @@ export const trends = {
      "id": "continuous-positive-airway-pressure",
      "n": 63,
      "share": 2.6,
-     "growth": 28,
+     "growth": 29,
      "papers": 10
     },
     {
      "label": "narcolepsy",
      "id": "narcolepsy",
-     "n": 62,
-     "share": 2.5,
-     "growth": -3,
+     "n": 63,
+     "share": 2.6,
+     "growth": 0,
      "papers": 10
     }
    ],
-   "built": "2026-10-20"
+   "built": "2026-12-07"
   },
   "biomed": {
    "total": 4537,
