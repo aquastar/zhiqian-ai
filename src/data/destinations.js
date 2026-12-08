@@ -3,7 +3,7 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-12-07.
+// Built 2026-12-08.
 export const destinations = {
  "items": [
   {
@@ -3711,8 +3711,8 @@ export const destinations = {
    "icon": "bicycle",
    "ccf": "N",
    "core": "N",
-   "deadline": "2026-12-07",
-   "open": true,
+   "deadline": "",
+   "open": false,
    "link": "https://iciam2027.org/",
    "q": "the hague, netherlands the hague netherlands ",
    "field": "Applied math",
@@ -3954,7 +3954,7 @@ export const destinations = {
    "core": "A",
    "sub": "DS",
    "deadline": "2026-12-07",
-   "open": true,
+   "open": false,
    "link": "https://klab-ai3.github.io/ics2027/",
    "q": "atlanta, georgia, usa atlanta united states ",
    "field": "Architecture & systems",
@@ -4742,6 +4742,38 @@ export const destinations = {
    "lon": 24.9435
   },
   {
+   "title": "IWQoS",
+   "desc": "IEEE/ACM International Symposium on Quality of Service",
+   "year": 2027,
+   "place": "Atlanta, Georgia, United States",
+   "date": "June 7-9, 2027",
+   "city": "Atlanta",
+   "country": "United States",
+   "dest": "",
+   "icon": "",
+   "ccf": "B",
+   "core": "B",
+   "sub": "NW",
+   "deadline": "2027-02-01",
+   "open": true,
+   "link": "https://iwqos2027.ieee-iwqos.org/",
+   "q": "atlanta, georgia, united states atlanta united states ",
+   "field": "Networking",
+   "group": "computing",
+   "honors": [
+    {
+     "t": "CCF B",
+     "k": "ccf-b"
+    },
+    {
+     "t": "CORE B",
+     "k": "core-b"
+    }
+   ],
+   "lat": 33.7545,
+   "lon": -84.3898
+  },
+  {
    "title": "JMM",
    "desc": "Joint Mathematics Meetings",
    "year": 2027,
@@ -5299,7 +5331,7 @@ export const destinations = {
    "desc": "International Workshop on Network and Operating System Support for Digital Audio and Video",
    "year": 2027,
    "place": "Ghent, Belgium",
-   "date": "TBD",
+   "date": "April 2, 2027",
    "city": "Ghent",
    "country": "Belgium",
    "dest": "",
@@ -5309,7 +5341,7 @@ export const destinations = {
    "sub": "NW",
    "deadline": "2027-01-11",
    "open": true,
-   "link": "https://nossdav.org/",
+   "link": "https://nossdav.org/2027/",
    "q": "ghent, belgium ghent belgium ",
    "field": "Networking",
    "group": "computing",
@@ -6657,8 +6689,8 @@ export const destinations = {
    "icon": "",
    "ccf": "N",
    "core": "N",
-   "deadline": "2026-12-07",
-   "open": true,
+   "deadline": "",
+   "open": false,
    "link": "https://www.sleepmeeting.org/call-for-abstracts/",
    "q": "denver, colorado, usa denver united states ",
    "field": "Sleep & dreams",
