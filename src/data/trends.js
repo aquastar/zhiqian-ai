@@ -3759,7 +3759,7 @@ export const trends = {
    "built": "2026-12-05"
   },
   "theory": {
-   "total": 613,
+   "total": 620,
    "journals": 6,
    "confs": [
     "STOC",
@@ -3772,137 +3772,145 @@ export const trends = {
     {
      "label": "approximation algorithms",
      "id": "approximation-algorithms",
-     "n": 65,
-     "share": 10.6,
-     "growth": 0,
-     "papers": 10
-    },
-    {
-     "label": "computational complexity",
-     "id": "computational-complexity",
-     "n": 31,
-     "share": 5.1,
-     "growth": -18,
+     "n": 61,
+     "share": 9.8,
+     "growth": -11,
      "papers": 10
     },
     {
      "label": "hardness of approximation",
      "id": "hardness-of-approximation",
-     "n": 26,
-     "share": 4.2,
-     "growth": 9,
+     "n": 27,
+     "share": 4.4,
+     "growth": 11,
      "papers": 10
     },
     {
      "label": "fixed-parameter tractability",
      "id": "fixed-parameter-tractability",
-     "n": 23,
-     "share": 3.8,
-     "growth": -18,
-     "papers": 10
-    },
-    {
-     "label": "parameterized complexity",
-     "id": "parameterized-complexity",
-     "n": 21,
-     "share": 3.4,
-     "growth": 8,
-     "papers": 10
-    },
-    {
-     "label": "polynomial-time algorithms",
-     "id": "polynomial-time-algorithms",
-     "n": 20,
-     "share": 3.3,
-     "growth": -23,
-     "papers": 10
-    },
-    {
-     "label": "planar graphs",
-     "id": "planar-graphs",
-     "n": 18,
-     "share": 2.9,
-     "growth": 51,
-     "papers": 10
-    },
-    {
-     "label": "randomized algorithms",
-     "id": "randomized-algorithms",
-     "n": 18,
-     "share": 2.9,
-     "growth": -38,
+     "n": 26,
+     "share": 4.2,
+     "growth": -9,
      "papers": 10
     },
     {
      "label": "query complexity",
      "id": "query-complexity",
-     "n": 15,
-     "share": 2.4,
-     "growth": -27,
+     "n": 25,
+     "share": 4.0,
+     "growth": 13,
+     "papers": 10
+    },
+    {
+     "label": "polynomial-time algorithms",
+     "id": "polynomial-time-algorithms",
+     "n": 22,
+     "share": 3.5,
+     "growth": -17,
+     "papers": 10
+    },
+    {
+     "label": "computational complexity",
+     "id": "computational-complexity",
+     "n": 21,
+     "share": 3.4,
+     "growth": -37,
      "papers": 10
     },
     {
      "label": "sample complexity",
      "id": "sample-complexity",
-     "n": 15,
-     "share": 2.4,
-     "growth": -23,
+     "n": 21,
+     "share": 3.4,
+     "growth": -13,
      "papers": 10
     },
     {
-     "label": "sublinear-time algorithms",
-     "id": "sublinear-algorithms",
-     "n": 15,
-     "share": 2.4,
-     "growth": 26,
+     "label": "parameterized complexity",
+     "id": "parameterized-complexity",
+     "n": 19,
+     "share": 3.1,
+     "growth": -4,
      "papers": 10
     },
     {
-     "label": "circuit lower bounds",
-     "id": "circuit-lower-bounds",
-     "n": 13,
-     "share": 2.1,
-     "growth": 33,
+     "label": "planar graphs",
+     "id": "planar-graphs",
+     "n": 19,
+     "share": 3.1,
+     "growth": 23,
      "papers": 10
     },
     {
-     "label": "deterministic algorithms",
-     "id": "deterministic-algorithms",
-     "n": 13,
-     "share": 2.1,
-     "growth": -14,
+     "label": "randomized algorithms",
+     "id": "randomized-algorithms",
+     "n": 17,
+     "share": 2.7,
+     "growth": -41,
      "papers": 10
     },
     {
-     "label": "graph algorithms",
-     "id": "graph-algorithms",
-     "n": 13,
-     "share": 2.1,
-     "growth": 20,
-     "papers": 10
-    },
-    {
-     "label": "computational geometry",
-     "id": "computational-geometry",
-     "n": 12,
-     "share": 2.0,
-     "growth": 38,
+     "label": "approximation ratio",
+     "id": "approximation-ratio",
+     "n": 16,
+     "share": 2.6,
+     "growth": -31,
      "papers": 10
     },
     {
      "label": "directed graphs",
      "id": "directed-graphs",
-     "n": 12,
-     "share": 2.0,
-     "growth": 1,
+     "n": 16,
+     "share": 2.6,
+     "growth": 32,
      "papers": 10
     },
     {
-     "label": "graph partitioning",
-     "id": "graph-partitioning",
+     "label": "communication complexity",
+     "id": "communication-complexity",
+     "n": 14,
+     "share": 2.3,
+     "growth": 15,
+     "papers": 10
+    },
+    {
+     "label": "sublinear-time algorithms",
+     "id": "sublinear-algorithms",
+     "n": 13,
+     "share": 2.1,
+     "growth": 18,
+     "papers": 10
+    },
+    {
+     "label": "graph coloring",
+     "id": "graph-coloring",
      "n": 12,
-     "share": 2.0,
-     "growth": -15,
+     "share": 1.9,
+     "growth": 21,
+     "papers": 10
+    },
+    {
+     "label": "treewidth",
+     "id": "treewidth",
+     "n": 12,
+     "share": 1.9,
+     "growth": -16,
+     "papers": 10
+    },
+    {
+     "label": "derandomization",
+     "id": "derandomization",
+     "n": 11,
+     "share": 1.8,
+     "growth": -29,
+     "papers": 10
+    },
+    {
+     "label": "deterministic algorithms",
+     "id": "deterministic-algorithms",
+     "n": 11,
+     "share": 1.8,
+     "growth": -17,
      "papers": 10
     },
     {
@@ -3910,27 +3918,19 @@ export const trends = {
      "id": "exponential-time-hypothesis",
      "n": 11,
      "share": 1.8,
-     "growth": 13,
+     "growth": 11,
      "papers": 10
     },
     {
-     "label": "proof complexity",
-     "id": "proof-complexity",
+     "label": "graph partitioning",
+     "id": "graph-partitioning",
      "n": 11,
      "share": 1.8,
-     "growth": 154,
-     "papers": 10
-    },
-    {
-     "label": "treewidth",
-     "id": "treewidth",
-     "n": 11,
-     "share": 1.8,
-     "growth": -15,
+     "growth": 42,
      "papers": 10
     }
    ],
-   "built": "2026-10-20"
+   "built": "2026-12-08"
   },
   "vis": {
    "total": 1238,
