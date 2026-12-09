@@ -75,6 +75,7 @@ export const deadlines = [
     { d: 25, name: 'SIGIR 2027 tutorial proposals (proposed date) and doctoral colloquium', kind: 'paper', href: 'https://sigir2027.org/pages/submit-tracks.html' },
     { d: 7, name: 'KDD 2027 Cycle 2 abstract: Applied Data Science, Datasets and Benchmarks, AI for Sciences tracks', kind: 'paper', est: true, href: 'https://kdd2027.kdd.org/' },
     { d: 14, name: 'KDD 2027 Cycle 2 full paper: Applied Data Science, Datasets and Benchmarks, AI for Sciences tracks', kind: 'paper', est: true, href: 'https://kdd2027.kdd.org/' },
+    { d: 12, name: 'ISMIR 2027 New-to-ISMIR mentoring: mentee application form (23:59 AoE)', kind: 'paper', star: true, href: 'https://ismir2027.ismir.net/new-to-ismir.html' },
     { d: 3, name: 'NIH R35 MIRA for ESIs', kind: 'nih', star: true },
     { d: 8, name: 'NSF GCR', kind: 'nsf', star: true },
     { d: 15, name: 'NeuroArts Fleming (mid Feb)', kind: 'other', est: true },
