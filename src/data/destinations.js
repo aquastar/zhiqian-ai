@@ -3,7 +3,7 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-12-08.
+// Built 2026-12-09.
 export const destinations = {
  "items": [
   {
@@ -5459,7 +5459,7 @@ export const destinations = {
    "core": "A*",
    "sub": "SE",
    "deadline": "2026-12-08",
-   "open": true,
+   "open": false,
    "link": "https://www.usenix.org/conference/osdi27",
    "q": "baltimore, md, usa baltimore united states maryland",
    "field": "Software engineering",
