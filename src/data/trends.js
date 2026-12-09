@@ -710,7 +710,7 @@ export const trends = {
    "built": "2026-11-19"
   },
   "ts": {
-   "total": 184,
+   "total": 180,
    "journals": 2,
    "confs": [],
    "missing": [],
@@ -718,130 +718,146 @@ export const trends = {
     {
      "label": "change point detection",
      "id": "change-point-detection",
-     "n": 10,
-     "share": 5.4,
-     "growth": 710,
+     "n": 8,
+     "share": 4.4,
+     "growth": 227,
      "papers": 10
     },
     {
      "label": "forecast accuracy",
      "id": "forecast-accuracy",
      "n": 8,
-     "share": 4.3,
-     "growth": 8,
+     "share": 4.4,
+     "growth": 9,
+     "papers": 10
+    },
+    {
+     "label": "non-stationary time series",
+     "id": "nonstationary-time-series",
+     "n": 8,
+     "share": 4.4,
+     "growth": 553,
+     "papers": 10
+    },
+    {
+     "label": "volatility forecasting",
+     "id": "volatility-forecasting",
+     "n": 8,
+     "share": 4.4,
+     "growth": 227,
      "papers": 10
     },
     {
      "label": "factor models",
      "id": "factor-models",
      "n": 7,
-     "share": 3.8,
+     "share": 3.9,
      "growth": null,
      "papers": 10
     },
     {
-     "label": "non-stationary time series",
-     "id": "nonstationary-time-series",
-     "n": 7,
-     "share": 3.8,
-     "growth": 467,
-     "papers": 10
-    },
-    {
-     "label": "volatility forecasting",
-     "id": "volatility-forecasting",
-     "n": 7,
-     "share": 3.8,
-     "growth": 183,
-     "papers": 10
-    },
-    {
-     "label": "time series forecasting",
-     "id": "time-series-forecasting",
-     "n": 6,
-     "share": 3.3,
-     "growth": 21,
-     "papers": 10
-    },
-    {
-     "label": "autoregressive models",
-     "id": "autoregressive-models",
+     "label": "bubble detection",
+     "id": "bubble-detection",
      "n": 5,
-     "share": 2.7,
-     "growth": 305,
+     "share": 2.8,
+     "growth": 308,
+     "papers": 8
+    },
+    {
+     "label": "dimensionality reduction",
+     "id": "dimensionality-reduction",
+     "n": 5,
+     "share": 2.8,
+     "growth": 104,
+     "papers": 5
+    },
+    {
+     "label": "functional time series",
+     "id": "functional-time-series",
+     "n": 5,
+     "share": 2.8,
+     "growth": 2,
      "papers": 10
     },
     {
      "label": "GARCH models",
      "id": "garch-models",
      "n": 5,
-     "share": 2.7,
-     "growth": 305,
+     "share": 2.8,
+     "growth": 308,
      "papers": 8
     },
     {
      "label": "inflation forecasting",
      "id": "inflation-forecasting",
      "n": 5,
-     "share": 2.7,
-     "growth": -19,
+     "share": 2.8,
+     "growth": 2,
      "papers": 10
     },
     {
      "label": "long-range dependence",
      "id": "long-range-dependence",
      "n": 5,
-     "share": 2.7,
-     "growth": 1,
-     "papers": 8
+     "share": 2.8,
+     "growth": 2,
+     "papers": 10
     },
     {
      "label": "macroeconomic forecasting",
      "id": "macroeconomic-forecasting",
      "n": 5,
-     "share": 2.7,
-     "growth": 102,
+     "share": 2.8,
+     "growth": 104,
      "papers": 10
     },
     {
      "label": "model selection",
      "id": "model-selection",
      "n": 5,
-     "share": 2.7,
-     "growth": 305,
+     "share": 2.8,
+     "growth": 308,
      "papers": 10
     },
     {
      "label": "probabilistic forecasting",
      "id": "probabilistic-forecasting",
      "n": 5,
-     "share": 2.7,
-     "growth": -49,
+     "share": 2.8,
+     "growth": -55,
      "papers": 10
     },
     {
      "label": "stochastic volatility",
      "id": "stochastic-volatility",
      "n": 5,
-     "share": 2.7,
-     "growth": 102,
+     "share": 2.8,
+     "growth": 104,
      "papers": 6
     },
     {
      "label": "stock returns",
      "id": "stock-returns",
      "n": 5,
-     "share": 2.7,
+     "share": 2.8,
      "growth": null,
      "papers": 7
+    },
+    {
+     "label": "time series forecasting",
+     "id": "time-series-forecasting",
+     "n": 5,
+     "share": 2.8,
+     "growth": 2,
+     "papers": 10
     },
     {
      "label": "value at risk",
      "id": "value-at-risk",
      "n": 5,
-     "share": 2.7,
+     "share": 2.8,
      "growth": null,
-     "papers": 7
+     "papers": 8
     },
     {
      "label": "asymptotic properties",
@@ -849,34 +865,18 @@ export const trends = {
      "n": 4,
      "share": 2.2,
      "growth": -35,
-     "papers": 9
+     "papers": 10
     },
     {
-     "label": "bubble detection",
-     "id": "bubble-detection",
+     "label": "autoregressive models",
+     "id": "autoregressive-models",
      "n": 4,
      "share": 2.2,
-     "growth": 224,
-     "papers": 7
-    },
-    {
-     "label": "dimensionality reduction",
-     "id": "dimensionality-reduction",
-     "n": 4,
-     "share": 2.2,
-     "growth": 62,
-     "papers": 4
-    },
-    {
-     "label": "efficient market hypothesis",
-     "id": "efficient-market-hypothesis",
-     "n": 4,
-     "share": 2.2,
-     "growth": null,
-     "papers": 8
+     "growth": 227,
+     "papers": 10
     }
    ],
-   "built": "2026-10-20"
+   "built": "2026-12-09"
   },
   "control": {
    "total": 4345,
