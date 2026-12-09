@@ -40,6 +40,7 @@ export const deadlines = [
     { d: 9, name: 'RIT Grant Writers\' Boot Camp: registration and seed funding proposal', kind: 'other', star: true, href: 'https://www.rit.edu/srs/internal-funding-opportunities' },
   ]},
   { month: 'Jan 2027', y: 2027, m: 0, items: [
+    { d: 10, name: 'CHAI Faculty Seed (FaSe) Grant proposal (5 PM, email to chai@rit.edu)', kind: 'other', star: true },
     { d: 12, name: 'AWARE-AI Winter Symposium: tutorial for graduate students (2 to 3 PM, GVP-1200)', kind: 'talk', href: 'https://www.rit.edu/nrtai/' },
     { d: 4, name: 'IJCAI 2027 main track abstract', kind: 'paper', href: 'https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/', star: true },
     { d: 11, name: 'IJCAI 2027 main track full paper', kind: 'paper', href: 'https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/', star: true },
