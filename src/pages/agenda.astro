@@ -26,13 +26,13 @@ const tripOn = (y, m, d) => trips.find((t) => t.start <= iso(y, m, d) && iso(y, 
 const fmtDay = (s) => { const [, m, d] = s.split('-').map(Number); return `${SHORT_MONTH[m - 1]} ${d}`; };
 const tripSpan = (t) => `${fmtDay(t.start)} to ${fmtDay(t.end)}`;
 
-// One icon per kind of row, in place of the old star: a money bag for a
+// One icon per kind of row, in place of the old star: a hand holding a coin for a
 // grant application, a page for a paper, a clipboard for a review or report,
 // a microphone for a talk, and a plane for travel.
 const ICONS = {
-  nsf: ['fa-sack-dollar', 'Grant application due'],
-  nih: ['fa-sack-dollar', 'Grant application due'],
-  other: ['fa-sack-dollar', 'Grant application due'],
+  nsf: ['fa-hand-holding-dollar', 'Grant application due'],
+  nih: ['fa-hand-holding-dollar', 'Grant application due'],
+  other: ['fa-hand-holding-dollar', 'Grant application due'],
   paper: ['fa-file-lines', 'Paper due'],
   review: ['fa-clipboard-check', 'Review or report due'],
   talk: ['fa-microphone', 'Giving a talk'],
@@ -104,12 +104,11 @@ const dayName = (mo, d) => ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][new
 
     <section class="section" id="deadlines">
       <p class="legend" aria-label="Legend">
-        <span><i class="fas fa-sack-dollar lg-ico" aria-hidden="true"></i>Grant application</span>
+        <span><i class="fas fa-hand-holding-dollar lg-ico" aria-hidden="true"></i>Grant application</span>
         <span><i class="fas fa-file-lines lg-ico" aria-hidden="true"></i>Paper</span>
         <span><i class="fas fa-clipboard-check lg-ico" aria-hidden="true"></i>Review or report</span>
         <span><i class="fas fa-microphone lg-ico lg-talk" aria-hidden="true"></i>Giving a talk</span>
         <span><i class="fas fa-plane lg-ico lg-trip" aria-hidden="true"></i>Travel</span>
-        <span><span class="lg-wash"></span>Committed</span>
       </p>
       <div class="cals">
         {months.map((mo) => (
@@ -481,7 +480,6 @@ const dayName = (mo, d) => ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][new
   .lg-ico { margin-right:6px; font-size:.78rem; color:#4E5C6A; }
   .lg-ico.lg-talk { color:#6B4FA0; }
   .lg-ico.lg-trip { color:#2F6FDB; }
-  .lg-wash { width:16px; height:10px; border-radius:3px; background:#FDF1E7; box-shadow:inset 0 0 0 1px rgba(247,105,2,.25); display:inline-block; margin-right:6px; }
   .deadline.trip-row { background:#E8F0FC; box-shadow:inset 0 0 0 1px rgba(47,111,219,.22); }
   .deadline.trip-row .deadline-name, .deadline.trip-row .deadline-link { color:#1E3F7A; font-weight:700; }
   .deadline.trip-row .kind-mark { color:#2F6FDB; }
