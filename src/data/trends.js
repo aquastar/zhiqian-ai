@@ -1558,7 +1558,7 @@ export const trends = {
    "built": "2026-11-28"
   },
   "uq": {
-   "total": 419,
+   "total": 393,
    "journals": 4,
    "confs": [],
    "missing": [],
@@ -1566,165 +1566,165 @@ export const trends = {
     {
      "label": "uncertainty quantification",
      "id": "uncertainty-quantification",
-     "n": 31,
-     "share": 7.4,
-     "growth": -7,
-     "papers": 10
-    },
-    {
-     "label": "multiple comparisons",
-     "id": "multiple-testing",
-     "n": 13,
-     "share": 3.1,
-     "growth": 6,
+     "n": 34,
+     "share": 8.7,
+     "growth": 11,
      "papers": 10
     },
     {
      "label": "statistical inference",
      "id": "statistical-inference",
-     "n": 13,
+     "n": 12,
      "share": 3.1,
-     "growth": 290,
-     "papers": 10
-    },
-    {
-     "label": "dimensionality reduction",
-     "id": "dimensionality-reduction",
-     "n": 12,
-     "share": 2.9,
-     "growth": 35,
-     "papers": 10
-    },
-    {
-     "label": "high-dimensional data",
-     "id": "high-dimensional-data",
-     "n": 12,
-     "share": 2.9,
-     "growth": 8,
+     "growth": 265,
      "papers": 10
     },
     {
      "label": "surrogate models",
      "id": "surrogate-modeling",
      "n": 12,
-     "share": 2.9,
-     "growth": -17,
-     "papers": 10
-    },
-    {
-     "label": "causal inference",
-     "id": "causal-inference",
-     "n": 10,
-     "share": 2.4,
-     "growth": -36,
+     "share": 3.1,
+     "growth": -9,
      "papers": 10
     },
     {
      "label": "hypothesis testing",
      "id": "hypothesis-testing",
      "n": 10,
-     "share": 2.4,
-     "growth": 29,
+     "share": 2.5,
+     "growth": 14,
      "papers": 10
     },
     {
      "label": "model misspecification",
      "id": "model-misspecification",
      "n": 10,
-     "share": 2.4,
-     "growth": 29,
+     "share": 2.5,
+     "growth": 52,
+     "papers": 10
+    },
+    {
+     "label": "nonparametric regression",
+     "id": "nonparametric-regression",
+     "n": 10,
+     "share": 2.5,
+     "growth": 30,
+     "papers": 10
+    },
+    {
+     "label": "causal inference",
+     "id": "causal-inference",
+     "n": 9,
+     "share": 2.3,
+     "growth": -25,
      "papers": 10
     },
     {
      "label": "central limit theorem",
      "id": "central-limit-theorem",
      "n": 9,
-     "share": 2.1,
-     "growth": 1,
+     "share": 2.3,
+     "growth": 17,
+     "papers": 10
+    },
+    {
+     "label": "dimensionality reduction",
+     "id": "dimensionality-reduction",
+     "n": 9,
+     "share": 2.3,
+     "growth": 3,
      "papers": 10
     },
     {
      "label": "high-dimensional statistics",
      "id": "high-dimensional-statistics",
-     "n": 9,
-     "share": 2.1,
-     "growth": 170,
+     "n": 8,
+     "share": 2.0,
+     "growth": 144,
+     "papers": 10
+    },
+    {
+     "label": "multiple comparisons",
+     "id": "multiple-testing",
+     "n": 8,
+     "share": 2.0,
+     "growth": -27,
      "papers": 10
     },
     {
      "label": "Bayesian nonparametrics",
      "id": "nonparametric-bayesian-inference",
      "n": 8,
-     "share": 1.9,
-     "growth": 140,
-     "papers": 10
-    },
-    {
-     "label": "nonparametric regression",
-     "id": "nonparametric-regression",
-     "n": 8,
-     "share": 1.9,
-     "growth": -10,
+     "share": 2.0,
+     "growth": 144,
      "papers": 10
     },
     {
      "label": "asymptotic properties",
      "id": "asymptotic-properties",
      "n": 7,
-     "share": 1.7,
-     "growth": 26,
+     "share": 1.8,
+     "growth": 7,
      "papers": 10
     },
     {
      "label": "Bayesian inference",
      "id": "bayesian-inference",
      "n": 7,
-     "share": 1.7,
-     "growth": -48,
+     "share": 1.8,
+     "growth": -51,
      "papers": 10
     },
     {
-     "label": "feature selection",
-     "id": "feature-selection",
+     "label": "change point detection",
+     "id": "change-point-detection",
      "n": 7,
-     "share": 1.7,
-     "growth": -43,
+     "share": 1.8,
+     "growth": 28,
      "papers": 10
     },
     {
-     "label": "high-dimensional regression",
-     "id": "high-dimensional-regression",
+     "label": "generalized linear models",
+     "id": "generalized-linear-models",
      "n": 7,
-     "share": 1.7,
-     "growth": 5,
+     "share": 1.8,
+     "growth": -36,
      "papers": 10
     },
     {
-     "label": "minimax optimality",
-     "id": "minimax-optimality",
+     "label": "high-dimensional data",
+     "id": "high-dimensional-data",
      "n": 7,
-     "share": 1.7,
-     "growth": null,
+     "share": 1.8,
+     "growth": -29,
+     "papers": 10
+    },
+    {
+     "label": "high-dimensional inference",
+     "id": "high-dimensional-inference",
+     "n": 7,
+     "share": 1.8,
+     "growth": 113,
+     "papers": 10
+    },
+    {
+     "label": "maximum likelihood estimation",
+     "id": "maximum-likelihood-estimation",
+     "n": 7,
+     "share": 1.8,
+     "growth": 60,
      "papers": 10
     },
     {
      "label": "reproducing kernel Hilbert space",
      "id": "reproducing-kernel-hilbert-space",
      "n": 7,
-     "share": 1.7,
-     "growth": 57,
-     "papers": 10
-    },
-    {
-     "label": "statistical power",
-     "id": "statistical-power",
-     "n": 7,
-     "share": 1.7,
-     "growth": null,
+     "share": 1.8,
+     "growth": 28,
      "papers": 10
     }
    ],
-   "built": "2026-10-20"
+   "built": "2026-12-11"
   },
   "opt": {
    "total": 1040,
