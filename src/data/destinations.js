@@ -3,7 +3,7 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-12-10.
+// Built 2026-12-11.
 export const destinations = {
  "items": [
   {
@@ -5710,7 +5710,7 @@ export const destinations = {
    "core": "A*",
    "sub": "DB",
    "deadline": "2026-12-10",
-   "open": true,
+   "open": false,
    "link": "https://2027.sigmod.org/",
    "q": "huntington beach, california, usa huntington beach united states ",
    "field": "AI · ML · Data Mining",
