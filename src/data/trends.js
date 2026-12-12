@@ -3933,7 +3933,7 @@ export const trends = {
    "built": "2026-12-08"
   },
   "vis": {
-   "total": 1238,
+   "total": 1232,
    "journals": 4,
    "confs": [],
    "missing": [],
@@ -3949,24 +3949,24 @@ export const trends = {
     {
      "label": "visual analytics",
      "id": "visual-analytics",
-     "n": 65,
-     "share": 5.3,
+     "n": 67,
+     "share": 5.4,
      "growth": -29,
      "papers": 10
     },
     {
      "label": "large language models",
      "id": "large-language-models",
-     "n": 59,
-     "share": 4.8,
-     "growth": 553,
+     "n": 60,
+     "share": 4.9,
+     "growth": 563,
      "papers": 10
     },
     {
      "label": "3D Gaussian Splatting",
      "id": "3d-gaussian-splatting",
-     "n": 54,
-     "share": 4.4,
+     "n": 55,
+     "share": 4.5,
      "growth": null,
      "papers": 10
     },
@@ -3981,17 +3981,9 @@ export const trends = {
     {
      "label": "real-time rendering",
      "id": "real-time-rendering",
-     "n": 43,
-     "share": 3.5,
-     "growth": 108,
-     "papers": 10
-    },
-    {
-     "label": "data visualization",
-     "id": "data-visualization",
-     "n": 39,
-     "share": 3.2,
-     "growth": 1,
+     "n": 45,
+     "share": 3.7,
+     "growth": 118,
      "papers": 10
     },
     {
@@ -4003,11 +3995,19 @@ export const trends = {
      "papers": 10
     },
     {
+     "label": "data visualization",
+     "id": "data-visualization",
+     "n": 38,
+     "share": 3.1,
+     "growth": -2,
+     "papers": 10
+    },
+    {
      "label": "diffusion models",
      "id": "diffusion-models",
      "n": 28,
      "share": 2.3,
-     "growth": 623,
+     "growth": 622,
      "papers": 10
     },
     {
@@ -4019,19 +4019,19 @@ export const trends = {
      "papers": 10
     },
     {
+     "label": "neural radiance fields",
+     "id": "neural-radiance-fields",
+     "n": 24,
+     "share": 1.9,
+     "growth": 33,
+     "papers": 10
+    },
+    {
      "label": "mixed reality",
      "id": "mixed-reality",
      "n": 23,
      "share": 1.9,
-     "growth": 5,
-     "papers": 10
-    },
-    {
-     "label": "neural radiance fields",
-     "id": "neural-radiance-fields",
-     "n": 22,
-     "share": 1.8,
-     "growth": 22,
+     "growth": -1,
      "papers": 10
     },
     {
@@ -4055,7 +4055,7 @@ export const trends = {
      "id": "user-study",
      "n": 20,
      "share": 1.6,
-     "growth": -26,
+     "growth": -30,
      "papers": 10
     },
     {
@@ -4071,7 +4071,7 @@ export const trends = {
      "id": "sense-of-presence",
      "n": 18,
      "share": 1.5,
-     "growth": 0,
+     "growth": -1,
      "papers": 10
     },
     {
@@ -4079,7 +4079,7 @@ export const trends = {
      "id": "social-presence",
      "n": 18,
      "share": 1.5,
-     "growth": 179,
+     "growth": 178,
      "papers": 10
     },
     {
@@ -4087,7 +4087,7 @@ export const trends = {
      "id": "dimensionality-reduction",
      "n": 17,
      "share": 1.4,
-     "growth": 65,
+     "growth": 64,
      "papers": 10
     },
     {
@@ -4095,11 +4095,11 @@ export const trends = {
      "id": "network-visualization",
      "n": 17,
      "share": 1.4,
-     "growth": 1,
+     "growth": -6,
      "papers": 10
     }
    ],
-   "built": "2026-10-20"
+   "built": "2026-12-12"
   },
   "philosophy": {
    "total": 740,
