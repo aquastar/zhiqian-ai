@@ -3,7 +3,7 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-12-11.
+// Built 2026-12-12.
 export const destinations = {
  "items": [
   {
@@ -539,7 +539,7 @@ export const destinations = {
    "core": "A*",
    "sub": "AI",
    "deadline": "2026-12-11",
-   "open": true,
+   "open": false,
    "link": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
    "q": "hanoi, vietnam hanoi vietnam ",
    "field": "AI · ML · Data Mining",
@@ -1130,7 +1130,7 @@ export const destinations = {
    "core": "A",
    "sub": "SC",
    "deadline": "2026-12-11",
-   "open": true,
+   "open": false,
    "link": "https://asiaccs2027.cityu.edu.mo/index.html",
    "q": "macau, china macau macau ",
    "field": "Security, other",
