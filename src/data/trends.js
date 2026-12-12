@@ -4102,7 +4102,7 @@ export const trends = {
    "built": "2026-12-12"
   },
   "philosophy": {
-   "total": 740,
+   "total": 715,
    "journals": 9,
    "confs": [],
    "missing": [],
@@ -4111,23 +4111,23 @@ export const trends = {
      "label": "large language models",
      "id": "large-language-models",
      "n": 28,
-     "share": 3.8,
-     "growth": 552,
+     "share": 3.9,
+     "growth": 434,
      "papers": 10
     },
     {
      "label": "AI ethics",
      "id": "ai-ethics",
      "n": 24,
-     "share": 3.2,
-     "growth": 103,
+     "share": 3.4,
+     "growth": 108,
      "papers": 10
     },
     {
      "label": "generative AI",
      "id": "generative-ai",
      "n": 21,
-     "share": 2.8,
+     "share": 2.9,
      "growth": null,
      "papers": 10
     },
@@ -4135,24 +4135,40 @@ export const trends = {
      "label": "moral responsibility",
      "id": "moral-responsibility",
      "n": 21,
-     "share": 2.8,
-     "growth": 15,
+     "share": 2.9,
+     "growth": 34,
      "papers": 10
     },
     {
      "label": "epistemic justification",
      "id": "epistemic-justification",
      "n": 15,
+     "share": 2.1,
+     "growth": -49,
+     "papers": 10
+    },
+    {
+     "label": "philosophy of physics",
+     "id": "philosophy-of-physics",
+     "n": 15,
+     "share": 2.1,
+     "growth": -16,
+     "papers": 10
+    },
+    {
+     "label": "philosophy of mind",
+     "id": "philosophy-of-mind",
+     "n": 14,
      "share": 2.0,
-     "growth": -44,
+     "growth": 3,
      "papers": 10
     },
     {
      "label": "philosophy of technology",
      "id": "philosophy-of-technology",
      "n": 14,
-     "share": 1.9,
-     "growth": 63,
+     "share": 2.0,
+     "growth": 67,
      "papers": 10
     },
     {
@@ -4160,23 +4176,7 @@ export const trends = {
      "id": "chatgpt",
      "n": 13,
      "share": 1.8,
-     "growth": 203,
-     "papers": 10
-    },
-    {
-     "label": "autonomy",
-     "id": "autonomy",
-     "n": 12,
-     "share": 1.6,
-     "growth": 86,
-     "papers": 10
-    },
-    {
-     "label": "philosophy of mind",
-     "id": "philosophy-of-mind",
-     "n": 12,
-     "share": 1.6,
-     "growth": -14,
+     "growth": 148,
      "papers": 10
     },
     {
@@ -4188,87 +4188,87 @@ export const trends = {
      "papers": 10
     },
     {
+     "label": "philosophy of science",
+     "id": "philosophy-of-science",
+     "n": 11,
+     "share": 1.5,
+     "growth": 5,
+     "papers": 10
+    },
+    {
      "label": "explainable AI",
      "id": "explainable-ai",
      "n": 10,
      "share": 1.4,
-     "growth": 366,
+     "growth": 377,
      "papers": 10
     },
     {
-     "label": "virtue ethics",
-     "id": "virtue-ethics",
+     "label": "trust in AI",
+     "id": "trust-in-ai",
      "n": 10,
      "share": 1.4,
-     "growth": 133,
+     "growth": 377,
      "papers": 10
     },
     {
      "label": "algorithmic decision-making",
      "id": "algorithmic-decision-making",
      "n": 9,
-     "share": 1.2,
-     "growth": 319,
+     "share": 1.3,
+     "growth": 329,
      "papers": 10
     },
     {
-     "label": "decision theory",
-     "id": "decision-theory",
+     "label": "autonomy",
+     "id": "autonomy",
      "n": 9,
-     "share": 1.2,
-     "growth": -44,
+     "share": 1.3,
+     "growth": 115,
      "papers": 10
     },
     {
-     "label": "moral obligation",
-     "id": "moral-obligation",
+     "label": "causal explanation",
+     "id": "causal-explanation",
      "n": 9,
-     "share": 1.2,
-     "growth": -7,
+     "share": 1.3,
+     "growth": 23,
      "papers": 10
     },
     {
-     "label": "philosophy of physics",
-     "id": "philosophy-of-physics",
+     "label": "epistemology",
+     "id": "epistemology",
      "n": 9,
-     "share": 1.2,
-     "growth": -51,
+     "share": 1.3,
+     "growth": -28,
      "papers": 10
     },
     {
-     "label": "philosophy of science",
-     "id": "philosophy-of-science",
+     "label": "personal identity",
+     "id": "personal-identity",
      "n": 9,
-     "share": 1.2,
-     "growth": -16,
+     "share": 1.3,
+     "growth": null,
      "papers": 10
     },
     {
-     "label": "scientific realism",
-     "id": "scientific-realism",
+     "label": "virtue ethics",
+     "id": "virtue-ethics",
      "n": 9,
-     "share": 1.2,
-     "growth": -7,
+     "share": 1.3,
+     "growth": 186,
      "papers": 10
     },
     {
-     "label": "trust in AI",
-     "id": "trust-in-ai",
-     "n": 9,
-     "share": 1.2,
-     "growth": 319,
-     "papers": 10
-    },
-    {
-     "label": "animal ethics",
-     "id": "animal-ethics",
+     "label": "counterfactuals",
+     "id": "counterfactuals",
      "n": 8,
      "share": 1.1,
-     "growth": 645,
+     "growth": 27,
      "papers": 10
     }
    ],
-   "built": "2026-10-21"
+   "built": "2026-12-12"
   },
   "religion": {
    "total": 311,
