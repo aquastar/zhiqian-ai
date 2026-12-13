@@ -3,7 +3,7 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-12-12.
+// Built 2026-12-13.
 export const destinations = {
  "items": [
   {
@@ -2654,7 +2654,7 @@ export const destinations = {
    "ccf": "C",
    "core": "B",
    "sub": "DS",
-   "deadline": "2026-12-15",
+   "deadline": "2026-12-22",
    "open": true,
    "link": "https://www.ets2027.co.uk/",
    "q": "london, uk london united kingdom ",
@@ -4099,6 +4099,42 @@ export const destinations = {
    ],
    "lat": 55.9533,
    "lon": -3.1884
+  },
+  {
+   "title": "IEEE VIS",
+   "desc": "IEEE Visualization Conference",
+   "year": 2027,
+   "place": "Chicago, Illinois, USA",
+   "date": "November 7-12, 2027",
+   "city": "Chicago",
+   "country": "United States",
+   "dest": "",
+   "icon": "",
+   "ccf": "A",
+   "core": "A",
+   "sub": "CG",
+   "deadline": "2027-03-31",
+   "open": true,
+   "link": "https://ieeevis.org/year/2027/welcome/",
+   "q": "chicago, illinois, usa chicago united states ",
+   "field": "Visualization",
+   "group": "computing",
+   "honors": [
+    {
+     "t": "vis flagship",
+     "k": "field"
+    },
+    {
+     "t": "CCF A",
+     "k": "ccf-a"
+    },
+    {
+     "t": "CORE A",
+     "k": "core-a"
+    }
+   ],
+   "lat": 41.8756,
+   "lon": -87.6244
   },
   {
    "title": "IEEE VR",
@@ -7008,6 +7044,38 @@ export const destinations = {
    "lon": -81.379
   },
   {
+   "title": "UAI",
+   "desc": "Conference on Uncertainty in Artificial Intelligence",
+   "year": 2027,
+   "place": "Toronto, Canada",
+   "date": "August 17-19, 2027",
+   "city": "Toronto",
+   "country": "Canada",
+   "dest": "Toronto",
+   "icon": "tower-observation",
+   "ccf": "B",
+   "core": "A",
+   "sub": "AI",
+   "deadline": "",
+   "open": false,
+   "link": "https://www.auai.org/uai2027/",
+   "q": "toronto, canada toronto canada ",
+   "field": "AI · ML · Data Mining",
+   "group": "computing",
+   "honors": [
+    {
+     "t": "CCF B",
+     "k": "ccf-b"
+    },
+    {
+     "t": "CORE A",
+     "k": "core-a"
+    }
+   ],
+   "lat": 43.6535,
+   "lon": -79.3839
+  },
+  {
    "title": "UbiComp/ISWC",
    "desc": "ACM International Joint Conference on Pervasive and Ubiquitous Computing",
    "year": 2027,
@@ -7558,7 +7626,7 @@ export const destinations = {
   {
    "name": "Toronto",
    "icon": "tower-observation",
-   "n": 4
+   "n": 5
   },
   {
    "name": "Orlando",
