@@ -4271,7 +4271,7 @@ export const trends = {
    "built": "2026-12-12"
   },
   "religion": {
-   "total": 311,
+   "total": 301,
    "journals": 7,
    "confs": [],
    "missing": [],
@@ -4279,97 +4279,81 @@ export const trends = {
     {
      "label": "religious beliefs",
      "id": "religious-beliefs",
-     "n": 19,
-     "share": 6.1,
-     "growth": 49,
-     "papers": 10
-    },
-    {
-     "label": "cognitive science of religion",
-     "id": "cognitive-science-of-religion",
-     "n": 11,
-     "share": 3.5,
-     "growth": 159,
+     "n": 18,
+     "share": 6.0,
+     "growth": 62,
      "papers": 10
     },
     {
      "label": "religious experience",
      "id": "religious-experience",
-     "n": 10,
-     "share": 3.2,
-     "growth": 9,
-     "papers": 10
-    },
-    {
-     "label": "religiosity",
-     "id": "religiosity",
-     "n": 9,
-     "share": 2.9,
-     "growth": -29,
+     "n": 12,
+     "share": 4.0,
+     "growth": -13,
      "papers": 10
     },
     {
      "label": "religious identity",
      "id": "religious-identity",
-     "n": 9,
-     "share": 2.9,
-     "growth": 27,
+     "n": 11,
+     "share": 3.7,
+     "growth": 59,
      "papers": 10
     },
     {
-     "label": "secularization",
-     "id": "secularization",
-     "n": 9,
-     "share": 2.9,
-     "growth": -47,
-     "papers": 10
-    },
-    {
-     "label": "religious practice",
-     "id": "religious-practice",
-     "n": 8,
-     "share": 2.6,
-     "growth": 88,
+     "label": "religiosity",
+     "id": "religiosity",
+     "n": 10,
+     "share": 3.3,
+     "growth": -28,
      "papers": 10
     },
     {
      "label": "ritual",
      "id": "ritual",
+     "n": 9,
+     "share": 3.0,
+     "growth": -7,
+     "papers": 10
+    },
+    {
+     "label": "cognitive science of religion",
+     "id": "cognitive-science-of-religion",
      "n": 8,
-     "share": 2.6,
-     "growth": -13,
+     "share": 2.7,
+     "growth": 92,
      "papers": 10
     },
     {
-     "label": "alternative rationality",
-     "id": "alternative-rationality",
-     "n": 7,
-     "share": 2.3,
-     "growth": null,
-     "papers": 7
+     "label": "comparative religion",
+     "id": "comparative-religion",
+     "n": 8,
+     "share": 2.7,
+     "growth": 5,
+     "papers": 10
     },
     {
-     "label": "atheism",
-     "id": "atheism",
-     "n": 7,
-     "share": 2.3,
+     "label": "esoteric practices",
+     "id": "esoteric-practices",
+     "n": 8,
+     "share": 2.7,
      "growth": null,
      "papers": 10
     },
     {
-     "label": "cultural evolution",
-     "id": "cultural-evolution",
-     "n": 7,
-     "share": 2.3,
-     "growth": 98,
-     "papers": 9
+     "label": "secularization",
+     "id": "secularization",
+     "n": 8,
+     "share": 2.7,
+     "growth": -48,
+     "papers": 10
     },
     {
      "label": "religious studies",
      "id": "religious-studies",
      "n": 7,
      "share": 2.3,
-     "growth": -18,
+     "growth": -8,
      "papers": 10
     },
     {
@@ -4377,67 +4361,83 @@ export const trends = {
      "id": "science-and-religion",
      "n": 7,
      "share": 2.3,
-     "growth": 10,
+     "growth": 12,
      "papers": 10
+    },
+    {
+     "label": "alternative rationality",
+     "id": "alternative-rationality",
+     "n": 6,
+     "share": 2.0,
+     "growth": null,
+     "papers": 7
+    },
+    {
+     "label": "cultural evolution",
+     "id": "cultural-evolution",
+     "n": 6,
+     "share": 2.0,
+     "growth": 116,
+     "papers": 8
     },
     {
      "label": "early Christianity",
      "id": "early-christianity",
      "n": 6,
-     "share": 1.9,
-     "growth": 323,
-     "papers": 9
+     "share": 2.0,
+     "growth": 188,
+     "papers": 8
     },
     {
      "label": "embodiment",
      "id": "embodiment",
      "n": 6,
-     "share": 1.9,
-     "growth": 182,
+     "share": 2.0,
+     "growth": null,
      "papers": 10
     },
     {
-     "label": "esoteric practices",
-     "id": "esoteric-practices",
+     "label": "gender and religion",
+     "id": "religion-and-gender",
      "n": 6,
-     "share": 1.9,
-     "growth": null,
-     "papers": 6
+     "share": 2.0,
+     "growth": 73,
+     "papers": 10
     },
     {
-     "label": "philosophy of religion",
-     "id": "philosophy-of-religion",
+     "label": "religious conversion",
+     "id": "religious-conversion",
      "n": 6,
-     "share": 1.9,
-     "growth": 112,
+     "share": 2.0,
+     "growth": 116,
+     "papers": 10
+    },
+    {
+     "label": "religious practice",
+     "id": "religious-practice",
+     "n": 6,
+     "share": 2.0,
+     "growth": 44,
      "papers": 10
     },
     {
      "label": "Buddhism",
      "id": "buddhism",
      "n": 5,
-     "share": 1.6,
-     "growth": 76,
+     "share": 1.7,
+     "growth": 260,
      "papers": 10
     },
     {
      "label": "Christianity",
      "id": "christianity",
      "n": 5,
-     "share": 1.6,
-     "growth": -22,
+     "share": 1.7,
+     "growth": 20,
      "papers": 10
-    },
-    {
-     "label": "Daoism",
-     "id": "daoism",
-     "n": 5,
-     "share": 1.6,
-     "growth": 135,
-     "papers": 9
     }
    ],
-   "built": "2026-10-21"
+   "built": "2026-12-15"
   },
   "theology": {
    "total": 503,
