@@ -3,7 +3,7 @@
 // CORE ranks are cross-checked against the official CORE2023 export from
 // portal.core.edu.au. Acceptance rates and submission counts come from
 // github.com/Xovee/cs-conf-stats (main track only).
-// Built 2026-12-13.
+// Built 2026-12-15.
 export const ranked = [
   {
     "title": "WACV",
@@ -8747,61 +8747,6 @@ export const ranked = [
     "tier": 1
   },
   {
-    "title": "ECML-PKDD",
-    "desc": "European Conference on Machine Learning and 25th Principles and Practice of Knowledge Discovery in Databases",
-    "area": "ai",
-    "sub": "DB",
-    "frank": "",
-    "ccf": "B",
-    "core": "A",
-    "coreVerified": true,
-    "nextDeadline": "2026-12-13",
-    "nextYear": 2027,
-    "nextAbstract": "",
-    "estimated": true,
-    "estFrom": "2024-12-13",
-    "rounds": [
-      {
-        "d": "2026-12-13",
-        "label": "Journal track, cycle 2",
-        "est": true,
-        "from": "2024-12-13",
-        "abs": ""
-      },
-      {
-        "d": "2027-02-14",
-        "label": "Journal track, cycle 3",
-        "est": true,
-        "from": "2025-02-14",
-        "abs": ""
-      },
-      {
-        "d": "2027-03-14",
-        "label": "Research track",
-        "est": true,
-        "from": "2025-03-14",
-        "abs": "2027-03-07"
-      }
-    ],
-    "dblp": "pkdd",
-    "csr": "",
-    "edition": "",
-    "best": "",
-    "link": "https://ecmlpkdd.org/2027/",
-    "date": "August 30 - September 3, 2027",
-    "place": "Eindhoven, The Netherlands",
-    "cc": "nl",
-    "city": "Dutch Design Week, bitterballen with mustard, the Strijp-S factory district",
-    "cycles": 1,
-    "roundLabels": [],
-    "proceedings": "full",
-    "rates": [],
-    "subs": [],
-    "rateSrc": "",
-    "rateSlug": "",
-    "tier": 2
-  },
-  {
     "title": "ICAPS",
     "desc": "International Conference on Automated Planning and Scheduling",
     "area": "ai",
@@ -11275,6 +11220,138 @@ export const ranked = [
     "tier": 2
   },
   {
+    "title": "InterSpeech",
+    "desc": "Conference of the International Speech Communication Association",
+    "area": "audio",
+    "sub": "CG",
+    "frank": "speech flagship",
+    "ccf": "B",
+    "core": "A",
+    "coreVerified": false,
+    "nextDeadline": "2027-02-10",
+    "nextYear": 2027,
+    "nextAbstract": "",
+    "estimated": false,
+    "estFrom": "",
+    "rounds": [
+      {
+        "d": "2027-02-10",
+        "label": "Regular papers; rebuttal April 13-20. Date-only milestones use AoE end-of-day convention, converted to UTC.",
+        "est": false,
+        "year": 2027,
+        "link": "https://interspeech2027.org/",
+        "abs": ""
+      }
+    ],
+    "dblp": "interspeech",
+    "csr": "",
+    "edition": "",
+    "best": "",
+    "link": "https://interspeech2027.org/",
+    "date": "August 29 - September 2, 2027",
+    "place": "São Paulo, Brazil",
+    "cc": "br",
+    "city": "the mortadella sandwich at Mercado Municipal, Japanese-Brazilian food in Liberdade, MASP",
+    "cycles": 1,
+    "roundLabels": [],
+    "proceedings": "full",
+    "rates": [],
+    "subs": [],
+    "rateSrc": "",
+    "rateSlug": "",
+    "tier": 2
+  },
+  {
+    "title": "MICCAI",
+    "desc": "International Conference on Medical Image Computing and Computer Assisted Intervention",
+    "area": "biomed",
+    "sub": "MX",
+    "frank": "imaging flagship",
+    "ccf": "B",
+    "core": "A",
+    "coreVerified": true,
+    "nextDeadline": "2027-02-25",
+    "nextYear": 2027,
+    "nextAbstract": "",
+    "estimated": false,
+    "estFrom": "",
+    "rounds": [
+      {
+        "d": "2027-02-25",
+        "label": "",
+        "est": false,
+        "year": 2027,
+        "link": "https://conferences.miccai.org/2027/en/",
+        "abs": "2027-02-11"
+      }
+    ],
+    "dblp": "miccai",
+    "csr": "",
+    "edition": "",
+    "best": "",
+    "link": "https://conferences.miccai.org/2027/en/",
+    "date": "September 28-30, 2027",
+    "place": "Auckland, New Zealand",
+    "cc": "nz",
+    "city": "Waiheke Island wineries by ferry, a fish and chips sunset at Mission Bay, Hobbiton two hours south",
+    "cycles": 1,
+    "roundLabels": [],
+    "proceedings": "full",
+    "rates": [],
+    "subs": [],
+    "rateSrc": "",
+    "rateSlug": "",
+    "tier": 2
+  },
+  {
+    "title": "ICCBR",
+    "desc": "International Conference on Case-Based Reasoning",
+    "area": "ai",
+    "sub": "AI",
+    "frank": "",
+    "ccf": "B",
+    "core": "C",
+    "coreVerified": true,
+    "nextDeadline": "2027-02-26",
+    "nextYear": 2027,
+    "nextAbstract": "",
+    "estimated": true,
+    "estFrom": "2025-02-26",
+    "rounds": [
+      {
+        "d": "2027-02-26",
+        "label": "Early submission",
+        "est": true,
+        "from": "2025-02-26",
+        "abs": ""
+      },
+      {
+        "d": "2027-03-16",
+        "label": "Late submission",
+        "est": true,
+        "from": "2025-03-16",
+        "abs": "2027-03-16"
+      }
+    ],
+    "dblp": "iccbr",
+    "csr": "",
+    "edition": "",
+    "best": "",
+    "link": "https://2026.iccbr.org/",
+    "date": "",
+    "place": "",
+    "cc": "",
+    "city": "",
+    "cycles": 1,
+    "roundLabels": [],
+    "proceedings": "full",
+    "rates": [],
+    "subs": [],
+    "rateSrc": "",
+    "rateSlug": "",
+    "tier": 2
+  },
+  {
     "title": "UAI",
     "desc": "Conference on Uncertainty in Artificial Intelligence",
     "area": "ai",
@@ -11283,17 +11360,18 @@ export const ranked = [
     "ccf": "B",
     "core": "A",
     "coreVerified": true,
-    "nextDeadline": "2027-02-10",
+    "nextDeadline": "2027-02-26",
     "nextYear": 2027,
     "nextAbstract": "",
-    "estimated": true,
-    "estFrom": "2025-02-10",
+    "estimated": false,
+    "estFrom": "",
     "rounds": [
       {
-        "d": "2027-02-10",
+        "d": "2027-02-26",
         "label": "",
-        "est": true,
-        "from": "2025-02-10",
+        "est": false,
+        "year": 2027,
+        "link": "https://www.auai.org/uai2027/",
         "abs": ""
       }
     ],
@@ -11587,138 +11665,6 @@ export const ranked = [
     ],
     "rateSrc": "csc",
     "rateSlug": "uai",
-    "tier": 2
-  },
-  {
-    "title": "InterSpeech",
-    "desc": "Conference of the International Speech Communication Association",
-    "area": "audio",
-    "sub": "CG",
-    "frank": "speech flagship",
-    "ccf": "B",
-    "core": "A",
-    "coreVerified": false,
-    "nextDeadline": "2027-02-10",
-    "nextYear": 2027,
-    "nextAbstract": "",
-    "estimated": false,
-    "estFrom": "",
-    "rounds": [
-      {
-        "d": "2027-02-10",
-        "label": "Regular papers; rebuttal April 13-20. Date-only milestones use AoE end-of-day convention, converted to UTC.",
-        "est": false,
-        "year": 2027,
-        "link": "https://interspeech2027.org/",
-        "abs": ""
-      }
-    ],
-    "dblp": "interspeech",
-    "csr": "",
-    "edition": "",
-    "best": "",
-    "link": "https://interspeech2027.org/",
-    "date": "August 29 - September 2, 2027",
-    "place": "São Paulo, Brazil",
-    "cc": "br",
-    "city": "the mortadella sandwich at Mercado Municipal, Japanese-Brazilian food in Liberdade, MASP",
-    "cycles": 1,
-    "roundLabels": [],
-    "proceedings": "full",
-    "rates": [],
-    "subs": [],
-    "rateSrc": "",
-    "rateSlug": "",
-    "tier": 2
-  },
-  {
-    "title": "MICCAI",
-    "desc": "International Conference on Medical Image Computing and Computer Assisted Intervention",
-    "area": "biomed",
-    "sub": "MX",
-    "frank": "imaging flagship",
-    "ccf": "B",
-    "core": "A",
-    "coreVerified": true,
-    "nextDeadline": "2027-02-25",
-    "nextYear": 2027,
-    "nextAbstract": "",
-    "estimated": false,
-    "estFrom": "",
-    "rounds": [
-      {
-        "d": "2027-02-25",
-        "label": "",
-        "est": false,
-        "year": 2027,
-        "link": "https://conferences.miccai.org/2027/en/",
-        "abs": "2027-02-11"
-      }
-    ],
-    "dblp": "miccai",
-    "csr": "",
-    "edition": "",
-    "best": "",
-    "link": "https://conferences.miccai.org/2027/en/",
-    "date": "September 28-30, 2027",
-    "place": "Auckland, New Zealand",
-    "cc": "nz",
-    "city": "Waiheke Island wineries by ferry, a fish and chips sunset at Mission Bay, Hobbiton two hours south",
-    "cycles": 1,
-    "roundLabels": [],
-    "proceedings": "full",
-    "rates": [],
-    "subs": [],
-    "rateSrc": "",
-    "rateSlug": "",
-    "tier": 2
-  },
-  {
-    "title": "ICCBR",
-    "desc": "International Conference on Case-Based Reasoning",
-    "area": "ai",
-    "sub": "AI",
-    "frank": "",
-    "ccf": "B",
-    "core": "C",
-    "coreVerified": true,
-    "nextDeadline": "2027-02-26",
-    "nextYear": 2027,
-    "nextAbstract": "",
-    "estimated": true,
-    "estFrom": "2025-02-26",
-    "rounds": [
-      {
-        "d": "2027-02-26",
-        "label": "Early submission",
-        "est": true,
-        "from": "2025-02-26",
-        "abs": ""
-      },
-      {
-        "d": "2027-03-16",
-        "label": "Late submission",
-        "est": true,
-        "from": "2025-03-16",
-        "abs": "2027-03-16"
-      }
-    ],
-    "dblp": "iccbr",
-    "csr": "",
-    "edition": "",
-    "best": "",
-    "link": "https://2026.iccbr.org/",
-    "date": "",
-    "place": "",
-    "cc": "",
-    "city": "",
-    "cycles": 1,
-    "roundLabels": [],
-    "proceedings": "full",
-    "rates": [],
-    "subs": [],
-    "rateSrc": "",
-    "rateSlug": "",
     "tier": 2
   },
   {
@@ -12326,6 +12272,55 @@ export const ranked = [
     "tier": 2
   },
   {
+    "title": "ECML-PKDD",
+    "desc": "European Conference on Machine Learning and 25th Principles and Practice of Knowledge Discovery in Databases",
+    "area": "ai",
+    "sub": "DB",
+    "frank": "",
+    "ccf": "B",
+    "core": "A",
+    "coreVerified": true,
+    "nextDeadline": "2027-03-12",
+    "nextYear": 2027,
+    "nextAbstract": "",
+    "estimated": false,
+    "estFrom": "",
+    "rounds": [
+      {
+        "d": "2027-03-12",
+        "label": "Research track",
+        "est": false,
+        "year": 2027,
+        "link": "https://ecmlpkdd.org/2027/",
+        "abs": "2027-03-05"
+      },
+      {
+        "d": "2027-10-30",
+        "label": "Journal track, cycle 1; CMT abstract and journal manuscript",
+        "est": true,
+        "from": "2025-10-30",
+        "abs": "2027-10-30"
+      }
+    ],
+    "dblp": "pkdd",
+    "csr": "",
+    "edition": "",
+    "best": "",
+    "link": "https://ecmlpkdd.org/2027/",
+    "date": "August 30 - September 3, 2027",
+    "place": "Eindhoven, The Netherlands",
+    "cc": "nl",
+    "city": "Dutch Design Week, bitterballen with mustard, the Strijp-S factory district",
+    "cycles": 1,
+    "roundLabels": [],
+    "proceedings": "full",
+    "rates": [],
+    "subs": [],
+    "rateSrc": "",
+    "rateSlug": "",
+    "tier": 2
+  },
+  {
     "title": "CDC",
     "desc": "IEEE Conference on Decision and Control",
     "area": "control",
@@ -12930,14 +12925,15 @@ export const ranked = [
     "nextDeadline": "2027-04-08",
     "nextYear": 2027,
     "nextAbstract": "",
-    "estimated": true,
-    "estFrom": "2025-04-08",
+    "estimated": false,
+    "estFrom": "",
     "rounds": [
       {
         "d": "2027-04-08",
         "label": "",
-        "est": true,
-        "from": "2025-04-08",
+        "est": false,
+        "year": 2027,
+        "link": "https://recsys.acm.org/recsys27/",
         "abs": "2027-04-01"
       }
     ],
@@ -18921,7 +18917,7 @@ export const notable = [
     "field": "theology",
     "kind": "flagship, yearly",
     "why": "British and Irish theology",
-    "note": "Short papers on the conference theme or in a seminar stream, from a 250-word abstract; one paper per delegate, seminar proposals reviewed anonymously. The 2027 theme is \"What is Theology?\". The society's pages disagree on the venue (High Leigh or Warwick); the main conference page says High Leigh.",
+    "note": "Short papers on the conference theme or in a seminar stream, from a 250-word abstract; one paper per delegate, seminar proposals reviewed anonymously. The 2027 theme is \"What is Theology?\". The society's pages disagree on the venue (High Leigh or Warwick); the main conference page says High Leigh. The meeting shown is the next one to attend, which is a cycle ahead of the estimated deadline beside it.",
     "link": "https://www.theologysociety.org.uk/information/",
     "frank": "",
     "equivalent": null,
@@ -18942,9 +18938,9 @@ export const notable = [
     "csr": "",
     "edition": "",
     "sub": "",
-    "estimated": false,
-    "estFrom": "",
-    "nextDeadline": "2026-12-14",
+    "estimated": true,
+    "estFrom": "2026-12-14",
+    "nextDeadline": "2027-12-14",
     "nextYear": null,
     "notable": true,
     "cc": "gb",
@@ -19453,7 +19449,7 @@ export const journals = [
       }
     ],
     "cites": 7.2,
-    "h": 49,
+    "h": 50,
     "oa": "https://openalex.org/S4210174050",
     "link": "https://dblp.org/db/journals/tissec/index.html"
   },
@@ -19624,7 +19620,7 @@ export const journals = [
       }
     ],
     "cites": 4.8,
-    "h": 199,
+    "h": 200,
     "oa": "https://openalex.org/S100835903",
     "link": "https://dblp.org/db/journals/tcad/index.html"
   },
@@ -19851,7 +19847,7 @@ export const journals = [
         "n": 0
       }
     ],
-    "cites": 10.8,
+    "cites": 10.9,
     "h": 138,
     "oa": "https://openalex.org/S4210169297",
     "link": "https://dblp.org/db/journals/taslp/index.html"
@@ -20071,7 +20067,7 @@ export const journals = [
         "n": 85
       }
     ],
-    "cites": 5.5,
+    "cites": 5.6,
     "h": 200,
     "oa": "https://openalex.org/S39841227",
     "link": ""
@@ -20528,7 +20524,7 @@ export const journals = [
       }
     ],
     "cites": 3.5,
-    "h": 202,
+    "h": 203,
     "oa": "https://openalex.org/S56603566",
     "link": "https://dblp.org/db/journals/scl/index.html"
   },
@@ -20584,7 +20580,7 @@ export const journals = [
         "n": 44
       }
     ],
-    "cites": 20.0,
+    "cites": 20.1,
     "h": 152,
     "oa": "https://openalex.org/S54761077",
     "link": "https://dblp.org/db/journals/arc/index.html"
@@ -20671,7 +20667,7 @@ export const journals = [
       },
       {
         "y": 2019,
-        "n": 493
+        "n": 492
       },
       {
         "y": 2020,
@@ -21053,7 +21049,7 @@ export const journals = [
       }
     ],
     "cites": 2.4,
-    "h": 91,
+    "h": 92,
     "oa": "https://openalex.org/S2181302",
     "link": ""
   },
@@ -21566,7 +21562,7 @@ export const journals = [
       }
     ],
     "cites": 7.2,
-    "h": 519,
+    "h": 521,
     "oa": "https://openalex.org/S4394736638",
     "link": ""
   },
@@ -21622,7 +21618,7 @@ export const journals = [
         "n": 104
       }
     ],
-    "cites": 9.9,
+    "cites": 10.0,
     "h": 374,
     "oa": "https://openalex.org/S119757635",
     "link": ""
@@ -21679,7 +21675,7 @@ export const journals = [
         "n": 141
       }
     ],
-    "cites": 4.9,
+    "cites": 5.0,
     "h": 269,
     "oa": "https://openalex.org/S193920097",
     "link": "https://dblp.org/db/journals/mp/index.html"
@@ -21850,7 +21846,7 @@ export const journals = [
         "n": 528
       }
     ],
-    "cites": 10.5,
+    "cites": 10.6,
     "h": 533,
     "oa": "https://openalex.org/S33323087",
     "link": "https://dblp.org/db/journals/mansci/index.html"
@@ -22022,7 +22018,7 @@ export const journals = [
       }
     ],
     "cites": 4.8,
-    "h": 235,
+    "h": 236,
     "oa": "https://openalex.org/S165512578",
     "link": "https://dblp.org/db/journals/siamsc/index.html"
   },
@@ -22249,7 +22245,7 @@ export const journals = [
         "n": 340
       }
     ],
-    "cites": 18.1,
+    "cites": 18.2,
     "h": 642,
     "oa": "https://openalex.org/S2298632",
     "link": ""
@@ -22364,7 +22360,7 @@ export const journals = [
       }
     ],
     "cites": 7.1,
-    "h": 564,
+    "h": 565,
     "oa": "https://openalex.org/S103225281",
     "link": ""
   },
@@ -22421,7 +22417,7 @@ export const journals = [
       }
     ],
     "cites": 5.1,
-    "h": 290,
+    "h": 291,
     "oa": "https://openalex.org/S121666818",
     "link": ""
   },
@@ -22477,8 +22473,8 @@ export const journals = [
         "n": 886
       }
     ],
-    "cites": 5.4,
-    "h": 303,
+    "cites": 5.5,
+    "h": 304,
     "oa": "https://openalex.org/S86033158",
     "link": "https://dblp.org/db/journals/ploscb/index.html"
   },
@@ -22592,7 +22588,7 @@ export const journals = [
       }
     ],
     "cites": 8.3,
-    "h": 536,
+    "h": 537,
     "oa": "https://openalex.org/S35223124",
     "link": ""
   },
@@ -22649,7 +22645,7 @@ export const journals = [
       }
     ],
     "cites": 6.6,
-    "h": 473,
+    "h": 474,
     "oa": "https://openalex.org/S58854535",
     "link": ""
   },
@@ -22705,8 +22701,8 @@ export const journals = [
         "n": 185
       }
     ],
-    "cites": 14.6,
-    "h": 499,
+    "cites": 14.7,
+    "h": 500,
     "oa": "https://openalex.org/S192051125",
     "link": ""
   },
@@ -22820,7 +22816,7 @@ export const journals = [
       }
     ],
     "cites": 4.4,
-    "h": 389,
+    "h": 390,
     "oa": "https://openalex.org/S88198767",
     "link": ""
   },
@@ -22876,7 +22872,7 @@ export const journals = [
         "n": 139
       }
     ],
-    "cites": 4.1,
+    "cites": 4.2,
     "h": 254,
     "oa": "https://openalex.org/S78735424",
     "link": "https://dblp.org/db/journals/cogsci/index.html"
@@ -22991,7 +22987,7 @@ export const journals = [
       }
     ],
     "cites": 1.2,
-    "h": 330,
+    "h": 331,
     "oa": "https://openalex.org/S42921845",
     "link": ""
   },
@@ -23047,8 +23043,8 @@ export const journals = [
         "n": 132
       }
     ],
-    "cites": 11.5,
-    "h": 253,
+    "cites": 11.6,
+    "h": 254,
     "oa": "https://openalex.org/S28482811",
     "link": ""
   },
@@ -23105,7 +23101,7 @@ export const journals = [
       }
     ],
     "cites": 5.8,
-    "h": 195,
+    "h": 196,
     "oa": "https://openalex.org/S123151105",
     "link": ""
   },
@@ -23332,7 +23328,7 @@ export const journals = [
         "n": 107
       }
     ],
-    "cites": 20.5,
+    "cites": 20.6,
     "h": 146,
     "oa": "https://openalex.org/S4210237014",
     "link": ""
@@ -23446,7 +23442,7 @@ export const journals = [
         "n": 420
       }
     ],
-    "cites": 22.0,
+    "cites": 22.1,
     "h": 251,
     "oa": "https://openalex.org/S116571295",
     "link": "https://dblp.org/db/journals/mia/index.html"
@@ -23504,7 +23500,7 @@ export const journals = [
       }
     ],
     "cites": 14.4,
-    "h": 350,
+    "h": 351,
     "oa": "https://openalex.org/S58069681",
     "link": "https://dblp.org/db/journals/tmi/index.html"
   },
@@ -23618,7 +23614,7 @@ export const journals = [
       }
     ],
     "cites": 9.0,
-    "h": 184,
+    "h": 185,
     "oa": "https://openalex.org/S2495854775",
     "link": "https://dblp.org/db/journals/titb/index.html"
   },
@@ -23846,7 +23842,7 @@ export const journals = [
       }
     ],
     "cites": 8.1,
-    "h": 181,
+    "h": 182,
     "oa": "https://openalex.org/S50690046",
     "link": ""
   },
@@ -23903,7 +23899,7 @@ export const journals = [
       }
     ],
     "cites": 3.6,
-    "h": 444,
+    "h": 445,
     "oa": "https://openalex.org/S170967050",
     "link": ""
   },
@@ -23960,7 +23956,7 @@ export const journals = [
       }
     ],
     "cites": 4.3,
-    "h": 52,
+    "h": 53,
     "oa": "https://openalex.org/S2898427929",
     "link": ""
   },
@@ -24118,7 +24114,7 @@ export const journals = [
         "n": 341
       }
     ],
-    "cites": 8.5,
+    "cites": 8.6,
     "h": 61,
     "oa": "https://openalex.org/S4210202120",
     "link": ""
@@ -24290,7 +24286,7 @@ export const journals = [
       }
     ],
     "cites": 9.6,
-    "h": 401,
+    "h": 402,
     "oa": "https://openalex.org/S201921491",
     "link": ""
   },
@@ -24518,7 +24514,7 @@ export const journals = [
       }
     ],
     "cites": 15.1,
-    "h": 422,
+    "h": 423,
     "oa": "https://openalex.org/S109565702",
     "link": ""
   },
@@ -24575,7 +24571,7 @@ export const journals = [
       }
     ],
     "cites": 7.2,
-    "h": 323,
+    "h": 324,
     "oa": "https://openalex.org/S118992489",
     "link": "https://dblp.org/db/journals/jacm/index.html"
   },
@@ -25027,7 +25023,7 @@ export const journals = [
       }
     ],
     "cites": 13.4,
-    "h": 137,
+    "h": 138,
     "oa": "https://openalex.org/S2738600312",
     "link": ""
   },
@@ -25215,11 +25211,11 @@ export const journals = [
     "subs": [
       {
         "y": 2016,
-        "n": 2507
+        "n": 2506
       },
       {
         "y": 2017,
-        "n": 2626
+        "n": 2625
       },
       {
         "y": 2018,
@@ -25254,8 +25250,8 @@ export const journals = [
         "n": 3025
       }
     ],
-    "cites": 11.8,
-    "h": 1085,
+    "cites": 11.9,
+    "h": 1086,
     "oa": "https://openalex.org/S24807848",
     "link": ""
   },
@@ -25425,7 +25421,7 @@ export const journals = [
         "n": 32
       }
     ],
-    "cites": 59.7,
+    "cites": 59.9,
     "h": 659,
     "oa": "https://openalex.org/S73260565",
     "link": ""
@@ -25571,7 +25567,7 @@ export const journals = [
         "n": 6
       }
     ],
-    "cites": 14.8,
+    "cites": 14.9,
     "h": 224,
     "oa": "https://openalex.org/S113542759",
     "link": ""
@@ -25629,7 +25625,7 @@ export const journals = [
       }
     ],
     "cites": 9.4,
-    "h": 294,
+    "h": 295,
     "oa": "https://openalex.org/S98347115",
     "link": ""
   },
@@ -25743,7 +25739,7 @@ export const journals = [
       }
     ],
     "cites": 7.6,
-    "h": 175,
+    "h": 176,
     "oa": "https://openalex.org/S25010850",
     "link": ""
   },
@@ -25856,8 +25852,8 @@ export const journals = [
         "n": 471
       }
     ],
-    "cites": 3.0,
-    "h": 222,
+    "cites": 3.1,
+    "h": 223,
     "oa": "https://openalex.org/S122441808",
     "link": ""
   },
@@ -25882,7 +25878,7 @@ export const journals = [
       },
       {
         "y": 2018,
-        "n": 363
+        "n": 362
       },
       {
         "y": 2019,
@@ -25913,7 +25909,7 @@ export const journals = [
         "n": 704
       }
     ],
-    "cites": 8.4,
+    "cites": 8.5,
     "h": 238,
     "oa": "https://openalex.org/S84775595",
     "link": "https://dblp.org/db/journals/tvcg/index.html"
@@ -26198,7 +26194,7 @@ export const journals = [
         "n": 37
       }
     ],
-    "cites": 1.8,
+    "cites": 1.9,
     "h": 237,
     "oa": "https://openalex.org/S41650241",
     "link": ""
@@ -26285,7 +26281,7 @@ export const journals = [
       },
       {
         "y": 2019,
-        "n": 89
+        "n": 88
       },
       {
         "y": 2020,
@@ -26427,7 +26423,7 @@ export const journals = [
       }
     ],
     "cites": 1.1,
-    "h": 196,
+    "h": 197,
     "oa": "https://openalex.org/S184849641",
     "link": ""
   },
@@ -26541,7 +26537,7 @@ export const journals = [
       }
     ],
     "cites": 12.2,
-    "h": 97,
+    "h": 98,
     "oa": "https://openalex.org/S160466889",
     "link": ""
   },
@@ -26597,7 +26593,7 @@ export const journals = [
         "n": 182
       }
     ],
-    "cites": 9.1,
+    "cites": 9.2,
     "h": 105,
     "oa": "https://openalex.org/S23735784",
     "link": ""
@@ -26655,7 +26651,7 @@ export const journals = [
       }
     ],
     "cites": 0.8,
-    "h": 66,
+    "h": 67,
     "oa": "https://openalex.org/S173718193",
     "link": ""
   },
@@ -26996,7 +26992,7 @@ export const journals = [
         "n": 46
       }
     ],
-    "cites": 2.0,
+    "cites": 2.1,
     "h": 49,
     "oa": "https://openalex.org/S2764439977",
     "link": ""
@@ -27570,7 +27566,7 @@ export const journals = [
         "n": 942
       }
     ],
-    "cites": 29.1,
+    "cites": 29.2,
     "h": 610,
     "oa": "https://openalex.org/S199944782",
     "link": "https://dblp.org/db/journals/pami/index.html"
@@ -27684,7 +27680,7 @@ export const journals = [
         "n": 1417
       }
     ],
-    "cites": 18.1,
+    "cites": 18.2,
     "h": 150,
     "oa": "https://openalex.org/S4393919742",
     "link": "https://dblp.org/db/journals/tmlr/index.html"
@@ -27741,8 +27737,8 @@ export const journals = [
         "n": 110
       }
     ],
-    "cites": 7.4,
-    "h": 322,
+    "cites": 7.5,
+    "h": 323,
     "oa": "https://openalex.org/S196139623",
     "link": "https://dblp.org/db/journals/ai/index.html"
   },
@@ -27855,8 +27851,8 @@ export const journals = [
         "n": 285
       }
     ],
-    "cites": 18.2,
-    "h": 320,
+    "cites": 18.3,
+    "h": 321,
     "oa": "https://openalex.org/S25538012",
     "link": "https://dblp.org/db/journals/ijcv/index.html"
   },
@@ -28140,7 +28136,7 @@ export const journals = [
         "n": 80
       }
     ],
-    "cites": 41.6,
+    "cites": 41.8,
     "h": 162,
     "oa": "https://openalex.org/S2729999759",
     "link": "https://dblp.org/db/journals/tacl/index.html"

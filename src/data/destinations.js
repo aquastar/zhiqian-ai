@@ -3,7 +3,7 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-12-13.
+// Built 2026-12-15.
 export const destinations = {
  "items": [
   {
@@ -2426,8 +2426,8 @@ export const destinations = {
    "ccf": "B",
    "core": "A",
    "sub": "DB",
-   "deadline": "",
-   "open": false,
+   "deadline": "2027-03-12",
+   "open": true,
    "link": "https://ecmlpkdd.org/2027/",
    "q": "eindhoven, the netherlands eindhoven netherlands ",
    "field": "AI · ML · Data Mining",
@@ -3421,7 +3421,7 @@ export const destinations = {
    "core": "A*",
    "sub": "AI",
    "deadline": "2026-12-14",
-   "open": true,
+   "open": false,
    "link": "https://icaps27.icaps-conference.org/",
    "q": "columbia, sc, usa columbia united states south carolina",
    "field": "AI · ML · Data Mining",
@@ -4481,7 +4481,7 @@ export const destinations = {
    "core": "A*",
    "sub": "DS",
    "deadline": "2026-12-13",
-   "open": true,
+   "open": false,
    "link": "https://iscaconf.org/isca2027/",
    "q": "atlanta, georgia, usa atlanta united states ",
    "field": "Hardware & EDA",
@@ -6014,8 +6014,8 @@ export const destinations = {
    "ccf": "B",
    "core": "A",
    "sub": "DB",
-   "deadline": "",
-   "open": false,
+   "deadline": "2027-04-08",
+   "open": true,
    "link": "https://recsys.acm.org/recsys27/",
    "q": "honolulu, o‘ahu, hawaii, usa honolulu united states ",
    "field": "AI · ML · Data Mining",
@@ -6938,8 +6938,8 @@ export const destinations = {
    "icon": "crown",
    "ccf": "N",
    "core": "N",
-   "deadline": "2026-12-14",
-   "open": true,
+   "deadline": "",
+   "open": false,
    "link": "https://www.theologysociety.org.uk/information/",
    "q": "high leigh, hertfordshire, united kingdom high leigh united kingdom ",
    "field": "Theology",
@@ -7056,8 +7056,8 @@ export const destinations = {
    "ccf": "B",
    "core": "A",
    "sub": "AI",
-   "deadline": "",
-   "open": false,
+   "deadline": "2027-02-26",
+   "open": true,
    "link": "https://www.auai.org/uai2027/",
    "q": "toronto, canada toronto canada ",
    "field": "AI · ML · Data Mining",
