@@ -3,7 +3,7 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-12-15.
+// Built 2026-12-16.
 export const destinations = {
  "items": [
   {
@@ -1944,8 +1944,8 @@ export const destinations = {
    "icon": "",
    "ccf": "N",
    "core": "N",
-   "deadline": "2026-12-15",
-   "open": true,
+   "deadline": "",
+   "open": false,
    "link": "https://collegetheology.org/Call-for-Papers",
    "q": "latrobe, pennsylvania, usa latrobe united states ",
    "field": "Theology",
@@ -2592,6 +2592,38 @@ export const destinations = {
    "lon": 103.8195
   },
   {
+   "title": "ESORICS",
+   "desc": "European Symposium on Research in Computer Security",
+   "year": 2027,
+   "place": "Vienna, Austria",
+   "date": "September 13-15, 2027",
+   "city": "Vienna",
+   "country": "Austria",
+   "dest": "",
+   "icon": "",
+   "ccf": "B",
+   "core": "A",
+   "sub": "SC",
+   "deadline": "2027-01-08",
+   "open": true,
+   "link": "https://www.esorics2027.org/",
+   "q": "vienna, austria vienna austria ",
+   "field": "Security, other",
+   "group": "computing",
+   "honors": [
+    {
+     "t": "CCF B",
+     "k": "ccf-b"
+    },
+    {
+     "t": "CORE A",
+     "k": "core-a"
+    }
+   ],
+   "lat": 48.2084,
+   "lon": 16.3725
+  },
+  {
    "title": "ESSWE",
    "desc": "European Society for the Study of Western Esotericism Conference",
    "year": 2027,
@@ -3023,7 +3055,7 @@ export const destinations = {
    "ccf": "A",
    "core": "A*",
    "sub": "SE",
-   "deadline": "2026-10-02",
+   "deadline": "2026-10-03",
    "open": false,
    "link": "https://conf.researchr.org/home/fse-2027",
    "q": "shenzhen, china shenzhen china ",

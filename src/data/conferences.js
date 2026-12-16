@@ -3,7 +3,7 @@
 // CORE ranks are cross-checked against the official CORE2023 export from
 // portal.core.edu.au. Acceptance rates and submission counts come from
 // github.com/Xovee/cs-conf-stats (main track only).
-// Built 2026-12-15.
+// Built 2026-12-16.
 export const ranked = [
   {
     "title": "WACV",
@@ -18875,7 +18875,7 @@ export const notable = [
     "field": "theology",
     "kind": "yearly",
     "why": "theology as taught in colleges",
-    "note": "One 250 to 500 word proposal per person, to one section only, stating your membership status; presenters must be members by April. At Saint Vincent College. An annual volume accompanies the convention.",
+    "note": "One 250 to 500 word proposal per person, to one section only, stating your membership status; presenters must be members by April. At Saint Vincent College. An annual volume accompanies the convention. The meeting shown is the next one to attend, which is a cycle ahead of the estimated deadline beside it.",
     "link": "https://collegetheology.org/Call-for-Papers",
     "frank": "",
     "equivalent": null,
@@ -18896,9 +18896,9 @@ export const notable = [
     "csr": "",
     "edition": "",
     "sub": "",
-    "estimated": false,
-    "estFrom": "",
-    "nextDeadline": "2026-12-15",
+    "estimated": true,
+    "estFrom": "2026-12-15",
+    "nextDeadline": "2027-12-15",
     "nextYear": null,
     "notable": true,
     "cc": "us",
@@ -19506,7 +19506,7 @@ export const journals = [
       }
     ],
     "cites": 13.2,
-    "h": 208,
+    "h": 209,
     "oa": "https://openalex.org/S12529635",
     "link": "https://dblp.org/db/journals/compsec/index.html"
   },
@@ -20939,7 +20939,7 @@ export const journals = [
       }
     ],
     "cites": 4.2,
-    "h": 254,
+    "h": 255,
     "oa": "https://openalex.org/S24688465",
     "link": ""
   },
@@ -21960,7 +21960,7 @@ export const journals = [
         "n": 65
       }
     ],
-    "cites": 7.9,
+    "cites": 8.0,
     "h": 248,
     "oa": "https://openalex.org/S160107561",
     "link": "https://dblp.org/db/journals/siamrev/index.html"
@@ -22523,11 +22523,11 @@ export const journals = [
       },
       {
         "y": 2024,
-        "n": 20689
+        "n": 20688
       },
       {
         "y": 2025,
-        "n": 18032
+        "n": 18033
       }
     ],
     "cites": 6.7,
@@ -22759,7 +22759,7 @@ export const journals = [
       }
     ],
     "cites": 3.8,
-    "h": 318,
+    "h": 319,
     "oa": "https://openalex.org/S62013203",
     "link": ""
   },
@@ -22930,7 +22930,7 @@ export const journals = [
       }
     ],
     "cites": 4.5,
-    "h": 255,
+    "h": 256,
     "oa": "https://openalex.org/S138679565",
     "link": ""
   },
@@ -23329,7 +23329,7 @@ export const journals = [
       }
     ],
     "cites": 20.6,
-    "h": 146,
+    "h": 147,
     "oa": "https://openalex.org/S4210237014",
     "link": ""
   },
@@ -23386,7 +23386,7 @@ export const journals = [
       }
     ],
     "cites": 28.1,
-    "h": 199,
+    "h": 200,
     "oa": "https://openalex.org/S4210195431",
     "link": ""
   },
@@ -23728,7 +23728,7 @@ export const journals = [
       }
     ],
     "cites": 3.5,
-    "h": 79,
+    "h": 80,
     "oa": "https://openalex.org/S24717195",
     "link": ""
   },
@@ -24966,7 +24966,7 @@ export const journals = [
       }
     ],
     "cites": 10.5,
-    "h": 143,
+    "h": 144,
     "oa": "https://openalex.org/S4210226432",
     "link": "https://dblp.org/db/journals/quantum/index.html"
   },
@@ -25080,7 +25080,7 @@ export const journals = [
       }
     ],
     "cites": 3.7,
-    "h": 494,
+    "h": 495,
     "oa": "https://openalex.org/S164566984",
     "link": ""
   },
@@ -25308,7 +25308,7 @@ export const journals = [
       }
     ],
     "cites": 12.6,
-    "h": 449,
+    "h": 450,
     "oa": "https://openalex.org/S156274416",
     "link": ""
   },
@@ -25365,7 +25365,7 @@ export const journals = [
       }
     ],
     "cites": 21.4,
-    "h": 274,
+    "h": 275,
     "oa": "https://openalex.org/S137042341",
     "link": ""
   },
@@ -25421,7 +25421,7 @@ export const journals = [
         "n": 32
       }
     ],
-    "cites": 59.9,
+    "cites": 59.8,
     "h": 659,
     "oa": "https://openalex.org/S73260565",
     "link": ""
@@ -25910,7 +25910,7 @@ export const journals = [
       }
     ],
     "cites": 8.5,
-    "h": 238,
+    "h": 239,
     "oa": "https://openalex.org/S84775595",
     "link": "https://dblp.org/db/journals/tvcg/index.html"
   },
@@ -26023,7 +26023,7 @@ export const journals = [
         "n": 203
       }
     ],
-    "cites": 1.5,
+    "cites": 1.6,
     "h": 177,
     "oa": "https://openalex.org/S105380075",
     "link": "https://dblp.org/db/journals/cga/index.html"
@@ -26480,7 +26480,7 @@ export const journals = [
       }
     ],
     "cites": 2.5,
-    "h": 176,
+    "h": 177,
     "oa": "https://openalex.org/S147691735",
     "link": ""
   },
@@ -26708,7 +26708,7 @@ export const journals = [
       }
     ],
     "cites": 3.1,
-    "h": 185,
+    "h": 186,
     "oa": "https://openalex.org/S207420867",
     "link": ""
   },
@@ -27588,7 +27588,7 @@ export const journals = [
       },
       {
         "y": 2017,
-        "n": 143
+        "n": 144
       },
       {
         "y": 2018,
@@ -27600,7 +27600,7 @@ export const journals = [
       },
       {
         "y": 2020,
-        "n": 117
+        "n": 118
       },
       {
         "y": 2021,
@@ -27623,7 +27623,7 @@ export const journals = [
         "n": 0
       }
     ],
-    "cites": 8.2,
+    "cites": 8.5,
     "h": 252,
     "oa": "https://openalex.org/S118988714",
     "link": "https://dblp.org/db/journals/jmlr/index.html"
@@ -27909,7 +27909,7 @@ export const journals = [
       }
     ],
     "cites": 15.7,
-    "h": 301,
+    "h": 302,
     "oa": "https://openalex.org/S30698027",
     "link": "https://dblp.org/db/journals/tkde/index.html"
   },
