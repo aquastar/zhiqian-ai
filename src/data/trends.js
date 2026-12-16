@@ -4440,7 +4440,7 @@ export const trends = {
    "built": "2026-12-15"
   },
   "theology": {
-   "total": 503,
+   "total": 505,
    "journals": 6,
    "confs": [],
    "missing": [],
@@ -4449,7 +4449,7 @@ export const trends = {
      "label": "Christology",
      "id": "christology",
      "n": 37,
-     "share": 7.4,
+     "share": 7.3,
      "growth": 14,
      "papers": 10
     },
@@ -4458,31 +4458,55 @@ export const trends = {
      "id": "biblical-exegesis",
      "n": 23,
      "share": 4.6,
-     "growth": 16,
-     "papers": 10
-    },
-    {
-     "label": "Thomas Aquinas",
-     "id": "thomas-aquinas",
-     "n": 21,
-     "share": 4.2,
-     "growth": 68,
+     "growth": 22,
      "papers": 10
     },
     {
      "label": "Catholic theology",
      "id": "catholic-theology",
-     "n": 20,
-     "share": 4.0,
-     "growth": 6,
+     "n": 19,
+     "share": 3.8,
+     "growth": 1,
      "papers": 10
     },
     {
-     "label": "eschatology",
-     "id": "eschatology",
+     "label": "Thomas Aquinas",
+     "id": "thomas-aquinas",
+     "n": 19,
+     "share": 3.8,
+     "growth": 51,
+     "papers": 10
+    },
+    {
+     "label": "patristic theology",
+     "id": "patristic-theology",
+     "n": 18,
+     "share": 3.6,
+     "growth": 8,
+     "papers": 10
+    },
+    {
+     "label": "ecclesiology",
+     "id": "ecclesiology",
      "n": 17,
      "share": 3.4,
-     "growth": 133,
+     "growth": 132,
+     "papers": 10
+    },
+    {
+     "label": "incarnation",
+     "id": "incarnation",
+     "n": 17,
+     "share": 3.4,
+     "growth": -19,
+     "papers": 10
+    },
+    {
+     "label": "Christian ethics",
+     "id": "christian-ethics",
+     "n": 16,
+     "share": 3.2,
+     "growth": 39,
      "papers": 10
     },
     {
@@ -4490,79 +4514,39 @@ export const trends = {
      "id": "christian-theology",
      "n": 16,
      "share": 3.2,
-     "growth": -19,
+     "growth": -39,
      "papers": 10
     },
     {
-     "label": "ecclesiology",
-     "id": "ecclesiology",
-     "n": 16,
-     "share": 3.2,
-     "growth": 92,
-     "papers": 10
-    },
-    {
-     "label": "incarnation",
-     "id": "incarnation",
-     "n": 16,
-     "share": 3.2,
-     "growth": -19,
+     "label": "eschatology",
+     "id": "eschatology",
+     "n": 15,
+     "share": 3.0,
+     "growth": 139,
      "papers": 10
     },
     {
      "label": "Thomism",
      "id": "thomism",
-     "n": 16,
-     "share": 3.2,
-     "growth": 207,
-     "papers": 10
-    },
-    {
-     "label": "Christian ethics",
-     "id": "christian-ethics",
      "n": 15,
      "share": 3.0,
-     "growth": 44,
+     "growth": 187,
      "papers": 10
     },
     {
      "label": "Karl Barth",
      "id": "karl-barth",
-     "n": 15,
-     "share": 3.0,
+     "n": 14,
+     "share": 2.8,
      "growth": 3,
-     "papers": 10
-    },
-    {
-     "label": "patristic theology",
-     "id": "patristic-theology",
-     "n": 15,
-     "share": 3.0,
-     "growth": -15,
-     "papers": 10
-    },
-    {
-     "label": "Reformed theology",
-     "id": "reformed-theology",
-     "n": 15,
-     "share": 3.0,
-     "growth": -15,
      "papers": 10
     },
     {
      "label": "science and religion",
      "id": "science-and-religion",
-     "n": 15,
-     "share": 3.0,
-     "growth": -35,
-     "papers": 10
-    },
-    {
-     "label": "Hebrew Bible",
-     "id": "hebrew-bible",
      "n": 14,
      "share": 2.8,
-     "growth": 49,
+     "growth": -42,
      "papers": 10
     },
     {
@@ -4570,15 +4554,47 @@ export const trends = {
      "id": "transcendence",
      "n": 14,
      "share": 2.8,
-     "growth": null,
+     "growth": 346,
      "papers": 10
     },
     {
      "label": "Catholic Church",
      "id": "catholic-church",
+     "n": 13,
+     "share": 2.6,
+     "growth": -22,
+     "papers": 10
+    },
+    {
+     "label": "Reformed theology",
+     "id": "reformed-theology",
+     "n": 13,
+     "share": 2.6,
+     "growth": -27,
+     "papers": 10
+    },
+    {
+     "label": "revelation",
+     "id": "revelation",
+     "n": 13,
+     "share": 2.6,
+     "growth": 149,
+     "papers": 10
+    },
+    {
+     "label": "creation",
+     "id": "creation",
      "n": 12,
      "share": 2.4,
-     "growth": -23,
+     "growth": 28,
+     "papers": 10
+    },
+    {
+     "label": "Hebrew Bible",
+     "id": "hebrew-bible",
+     "n": 12,
+     "share": 2.4,
+     "growth": 43,
      "papers": 10
     },
     {
@@ -4586,27 +4602,11 @@ export const trends = {
      "id": "hermeneutics",
      "n": 12,
      "share": 2.4,
-     "growth": 44,
-     "papers": 10
-    },
-    {
-     "label": "Trinity",
-     "id": "trinity",
-     "n": 12,
-     "share": 2.4,
-     "growth": -43,
-     "papers": 10
-    },
-    {
-     "label": "liturgy",
-     "id": "liturgy",
-     "n": 11,
-     "share": 2.2,
-     "growth": 251,
+     "growth": 64,
      "papers": 10
     }
    ],
-   "built": "2026-10-21"
+   "built": "2026-12-16"
   },
   "divination": {
    "total": 40,
