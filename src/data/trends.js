@@ -4617,26 +4617,18 @@ export const trends = {
     {
      "label": "esotericism",
      "id": "esotericism",
-     "n": 7,
-     "share": 17.5,
-     "growth": 28,
+     "n": 8,
+     "share": 20.0,
+     "growth": 31,
      "papers": 10
     },
     {
      "label": "divination",
      "id": "divination",
-     "n": 6,
-     "share": 15.0,
-     "growth": 98,
+     "n": 5,
+     "share": 12.5,
+     "growth": 48,
      "papers": 10
-    },
-    {
-     "label": "archaeoastronomy",
-     "id": "archaeoastronomy",
-     "n": 4,
-     "share": 10.0,
-     "growth": 10,
-     "papers": 8
     },
     {
      "label": "Julius Evola",
@@ -4645,6 +4637,22 @@ export const trends = {
      "share": 10.0,
      "growth": null,
      "papers": 4
+    },
+    {
+     "label": "occultism",
+     "id": "occultism",
+     "n": 4,
+     "share": 10.0,
+     "growth": 97,
+     "papers": 10
+    },
+    {
+     "label": "archaeoastronomy",
+     "id": "archaeoastronomy",
+     "n": 3,
+     "share": 7.5,
+     "growth": -11,
+     "papers": 10
     },
     {
      "label": "Ernst Bloch",
@@ -4663,6 +4671,14 @@ export const trends = {
      "papers": 2
     },
     {
+     "label": "far right",
+     "id": "far-right-politics",
+     "n": 2,
+     "share": 5.0,
+     "growth": null,
+     "papers": 5
+    },
+    {
      "label": "fascism",
      "id": "fascism",
      "n": 2,
@@ -4675,7 +4691,7 @@ export const trends = {
      "id": "interwar-period",
      "n": 2,
      "share": 5.0,
-     "growth": 230,
+     "growth": 195,
      "papers": 2
     },
     {
@@ -4687,20 +4703,12 @@ export const trends = {
      "papers": 3
     },
     {
-     "label": "occultism",
-     "id": "occultism",
-     "n": 2,
-     "share": 5.0,
-     "growth": 65,
-     "papers": 7
-    },
-    {
      "label": "prophecy",
      "id": "prophecy",
      "n": 2,
      "share": 5.0,
-     "growth": 230,
-     "papers": 3
+     "growth": 195,
+     "papers": 4
     },
     {
      "label": "reception history",
@@ -4715,7 +4723,7 @@ export const trends = {
      "id": "stone-circles",
      "n": 2,
      "share": 5.0,
-     "growth": 230,
+     "growth": 195,
      "papers": 2
     },
     {
@@ -4727,7 +4735,7 @@ export const trends = {
      "papers": 2
     }
    ],
-   "built": "2026-10-31"
+   "built": "2026-12-16"
   }
  }
 };
