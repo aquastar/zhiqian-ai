@@ -6,7 +6,7 @@ export const trends = {
  "base": 2023,
  "fields": {
   "ai": {
-   "total": 18078,
+   "total": 20357,
    "journals": 11,
    "confs": [
     "NeurIPS",
@@ -23,165 +23,165 @@ export const trends = {
     {
      "label": "large language models",
      "id": "large-language-models",
-     "n": 2489,
-     "share": 13.8,
-     "growth": 395,
+     "n": 2761,
+     "share": 13.6,
+     "growth": 408,
      "papers": 10
     },
     {
      "label": "diffusion models",
      "id": "diffusion-models",
-     "n": 796,
-     "share": 4.4,
-     "growth": 174,
+     "n": 931,
+     "share": 4.6,
+     "growth": 194,
      "papers": 10
     },
     {
      "label": "vision-language models",
      "id": "vision-language-models",
-     "n": 653,
-     "share": 3.6,
-     "growth": 181,
-     "papers": 10
-    },
-    {
-     "label": "graph neural networks",
-     "id": "graph-neural-networks",
-     "n": 531,
-     "share": 2.9,
-     "growth": -11,
+     "n": 829,
+     "share": 4.1,
+     "growth": 224,
      "papers": 10
     },
     {
      "label": "multimodal large language models",
      "id": "multimodal-large-language-models",
-     "n": 466,
-     "share": 2.6,
+     "n": 598,
+     "share": 2.9,
      "growth": null,
+     "papers": 10
+    },
+    {
+     "label": "graph neural networks",
+     "id": "graph-neural-networks",
+     "n": 561,
+     "share": 2.8,
+     "growth": -16,
      "papers": 10
     },
     {
      "label": "contrastive learning",
      "id": "contrastive-learning",
-     "n": 396,
+     "n": 444,
      "share": 2.2,
-     "growth": -17,
+     "growth": -19,
      "papers": 10
     },
     {
      "label": "knowledge distillation",
      "id": "knowledge-distillation",
-     "n": 351,
+     "n": 386,
      "share": 1.9,
-     "growth": -9,
+     "growth": -8,
      "papers": 10
     },
     {
      "label": "3D Gaussian Splatting",
      "id": "3d-gaussian-splatting",
-     "n": 304,
-     "share": 1.7,
+     "n": 359,
+     "share": 1.8,
      "growth": null,
      "papers": 10
     },
     {
      "label": "reinforcement learning",
      "id": "reinforcement-learning",
-     "n": 280,
-     "share": 1.5,
-     "growth": 24,
+     "n": 332,
+     "share": 1.6,
+     "growth": 31,
      "papers": 10
     },
     {
      "label": "self-supervised learning",
      "id": "self-supervised-learning",
-     "n": 280,
-     "share": 1.5,
+     "n": 324,
+     "share": 1.6,
      "growth": -45,
-     "papers": 10
-    },
-    {
-     "label": "transformer models",
-     "id": "transformer",
-     "n": 244,
-     "share": 1.3,
-     "growth": -18,
      "papers": 10
     },
     {
      "label": "text-to-image generation",
      "id": "text-to-image-generation",
-     "n": 241,
-     "share": 1.3,
-     "growth": 135,
-     "papers": 10
-    },
-    {
-     "label": "data augmentation",
-     "id": "data-augmentation",
-     "n": 237,
-     "share": 1.3,
-     "growth": -20,
-     "papers": 10
-    },
-    {
-     "label": "retrieval-augmented generation",
-     "id": "retrieval-augmented-generation",
-     "n": 225,
-     "share": 1.2,
-     "growth": 1217,
+     "n": 295,
+     "share": 1.4,
+     "growth": 154,
      "papers": 10
     },
     {
      "label": "distribution shift",
      "id": "distribution-shift",
-     "n": 224,
-     "share": 1.2,
-     "growth": -9,
-     "papers": 10
-    },
-    {
-     "label": "CLIP",
-     "id": "clip",
-     "n": 218,
-     "share": 1.2,
-     "growth": 2,
+     "n": 292,
+     "share": 1.4,
+     "growth": -13,
      "papers": 10
     },
     {
      "label": "fine-tuning",
      "id": "fine-tuning",
-     "n": 216,
+     "n": 275,
+     "share": 1.4,
+     "growth": 46,
+     "papers": 10
+    },
+    {
+     "label": "data augmentation",
+     "id": "data-augmentation",
+     "n": 270,
+     "share": 1.3,
+     "growth": -23,
+     "papers": 10
+    },
+    {
+     "label": "transformer models",
+     "id": "transformer",
+     "n": 268,
+     "share": 1.3,
+     "growth": -22,
+     "papers": 10
+    },
+    {
+     "label": "CLIP",
+     "id": "clip",
+     "n": 256,
+     "share": 1.3,
+     "growth": 7,
+     "papers": 10
+    },
+    {
+     "label": "retrieval-augmented generation",
+     "id": "retrieval-augmented-generation",
+     "n": 249,
      "share": 1.2,
-     "growth": 39,
+     "growth": 803,
+     "papers": 10
+    },
+    {
+     "label": "image generation",
+     "id": "image-generation",
+     "n": 242,
+     "share": 1.2,
+     "growth": 78,
+     "papers": 10
+    },
+    {
+     "label": "image classification",
+     "id": "image-classification",
+     "n": 237,
+     "share": 1.2,
+     "growth": -42,
      "papers": 10
     },
     {
      "label": "parameter-efficient fine-tuning",
      "id": "parameter-efficient-fine-tuning",
-     "n": 208,
-     "share": 1.2,
-     "growth": 181,
-     "papers": 10
-    },
-    {
-     "label": "catastrophic forgetting",
-     "id": "catastrophic-forgetting",
-     "n": 199,
+     "n": 234,
      "share": 1.1,
-     "growth": 16,
-     "papers": 10
-    },
-    {
-     "label": "autonomous driving",
-     "id": "autonomous-driving",
-     "n": 196,
-     "share": 1.1,
-     "growth": 18,
+     "growth": 168,
      "papers": 10
     }
    ],
-   "built": "2026-11-17"
+   "built": "2026-12-17"
   },
   "security": {
    "total": 2811,
