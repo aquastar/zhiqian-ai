@@ -70,6 +70,7 @@ const initials = (name) =>
 const slug = (x) => (x || '').toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '');
 
 const unverified = data.watchlist.filter((w) => (w.url_verified || '').toUpperCase() !== 'Y').length;
+const verified = data.watchlist.filter((w) => ['Y', 'YES'].includes((w.url_verified || '').toUpperCase())).length;
 
 const FILTERS = [
   { key: 'all', label: 'All', icon: 'fa-layer-group', n: counts.all },
@@ -109,7 +110,8 @@ const nextSweep = (() => {
     <section class="brief">
       <div class="brief-main">
         <h1>Computing Funding Calendar</h1>
-        <p class="brief-sub">Open calls and deadlines for computing research, from federal agencies, New York State, foundations and industry. Updated every week.</p>
+        <p class="brief-lede">Find the funders your peers already win.</p>
+        <p class="brief-sub">We read the CVs and grant pages of CS faculty at the top 100 US departments on <a href="https://csrankings.org/" target="_blank" rel="noopener">CSRankings</a>, plus engineering and domain peers, to see who actually funds them, including the niche foundations most people never hear of. {verified} of {data.counts.watchlist} funders are checked against their own call pages, and the list refreshes every Friday.</p>
         <a class="gh-data" href="https://github.com/aquastar/computing-research-funding" target="_blank" rel="noopener">
           <i class="fab fa-github" aria-hidden="true"></i>Open data on GitHub</a>
       </div>
@@ -262,6 +264,7 @@ const nextSweep = (() => {
 <style>
   .brief-sub { margin:4px 0 10px; color:#2E3A47; font-size:.9rem; line-height:1.55; max-width:46em; }
   .brief-sub a { color:#A84600; }
+  .brief-lede { margin:6px 0 2px; color:#A84600; font-size:1.15rem; font-weight:600; }
 
   .container { max-width: min(95vw, 1600px); margin: 0 auto; padding: 20px; box-sizing: border-box; }
 
