@@ -9,6 +9,25 @@ import data from '../../data/funding.json';
 // what each one is, and links the data behind it.
 const unverified = data.watchlist.filter((w) => (w.url_verified || '').toUpperCase() !== 'Y').length;
 const categories = [...new Set(data.watchlist.map((w) => w.category).filter(Boolean))].length;
+// The watchlist by category, so every category named on the main page can
+// link straight to its own list here.
+const GROUPS = [
+  { id: 'foundations', label: 'Foundations', cats: ['foundation_general'] },
+  { id: 'industry', label: 'Industry programs', cats: ['industry_longtail', 'compute', 'compute_credits'] },
+  { id: 'ai-safety', label: 'AI safety philanthropy', cats: ['ai_safety_philanthropy', 'ai_safety_interp'] },
+  { id: 'defense', label: 'Defense', cats: ['defense_niche'] },
+  { id: 'new-york', label: 'New York State', cats: ['new_york_regional'] },
+  { id: 'prizes', label: 'Prize competitions', cats: ['prize_challenge'] },
+  { id: 'federal-niche', label: 'Smaller federal programs', cats: ['federal_niche'] },
+  { id: 'domain', label: 'Health, accessibility and adjacent fields', cats: ['adjacent_domain', 'health_accessibility'] },
+  { id: 'signals', label: 'Aggregators and early signals', cats: ['aggregator_early_signal', 'partner_route'] },
+];
+const listed = new Set(GROUPS.flatMap((g) => g.cats));
+GROUPS.push({ id: 'other', label: 'Other', cats: [...new Set(data.watchlist.map((w) => w.category).filter((c) => !listed.has(c)))] });
+const groups = GROUPS.map((g) => ({
+  ...g,
+  items: data.watchlist.filter((w) => g.cats.includes(w.category)).sort((a, b) => a.funder.localeCompare(b.funder)),
+})).filter((g) => g.items.length);
 ---
 
 <Layout title="Funding sources | Zhiqian Chen">
@@ -99,11 +118,35 @@ const categories = [...new Set(data.watchlist.map((w) => w.category).filter(Bool
         <a href="https://github.com/aquastar/zhiqian-ai/blob/main/scripts/build-funding.py" target="_blank" rel="noopener">in the repository</a>
         and fails the run rather than publish a personal field.
       </p>
+
+      <h2 id="funders">The funders, by category</h2>
+      <p class="toc">{groups.map((g, i) => <>{i > 0 && ' · '}<a href={`#${g.id}`}>{g.label} ({g.items.length})</a></>)}</p>
+      {groups.map((g) => (
+        <section class="group" id={g.id}>
+          <h3>{g.label} <span class="n">{g.items.length}</span></h3>
+          <ul class="funders">
+            {g.items.map((w) => (
+              <li>
+                {w.opportunities_url
+                  ? <a href={w.opportunities_url} target="_blank" rel="noopener">{w.funder}</a>
+                  : <span>{w.funder}</span>}
+                {w.typical_cycle && <span class="cyc">{w.typical_cycle}</span>}
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
     </article>
   </main>
 </Layout>
 
 <style>
+  .toc { font-size: .82rem; line-height: 1.9; }
+  .group { margin: 16px 0 0; scroll-margin-top: 16px; }
+  .group h3 .n { font-weight: 500; color: #98A6B4; font-size: .8rem; }
+  .funders { list-style: none; margin: 6px 0 0; padding: 0; columns: 2 300px; column-gap: 24px; }
+  .funders li { break-inside: avoid; padding: 3px 0; font-size: .85rem; line-height: 1.4; }
+  .funders .cyc { display: block; font-size: .72rem; color: #6B7A89; }
   .container { max-width: min(95vw, 1600px); margin: 0 auto; padding: 20px; box-sizing: border-box; }
   .doc { max-width: 820px; text-align: left; }
   .back { margin: 0 0 6px; font-size: .8rem; }
