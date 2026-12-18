@@ -1896,7 +1896,7 @@ export const trends = {
    "built": "2026-11-30"
   },
   "amath": {
-   "total": 1124,
+   "total": 1138,
    "journals": 4,
    "confs": [],
    "missing": [],
@@ -1904,57 +1904,57 @@ export const trends = {
     {
      "label": "physics-informed neural networks",
      "id": "physics-informed-neural-networks",
-     "n": 45,
+     "n": 46,
      "share": 4.0,
-     "growth": 46,
-     "papers": 10
-    },
-    {
-     "label": "discontinuous Galerkin method",
-     "id": "discontinuous-galerkin-method",
-     "n": 39,
-     "share": 3.5,
-     "growth": 43,
+     "growth": 42,
      "papers": 10
     },
     {
      "label": "partial differential equations",
      "id": "partial-differential-equations",
-     "n": 39,
+     "n": 42,
+     "share": 3.7,
+     "growth": 21,
+     "papers": 10
+    },
+    {
+     "label": "discontinuous Galerkin method",
+     "id": "discontinuous-galerkin-method",
+     "n": 40,
      "share": 3.5,
-     "growth": 14,
+     "growth": 51,
      "papers": 10
     },
     {
      "label": "model reduction",
      "id": "model-reduction",
-     "n": 38,
-     "share": 3.4,
-     "growth": -20,
+     "n": 40,
+     "share": 3.5,
+     "growth": -18,
      "papers": 10
     },
     {
      "label": "uncertainty quantification",
      "id": "uncertainty-quantification",
-     "n": 29,
+     "n": 30,
      "share": 2.6,
-     "growth": 2,
+     "growth": 4,
      "papers": 10
     },
     {
      "label": "inverse problems",
      "id": "inverse-problems",
-     "n": 28,
+     "n": 29,
      "share": 2.5,
-     "growth": 8,
+     "growth": 14,
      "papers": 10
     },
     {
-     "label": "fluid-structure interaction",
-     "id": "fluid-structure-interaction",
+     "label": "Navier-Stokes equations",
+     "id": "navier-stokes-equations",
      "n": 27,
      "share": 2.4,
-     "growth": 52,
+     "growth": 46,
      "papers": 10
     },
     {
@@ -1962,7 +1962,15 @@ export const trends = {
      "id": "hyperbolic-conservation-laws",
      "n": 26,
      "share": 2.3,
-     "growth": 83,
+     "growth": 73,
+     "papers": 10
+    },
+    {
+     "label": "phase-field model",
+     "id": "phase-field-model",
+     "n": 26,
+     "share": 2.3,
+     "growth": 105,
      "papers": 10
     },
     {
@@ -1970,71 +1978,63 @@ export const trends = {
      "id": "unstructured-meshes",
      "n": 26,
      "share": 2.3,
-     "growth": 16,
+     "growth": 18,
      "papers": 10
     },
     {
-     "label": "Navier-Stokes equations",
-     "id": "navier-stokes-equations",
+     "label": "fluid-structure interaction",
+     "id": "fluid-structure-interaction",
      "n": 25,
      "share": 2.2,
-     "growth": 41,
-     "papers": 10
-    },
-    {
-     "label": "phase-field model",
-     "id": "phase-field-model",
-     "n": 25,
-     "share": 2.2,
-     "growth": 135,
+     "growth": 14,
      "papers": 10
     },
     {
      "label": "multiphase flow",
      "id": "multiphase-flow",
+     "n": 25,
+     "share": 2.2,
+     "growth": -10,
+     "papers": 10
+    },
+    {
+     "label": "two-phase flow",
+     "id": "two-phase-flow",
      "n": 23,
      "share": 2.0,
-     "growth": -15,
+     "growth": 24,
+     "papers": 10
+    },
+    {
+     "label": "computational complexity reduction",
+     "id": "computational-cost-reduction",
+     "n": 22,
+     "share": 1.9,
+     "growth": 27,
      "papers": 10
     },
     {
      "label": "finite volume method",
      "id": "finite-volume-method",
      "n": 22,
-     "share": 2.0,
-     "growth": -11,
+     "share": 1.9,
+     "growth": -13,
      "papers": 10
     },
     {
-     "label": "numerical stability",
-     "id": "numerical-stability",
+     "label": "high-order accuracy",
+     "id": "high-order-accuracy",
      "n": 22,
-     "share": 2.0,
-     "growth": -11,
+     "share": 1.9,
+     "growth": -5,
      "papers": 10
     },
     {
      "label": "surrogate models",
      "id": "surrogate-modeling",
      "n": 22,
-     "share": 2.0,
-     "growth": 43,
-     "papers": 10
-    },
-    {
-     "label": "two-phase flow",
-     "id": "two-phase-flow",
-     "n": 22,
-     "share": 2.0,
-     "growth": 3,
-     "papers": 10
-    },
-    {
-     "label": "computational complexity reduction",
-     "id": "computational-cost-reduction",
-     "n": 20,
-     "share": 1.8,
-     "growth": 13,
+     "share": 1.9,
+     "growth": 46,
      "papers": 10
     },
     {
@@ -2042,27 +2042,27 @@ export const trends = {
      "id": "euler-equations",
      "n": 20,
      "share": 1.8,
-     "growth": -1,
+     "growth": 15,
      "papers": 10
     },
     {
-     "label": "high-order accuracy",
-     "id": "high-order-accuracy",
-     "n": 20,
-     "share": 1.8,
-     "growth": -6,
-     "papers": 10
-    },
-    {
-     "label": "neural operators",
-     "id": "neural-operators",
+     "label": "compressible Euler equations",
+     "id": "compressible-euler-equations",
      "n": 19,
      "share": 1.7,
-     "growth": 221,
+     "growth": 50,
+     "papers": 10
+    },
+    {
+     "label": "compressible flow",
+     "id": "compressible-flow",
+     "n": 19,
+     "share": 1.7,
+     "growth": -18,
      "papers": 10
     }
    ],
-   "built": "2026-11-18"
+   "built": "2026-12-18"
   },
   "neuro": {
    "total": 20771,
