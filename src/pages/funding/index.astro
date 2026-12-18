@@ -111,9 +111,13 @@ const nextSweep = (() => {
       <div class="brief-main">
         <h1>Computing Funding Calendar</h1>
         <p class="brief-lede">Find the funders your peers already win.</p>
-        <p class="brief-sub">Mined from the CVs of every US faculty member on <a href="https://csrankings.org/" target="_blank" rel="noopener">CSRankings</a>, plus every new NSF, NIH and Grants.gov call. {verified} funders checked by source, refreshed every Friday.</p>
-        <a class="gh-data" href="https://github.com/aquastar/computing-research-funding" target="_blank" rel="noopener">
-          <i class="fab fa-github" aria-hidden="true"></i>Open data on GitHub</a>
+        <p class="brief-sub">Mined from the CVs of every US faculty member on <a href="https://csrankings.org/" target="_blank" rel="noopener">CSRankings</a>, plus every new NSF, NIH and Grants.gov call. Beyond federal agencies, it tracks foundations, industry programs, AI safety philanthropy, defense, New York State and prize competitions. {verified} funders checked by source, refreshed every Friday.</p>
+        <div class="brief-links">
+          <a class="list-link" href="https://github.com/aquastar/computing-research-funding/blob/main/data/funders.csv" target="_blank" rel="noopener">
+            <i class="fas fa-list" aria-hidden="true"></i>Browse all {data.counts.watchlist} funders</a>
+          <a class="gh-data" href="https://github.com/aquastar/computing-research-funding" target="_blank" rel="noopener">
+            <i class="fab fa-github" aria-hidden="true"></i>Open data on GitHub</a>
+        </div>
       </div>
       <div class="brief-side">
         <div class="stamp">
@@ -281,6 +285,9 @@ const nextSweep = (() => {
   .gh-data i { font-size:.95rem; color:#16202B; }
   .gh-data span { font-weight:500; color:#98A6B4; }
   .gh-data:hover { color:#A84600; }
+  .brief-links { display:flex; flex-wrap:wrap; align-items:center; gap:10px 16px; margin-top:6px; }
+  .list-link { display:inline-flex; align-items:center; gap:7px; padding:6px 12px; border-radius:6px; background:#A84600; color:#fff; font-size:.85rem; font-weight:600; text-decoration:none; }
+  .list-link:hover { background:#8A3A00; }
   /* The site justifies body text. That is fine for a paragraph and wrong for
      a heading or a table cell, where it opens rivers between two or three
      words. Both are set back to left here. */
