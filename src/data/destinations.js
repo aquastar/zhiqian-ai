@@ -3,7 +3,7 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-12-17.
+// Built 2026-12-18.
 export const destinations = {
  "items": [
   {
@@ -7610,6 +7610,38 @@ export const destinations = {
    "honors": [],
    "lat": 44.9773,
    "lon": -93.2655
+  },
+  {
+   "title": "SIGMOD",
+   "desc": "ACM Conference on Management of Data",
+   "year": 2028,
+   "place": "Seoul, South Korea",
+   "date": "June 17-23, 2028",
+   "city": "Seoul",
+   "country": "South Korea",
+   "dest": "",
+   "icon": "",
+   "ccf": "A",
+   "core": "A*",
+   "sub": "DB",
+   "deadline": "2027-01-17",
+   "open": true,
+   "link": "https://2028.sigmod.org/",
+   "q": "seoul, south korea seoul south korea ",
+   "field": "AI · ML · Data Mining",
+   "group": "computing",
+   "honors": [
+    {
+     "t": "CCF A",
+     "k": "ccf-a"
+    },
+    {
+     "t": "CORE A*",
+     "k": "core-as"
+    }
+   ],
+   "lat": 37.5667,
+   "lon": 126.9783
   },
   {
    "title": "ICM",
