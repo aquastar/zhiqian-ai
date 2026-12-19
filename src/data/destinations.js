@@ -3,7 +3,7 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-12-18.
+// Built 2026-12-19.
 export const destinations = {
  "items": [
   {
@@ -3388,8 +3388,8 @@ export const destinations = {
    "icon": "",
    "ccf": "N",
    "core": "N",
-   "deadline": "2026-12-18",
-   "open": true,
+   "deadline": "",
+   "open": false,
    "link": "https://iasdconferences.org/2027/",
    "q": "atlanta, georgia, usa atlanta united states ",
    "field": "Sleep & dreams",
@@ -7561,6 +7561,38 @@ export const destinations = {
    ],
    "lat": 37.2333,
    "lon": -121.6846
+  },
+  {
+   "title": "PODS",
+   "desc": "ACM Symposium on Principles of Database Systems",
+   "year": 2028,
+   "place": "Seoul, South Korea",
+   "date": "June 17-23, 2028",
+   "city": "Seoul",
+   "country": "South Korea",
+   "dest": "",
+   "icon": "",
+   "ccf": "B",
+   "core": "A*",
+   "sub": "DB",
+   "deadline": "2027-06-02",
+   "open": true,
+   "link": "https://2028.sigmod.org/calls/pods-research/",
+   "q": "seoul, south korea seoul south korea ",
+   "field": "AI · ML · Data Mining",
+   "group": "computing",
+   "honors": [
+    {
+     "t": "CORE A*",
+     "k": "core-as"
+    },
+    {
+     "t": "CCF B",
+     "k": "ccf-b"
+    }
+   ],
+   "lat": 37.5667,
+   "lon": 126.9783
   },
   {
    "title": "PSCC",

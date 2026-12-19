@@ -3,7 +3,7 @@
 // CORE ranks are cross-checked against the official CORE2023 export from
 // portal.core.edu.au. Acceptance rates and submission counts come from
 // github.com/Xovee/cs-conf-stats (main track only).
-// Built 2026-12-18.
+// Built 2026-12-19.
 export const ranked = [
   {
     "title": "WACV",
@@ -4613,6 +4613,10 @@ export const ranked = [
       {
         "y": 2026,
         "r": 27.4
+      },
+      {
+        "y": 2027,
+        "r": 27.1
       }
     ],
     "subs": [
@@ -4671,6 +4675,10 @@ export const ranked = [
       {
         "y": 2026,
         "n": 19525
+      },
+      {
+        "y": 2027,
+        "n": 40205
       }
     ],
     "rateSrc": "csc",
@@ -8446,11 +8454,20 @@ export const ranked = [
         "abs": "2026-12-03"
       },
       {
-        "d": "2027-06-10",
-        "label": "First submission cycle",
-        "est": true,
-        "from": "2025-06-10",
-        "abs": "2027-06-03"
+        "d": "2027-06-02",
+        "label": "First Submission Cycle",
+        "est": false,
+        "year": 2028,
+        "link": "https://2028.sigmod.org/calls/pods-research/",
+        "abs": "2027-05-26"
+      },
+      {
+        "d": "2027-12-08",
+        "label": "Second Submission Cycle",
+        "est": false,
+        "year": 2028,
+        "link": "https://2028.sigmod.org/calls/pods-research/",
+        "abs": "2027-12-01"
       }
     ],
     "dblp": "pods",
@@ -16997,7 +17014,7 @@ export const notable = [
     "field": "dream research",
     "kind": "flagship, yearly",
     "why": "the one meeting given over entirely to dreaming",
-    "note": "The 44th annual conference, five days and over 100 presentations from as many as 20 countries, and the only international meeting devoted wholly to dreams. It mixes dream science with clinical practice, lucid dreaming and the arts, so it is a wider room than the other cards here. The date shown is the deadline for presentation proposals.",
+    "note": "The 44th annual conference, five days and over 100 presentations from as many as 20 countries, and the only international meeting devoted wholly to dreams. It mixes dream science with clinical practice, lucid dreaming and the arts, so it is a wider room than the other cards here. The date shown is the deadline for presentation proposals. The meeting shown is the next one to attend, which is a cycle ahead of the estimated deadline beside it.",
     "link": "https://iasdconferences.org/2027/",
     "frank": "",
     "equivalent": null,
@@ -17018,9 +17035,9 @@ export const notable = [
     "csr": "",
     "edition": "",
     "sub": "",
-    "estimated": false,
-    "estFrom": "",
-    "nextDeadline": "2026-12-18",
+    "estimated": true,
+    "estFrom": "2026-12-18",
+    "nextDeadline": "2027-12-18",
     "nextYear": null,
     "notable": true,
     "cc": "us",
@@ -19409,7 +19426,7 @@ export const journals = [
         "n": 34
       }
     ],
-    "cites": 4.6,
+    "cites": 4.7,
     "h": 127,
     "oa": "https://openalex.org/S190936789",
     "link": "https://dblp.org/db/journals/joc/index.html"
@@ -20086,7 +20103,7 @@ export const journals = [
       }
     ],
     "cites": 5.6,
-    "h": 200,
+    "h": 201,
     "oa": "https://openalex.org/S39841227",
     "link": ""
   },
@@ -21351,7 +21368,7 @@ export const journals = [
         "n": 64
       }
     ],
-    "cites": 3.2,
+    "cites": 3.3,
     "h": 192,
     "oa": "https://openalex.org/S26186134",
     "link": "https://dblp.org/db/journals/socnet/index.html"
@@ -22207,7 +22224,7 @@ export const journals = [
       }
     ],
     "cites": 15.9,
-    "h": 744,
+    "h": 745,
     "oa": "https://openalex.org/S45757444",
     "link": ""
   },
@@ -22533,7 +22550,7 @@ export const journals = [
       },
       {
         "y": 2022,
-        "n": 7506
+        "n": 7505
       },
       {
         "y": 2023,
@@ -22541,15 +22558,15 @@ export const journals = [
       },
       {
         "y": 2024,
-        "n": 20687
+        "n": 20686
       },
       {
         "y": 2025,
-        "n": 18027
+        "n": 18025
       }
     ],
     "cites": 6.7,
-    "h": 330,
+    "h": 331,
     "oa": "https://openalex.org/S1336409049",
     "link": ""
   },
@@ -22606,7 +22623,7 @@ export const journals = [
       }
     ],
     "cites": 8.3,
-    "h": 537,
+    "h": 538,
     "oa": "https://openalex.org/S35223124",
     "link": ""
   },
@@ -22834,7 +22851,7 @@ export const journals = [
       }
     ],
     "cites": 4.4,
-    "h": 390,
+    "h": 391,
     "oa": "https://openalex.org/S88198767",
     "link": ""
   },
@@ -23404,7 +23421,7 @@ export const journals = [
       }
     ],
     "cites": 28.1,
-    "h": 200,
+    "h": 201,
     "oa": "https://openalex.org/S4210195431",
     "link": ""
   },
@@ -23632,7 +23649,7 @@ export const journals = [
       }
     ],
     "cites": 9.0,
-    "h": 185,
+    "h": 186,
     "oa": "https://openalex.org/S2495854775",
     "link": "https://dblp.org/db/journals/titb/index.html"
   },
@@ -24132,7 +24149,7 @@ export const journals = [
         "n": 341
       }
     ],
-    "cites": 8.5,
+    "cites": 8.6,
     "h": 62,
     "oa": "https://openalex.org/S4210202120",
     "link": ""
@@ -24532,7 +24549,7 @@ export const journals = [
       }
     ],
     "cites": 15.1,
-    "h": 423,
+    "h": 424,
     "oa": "https://openalex.org/S109565702",
     "link": ""
   },
@@ -25383,7 +25400,7 @@ export const journals = [
       }
     ],
     "cites": 21.4,
-    "h": 275,
+    "h": 276,
     "oa": "https://openalex.org/S137042341",
     "link": ""
   },
@@ -26612,7 +26629,7 @@ export const journals = [
       }
     ],
     "cites": 9.2,
-    "h": 105,
+    "h": 106,
     "oa": "https://openalex.org/S23735784",
     "link": ""
   },
@@ -26783,7 +26800,7 @@ export const journals = [
       }
     ],
     "cites": 0.7,
-    "h": 56,
+    "h": 57,
     "oa": "https://openalex.org/S16595306",
     "link": ""
   },
