@@ -536,7 +536,7 @@ export const trends = {
    "built": "2026-11-25"
   },
   "audio": {
-   "total": 4596,
+   "total": 4592,
    "journals": 4,
    "confs": [
     "ICASSP",
@@ -549,33 +549,33 @@ export const trends = {
     {
      "label": "large language models",
      "id": "large-language-models",
-     "n": 248,
-     "share": 5.4,
-     "growth": 1830,
+     "n": 252,
+     "share": 5.5,
+     "growth": 1864,
      "papers": 10
     },
     {
      "label": "speech recognition",
      "id": "speech-recognition",
-     "n": 204,
-     "share": 4.4,
-     "growth": -29,
+     "n": 194,
+     "share": 4.2,
+     "growth": -24,
      "papers": 10
     },
     {
      "label": "diffusion models",
      "id": "diffusion-models",
-     "n": 136,
+     "n": 137,
      "share": 3.0,
-     "growth": 323,
+     "growth": 374,
      "papers": 10
     },
     {
      "label": "self-supervised learning",
      "id": "self-supervised-learning",
-     "n": 133,
-     "share": 2.9,
-     "growth": -19,
+     "n": 136,
+     "share": 3.0,
+     "growth": -18,
      "papers": 10
     },
     {
@@ -589,25 +589,25 @@ export const trends = {
     {
      "label": "speech enhancement",
      "id": "speech-enhancement",
-     "n": 112,
-     "share": 2.4,
+     "n": 104,
+     "share": 2.3,
      "growth": -31,
      "papers": 10
     },
     {
      "label": "knowledge distillation",
      "id": "knowledge-distillation",
-     "n": 101,
+     "n": 103,
      "share": 2.2,
-     "growth": -11,
+     "growth": -12,
      "papers": 10
     },
     {
      "label": "text-to-speech",
      "id": "text-to-speech",
-     "n": 97,
-     "share": 2.1,
-     "growth": 3,
+     "n": 101,
+     "share": 2.2,
+     "growth": 2,
      "papers": 10
     },
     {
@@ -615,15 +615,23 @@ export const trends = {
      "id": "data-augmentation",
      "n": 94,
      "share": 2.0,
-     "growth": -26,
+     "growth": -30,
      "papers": 10
     },
     {
-     "label": "speech synthesis",
-     "id": "speech-synthesis",
-     "n": 91,
-     "share": 2.0,
-     "growth": 21,
+     "label": "Whisper",
+     "id": "whisper",
+     "n": 83,
+     "share": 1.8,
+     "growth": 270,
+     "papers": 10
+    },
+    {
+     "label": "fine-tuning",
+     "id": "fine-tuning",
+     "n": 81,
+     "share": 1.8,
+     "growth": -4,
      "papers": 10
     },
     {
@@ -631,83 +639,75 @@ export const trends = {
      "id": "low-resource-languages",
      "n": 81,
      "share": 1.8,
-     "growth": 15,
+     "growth": 11,
      "papers": 10
     },
     {
      "label": "Mamba",
      "id": "mamba",
-     "n": 77,
+     "n": 79,
      "share": 1.7,
      "growth": null,
      "papers": 10
     },
     {
-     "label": "fine-tuning",
-     "id": "fine-tuning",
-     "n": 75,
+     "label": "transformer models",
+     "id": "transformer",
+     "n": 72,
      "share": 1.6,
-     "growth": -3,
-     "papers": 10
-    },
-    {
-     "label": "multimodal fusion",
-     "id": "multimodal-fusion",
-     "n": 75,
-     "share": 1.6,
-     "growth": 27,
+     "growth": -10,
      "papers": 10
     },
     {
      "label": "graph neural networks",
      "id": "graph-neural-networks",
-     "n": 73,
-     "share": 1.6,
-     "growth": 52,
+     "n": 71,
+     "share": 1.5,
+     "growth": 44,
      "papers": 10
     },
     {
-     "label": "speech emotion recognition",
-     "id": "speech-emotion-recognition",
+     "label": "multimodal fusion",
+     "id": "multimodal-fusion",
      "n": 71,
      "share": 1.5,
-     "growth": -29,
+     "growth": 30,
      "papers": 10
     },
     {
      "label": "multi-task learning",
      "id": "multi-task-learning",
-     "n": 70,
-     "share": 1.5,
-     "growth": -23,
-     "papers": 10
-    },
-    {
-     "label": "transformer models",
-     "id": "transformer",
-     "n": 70,
-     "share": 1.5,
-     "growth": -15,
-     "papers": 10
-    },
-    {
-     "label": "Whisper",
-     "id": "whisper",
      "n": 68,
      "share": 1.5,
-     "growth": 253,
+     "growth": -36,
+     "papers": 10
+    },
+    {
+     "label": "speech emotion recognition",
+     "id": "speech-emotion-recognition",
+     "n": 66,
+     "share": 1.4,
+     "growth": -36,
      "papers": 10
     },
     {
      "label": "pseudo-labeling",
      "id": "pseudo-labeling",
-     "n": 59,
-     "share": 1.3,
+     "n": 64,
+     "share": 1.4,
      "growth": 20,
+     "papers": 10
+    },
+    {
+     "label": "speech synthesis",
+     "id": "speech-synthesis",
+     "n": 61,
+     "share": 1.3,
+     "growth": 2,
      "papers": 10
     }
    ],
-   "built": "2026-11-19"
+   "built": "2026-12-19"
   },
   "ts": {
    "total": 180,
