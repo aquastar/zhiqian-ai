@@ -2572,7 +2572,7 @@ export const trends = {
    "built": "2026-12-07"
   },
   "biomed": {
-   "total": 4537,
+   "total": 4529,
    "journals": 8,
    "confs": [
     "ISBI"
@@ -2584,15 +2584,15 @@ export const trends = {
     {
      "label": "large language models",
      "id": "large-language-models",
-     "n": 273,
+     "n": 271,
      "share": 6.0,
-     "growth": 558,
+     "growth": 556,
      "papers": 10
     },
     {
      "label": "medical image segmentation",
      "id": "medical-image-segmentation",
-     "n": 181,
+     "n": 180,
      "share": 4.0,
      "growth": 8,
      "papers": 10
@@ -2600,25 +2600,33 @@ export const trends = {
     {
      "label": "electronic health records",
      "id": "electronic-health-records",
-     "n": 176,
-     "share": 3.9,
-     "growth": -28,
+     "n": 174,
+     "share": 3.8,
+     "growth": -22,
      "papers": 10
     },
     {
      "label": "clinical decision support",
      "id": "clinical-decision-support",
-     "n": 138,
+     "n": 136,
      "share": 3.0,
-     "growth": 16,
+     "growth": 21,
      "papers": 10
     },
     {
      "label": "self-supervised learning",
      "id": "self-supervised-learning",
      "n": 111,
-     "share": 2.4,
-     "growth": -18,
+     "share": 2.5,
+     "growth": -17,
+     "papers": 10
+    },
+    {
+     "label": "diffusion models",
+     "id": "diffusion-models",
+     "n": 96,
+     "share": 2.1,
+     "growth": 551,
      "papers": 10
     },
     {
@@ -2626,15 +2634,7 @@ export const trends = {
      "id": "contrastive-learning",
      "n": 95,
      "share": 2.1,
-     "growth": 10,
-     "papers": 10
-    },
-    {
-     "label": "diffusion models",
-     "id": "diffusion-models",
-     "n": 95,
-     "share": 2.1,
-     "growth": 541,
+     "growth": 9,
      "papers": 10
     },
     {
@@ -2642,15 +2642,15 @@ export const trends = {
      "id": "multimodal-fusion",
      "n": 94,
      "share": 2.1,
-     "growth": 92,
+     "growth": 93,
      "papers": 10
     },
     {
      "label": "explainable AI",
      "id": "explainable-ai",
-     "n": 82,
-     "share": 1.8,
-     "growth": 91,
+     "n": 84,
+     "share": 1.9,
+     "growth": 90,
      "papers": 10
     },
     {
@@ -2658,7 +2658,7 @@ export const trends = {
      "id": "semi-supervised-learning",
      "n": 79,
      "share": 1.7,
-     "growth": 11,
+     "growth": 12,
      "papers": 10
     },
     {
@@ -2666,13 +2666,13 @@ export const trends = {
      "id": "graph-neural-networks",
      "n": 76,
      "share": 1.7,
-     "growth": 28,
+     "growth": 29,
      "papers": 10
     },
     {
      "label": "transformer models",
      "id": "transformer",
-     "n": 76,
+     "n": 75,
      "share": 1.7,
      "growth": -26,
      "papers": 10
@@ -2682,7 +2682,15 @@ export const trends = {
      "id": "convolutional-neural-networks",
      "n": 74,
      "share": 1.6,
-     "growth": -8,
+     "growth": -12,
+     "papers": 10
+    },
+    {
+     "label": "Alzheimer's disease",
+     "id": "alzheimer-s-disease",
+     "n": 70,
+     "share": 1.5,
+     "growth": 8,
      "papers": 10
     },
     {
@@ -2690,31 +2698,23 @@ export const trends = {
      "id": "federated-learning",
      "n": 70,
      "share": 1.5,
-     "growth": 21,
-     "papers": 10
-    },
-    {
-     "label": "Alzheimer's disease",
-     "id": "alzheimer-s-disease",
-     "n": 69,
-     "share": 1.5,
-     "growth": 6,
+     "growth": 22,
      "papers": 10
     },
     {
      "label": "vision transformer",
      "id": "vision-transformer",
-     "n": 69,
+     "n": 68,
      "share": 1.5,
-     "growth": 94,
+     "growth": 92,
      "papers": 10
     },
     {
      "label": "data augmentation",
      "id": "data-augmentation",
-     "n": 68,
+     "n": 67,
      "share": 1.5,
-     "growth": -25,
+     "growth": -26,
      "papers": 10
     },
     {
@@ -2730,19 +2730,19 @@ export const trends = {
      "id": "pseudo-labeling",
      "n": 64,
      "share": 1.4,
-     "growth": 0,
+     "growth": 1,
      "papers": 10
     },
     {
-     "label": "artificial intelligence in healthcare",
-     "id": "artificial-intelligence-in-healthcare",
+     "label": "transfer learning",
+     "id": "transfer-learning",
      "n": 60,
      "share": 1.3,
-     "growth": 102,
+     "growth": -22,
      "papers": 10
     }
    ],
-   "built": "2026-11-20"
+   "built": "2026-12-20"
   },
   "epi": {
    "total": 1225,
