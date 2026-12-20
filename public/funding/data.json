@@ -7879,7 +7879,7 @@
       "source_tier": "L1 L4",
       "logo_domain": "sampura.org",
       "logo": "/funding/logos/sampura.org.svg",
-      "logo_px": 10000,
+      "logo_px": 9999,
       "category": "Nonprofit",
       "fit": [
         "AI safety and alignment",
@@ -8059,7 +8059,7 @@
       "pages": "5 pp",
       "logo_domain": "researchsoftwarecatalyst.fund",
       "logo": "/funding/logos/researchsoftwarecatalyst.fund.svg",
-      "logo_px": 10000,
+      "logo_px": 9999,
       "category": "",
       "fit": [
         "research software"
@@ -8080,7 +8080,7 @@
       "pages": "various",
       "logo_domain": "researchsoftwarecatalyst.fund",
       "logo": "/funding/logos/researchsoftwarecatalyst.fund.svg",
-      "logo_px": 10000,
+      "logo_px": 9999,
       "category": "",
       "fit": [
         "aging and dementia"
