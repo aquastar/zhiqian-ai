@@ -1220,7 +1220,7 @@ export const trends = {
    "built": "2026-11-24"
   },
   "complex": {
-   "total": 937,
+   "total": 941,
    "journals": 5,
    "confs": [],
    "missing": [],
@@ -1230,7 +1230,7 @@ export const trends = {
      "id": "complex-networks",
      "n": 51,
      "share": 5.4,
-     "growth": 73,
+     "growth": 66,
      "papers": 10
     },
     {
@@ -1238,31 +1238,31 @@ export const trends = {
      "id": "mixed-traffic-flow",
      "n": 35,
      "share": 3.7,
-     "growth": 22,
+     "growth": 20,
      "papers": 10
     },
     {
      "label": "phase transitions",
      "id": "phase-transitions",
-     "n": 32,
-     "share": 3.4,
-     "growth": 217,
-     "papers": 10
-    },
-    {
-     "label": "social networks",
-     "id": "social-networks",
-     "n": 21,
-     "share": 2.2,
-     "growth": 108,
+     "n": 33,
+     "share": 3.5,
+     "growth": 231,
      "papers": 10
     },
     {
      "label": "traffic congestion",
      "id": "traffic-congestion",
+     "n": 21,
+     "share": 2.2,
+     "growth": 10,
+     "papers": 10
+    },
+    {
+     "label": "social networks",
+     "id": "social-networks",
      "n": 20,
      "share": 2.1,
-     "growth": 8,
+     "growth": 101,
      "papers": 10
     },
     {
@@ -1270,7 +1270,15 @@ export const trends = {
      "id": "traffic-flow-stability",
      "n": 20,
      "share": 2.1,
-     "growth": 25,
+     "growth": 27,
+     "papers": 10
+    },
+    {
+     "label": "network topology",
+     "id": "network-topology",
+     "n": 19,
+     "share": 2.0,
+     "growth": 4,
      "papers": 10
     },
     {
@@ -1278,15 +1286,7 @@ export const trends = {
      "id": "information-dissemination",
      "n": 18,
      "share": 1.9,
-     "growth": 168,
-     "papers": 10
-    },
-    {
-     "label": "network topology",
-     "id": "network-topology",
-     "n": 18,
-     "share": 1.9,
-     "growth": -3,
+     "growth": 171,
      "papers": 10
     },
     {
@@ -1294,7 +1294,7 @@ export const trends = {
      "id": "agent-based-modeling",
      "n": 17,
      "share": 1.8,
-     "growth": 6,
+     "growth": 2,
      "papers": 10
     },
     {
@@ -1302,7 +1302,7 @@ export const trends = {
      "id": "connected-and-autonomous-vehicles",
      "n": 17,
      "share": 1.8,
-     "growth": 153,
+     "growth": 127,
      "papers": 10
     },
     {
@@ -1310,7 +1310,7 @@ export const trends = {
      "id": "evolutionary-game-theory",
      "n": 17,
      "share": 1.8,
-     "growth": 44,
+     "growth": 46,
      "papers": 10
     },
     {
@@ -1318,7 +1318,7 @@ export const trends = {
      "id": "community-detection",
      "n": 16,
      "share": 1.7,
-     "growth": 46,
+     "growth": 48,
      "papers": 10
     },
     {
@@ -1326,7 +1326,7 @@ export const trends = {
      "id": "connected-and-automated-vehicles",
      "n": 16,
      "share": 1.7,
-     "growth": -14,
+     "growth": -12,
      "papers": 10
     },
     {
@@ -1334,7 +1334,7 @@ export const trends = {
      "id": "higher-order-interactions",
      "n": 15,
      "share": 1.6,
-     "growth": 197,
+     "growth": 201,
      "papers": 10
     },
     {
@@ -1342,7 +1342,7 @@ export const trends = {
      "id": "human-driven-vehicles",
      "n": 15,
      "share": 1.6,
-     "growth": 62,
+     "growth": 64,
      "papers": 10
     },
     {
@@ -1350,7 +1350,7 @@ export const trends = {
      "id": "bitcoin",
      "n": 14,
      "share": 1.5,
-     "growth": 455,
+     "growth": 321,
      "papers": 10
     },
     {
@@ -1358,7 +1358,15 @@ export const trends = {
      "id": "covid-19",
      "n": 14,
      "share": 1.5,
-     "growth": -12,
+     "growth": -16,
+     "papers": 10
+    },
+    {
+     "label": "first-order phase transition",
+     "id": "first-order-phase-transition",
+     "n": 14,
+     "share": 1.5,
+     "growth": 40,
      "papers": 10
     },
     {
@@ -1366,7 +1374,7 @@ export const trends = {
      "id": "cascading-failures",
      "n": 13,
      "share": 1.4,
-     "growth": 10,
+     "growth": 12,
      "papers": 10
     },
     {
@@ -1374,19 +1382,11 @@ export const trends = {
      "id": "crowd-evacuation",
      "n": 13,
      "share": 1.4,
-     "growth": 29,
-     "papers": 10
-    },
-    {
-     "label": "Ethereum",
-     "id": "ethereum",
-     "n": 13,
-     "share": 1.4,
-     "growth": null,
+     "growth": 30,
      "papers": 10
     }
    ],
-   "built": "2026-11-21"
+   "built": "2026-12-21"
   },
   "netsci": {
    "total": 300,
