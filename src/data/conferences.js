@@ -3,7 +3,7 @@
 // CORE ranks are cross-checked against the official CORE2023 export from
 // portal.core.edu.au. Acceptance rates and submission counts come from
 // github.com/Xovee/cs-conf-stats (main track only).
-// Built 2026-12-19.
+// Built 2026-12-21.
 export const ranked = [
   {
     "title": "WACV",
@@ -1977,6 +1977,10 @@ export const ranked = [
       {
         "y": 2026,
         "r": 21.1
+      },
+      {
+        "y": 2027,
+        "r": 17.9
       }
     ],
     "subs": [
@@ -2107,6 +2111,10 @@ export const ranked = [
       {
         "y": 2026,
         "n": 563
+      },
+      {
+        "y": 2027,
+        "n": 1113
       }
     ],
     "rateSrc": "csc",
@@ -12780,6 +12788,10 @@ export const ranked = [
       {
         "y": 2025,
         "r": 25.1
+      },
+      {
+        "y": 2026,
+        "r": 25.9
       }
     ],
     "subs": [
@@ -12942,6 +12954,10 @@ export const ranked = [
       {
         "y": 2025,
         "n": 546
+      },
+      {
+        "y": 2026,
+        "n": 673
       }
     ],
     "rateSrc": "csc",
@@ -19312,8 +19328,8 @@ export const journals = [
         "n": 653
       }
     ],
-    "cites": 8.3,
-    "h": 149,
+    "cites": 8.4,
+    "h": 150,
     "oa": "https://openalex.org/S133795288",
     "link": "https://dblp.org/db/journals/tdsc/index.html"
   },
@@ -19369,8 +19385,8 @@ export const journals = [
         "n": 896
       }
     ],
-    "cites": 12.2,
-    "h": 224,
+    "cites": 12.3,
+    "h": 225,
     "oa": "https://openalex.org/S61310614",
     "link": "https://dblp.org/db/journals/tifs/index.html"
   },
@@ -19427,7 +19443,7 @@ export const journals = [
       }
     ],
     "cites": 4.7,
-    "h": 127,
+    "h": 128,
     "oa": "https://openalex.org/S190936789",
     "link": "https://dblp.org/db/journals/joc/index.html"
   },
@@ -19483,7 +19499,7 @@ export const journals = [
         "n": 51
       }
     ],
-    "cites": 7.2,
+    "cites": 7.3,
     "h": 50,
     "oa": "https://openalex.org/S4210174050",
     "link": "https://dblp.org/db/journals/tissec/index.html"
@@ -19540,8 +19556,8 @@ export const journals = [
         "n": 419
       }
     ],
-    "cites": 13.2,
-    "h": 209,
+    "cites": 13.4,
+    "h": 211,
     "oa": "https://openalex.org/S12529635",
     "link": "https://dblp.org/db/journals/compsec/index.html"
   },
@@ -19597,8 +19613,8 @@ export const journals = [
         "n": 20
       }
     ],
-    "cites": 2.5,
-    "h": 79,
+    "cites": 2.6,
+    "h": 80,
     "oa": "https://openalex.org/S106992369",
     "link": "https://dblp.org/db/journals/jcs/index.html"
   },
@@ -19711,7 +19727,7 @@ export const journals = [
         "n": 301
       }
     ],
-    "cites": 6.9,
+    "cites": 7.0,
     "h": 272,
     "oa": "https://openalex.org/S157670870",
     "link": "https://dblp.org/db/journals/tc/index.html"
@@ -19883,7 +19899,7 @@ export const journals = [
       }
     ],
     "cites": 10.9,
-    "h": 138,
+    "h": 139,
     "oa": "https://openalex.org/S4210169297",
     "link": "https://dblp.org/db/journals/taslp/index.html"
   },
@@ -19931,7 +19947,7 @@ export const journals = [
         "n": 26
       }
     ],
-    "cites": 5.3,
+    "cites": 5.6,
     "h": 31,
     "oa": "https://openalex.org/S4210180030",
     "link": "https://dblp.org/db/journals/tismir/index.html"
@@ -19988,8 +20004,8 @@ export const journals = [
         "n": 51
       }
     ],
-    "cites": 5.6,
-    "h": 52,
+    "cites": 5.7,
+    "h": 53,
     "oa": "https://openalex.org/S19605986",
     "link": "https://dblp.org/db/journals/ejasmp/index.html"
   },
@@ -20018,7 +20034,7 @@ export const journals = [
       },
       {
         "y": 2019,
-        "n": 278
+        "n": 280
       },
       {
         "y": 2020,
@@ -20045,7 +20061,7 @@ export const journals = [
         "n": 59
       }
     ],
-    "cites": 2.7,
+    "cites": 2.8,
     "h": 100,
     "oa": "https://openalex.org/S62507282",
     "link": ""
@@ -20102,8 +20118,8 @@ export const journals = [
         "n": 85
       }
     ],
-    "cites": 5.6,
-    "h": 201,
+    "cites": 5.7,
+    "h": 202,
     "oa": "https://openalex.org/S39841227",
     "link": ""
   },
@@ -20160,7 +20176,7 @@ export const journals = [
       }
     ],
     "cites": 2.0,
-    "h": 115,
+    "h": 116,
     "oa": "https://openalex.org/S206595242",
     "link": ""
   },
@@ -20216,8 +20232,8 @@ export const journals = [
         "n": 770
       }
     ],
-    "cites": 7.7,
-    "h": 496,
+    "cites": 7.8,
+    "h": 497,
     "oa": "https://openalex.org/S184954342",
     "link": "https://dblp.org/db/journals/tac/index.html"
   },
@@ -20273,8 +20289,8 @@ export const journals = [
         "n": 635
       }
     ],
-    "cites": 7.9,
-    "h": 409,
+    "cites": 8.0,
+    "h": 410,
     "oa": "https://openalex.org/S51360982",
     "link": "https://dblp.org/db/journals/automatica/index.html"
   },
@@ -20331,7 +20347,7 @@ export const journals = [
       }
     ],
     "cites": 4.1,
-    "h": 209,
+    "h": 210,
     "oa": "https://openalex.org/S897311980",
     "link": "https://dblp.org/db/journals/siamco/index.html"
   },
@@ -20445,7 +20461,7 @@ export const journals = [
       }
     ],
     "cites": 5.5,
-    "h": 104,
+    "h": 105,
     "oa": "https://openalex.org/S2502544478",
     "link": "https://dblp.org/db/journals/tcns/index.html"
   },
@@ -20615,7 +20631,7 @@ export const journals = [
         "n": 44
       }
     ],
-    "cites": 20.1,
+    "cites": 20.2,
     "h": 152,
     "oa": "https://openalex.org/S54761077",
     "link": "https://dblp.org/db/journals/arc/index.html"
@@ -20673,7 +20689,7 @@ export const journals = [
       }
     ],
     "cites": 3.3,
-    "h": 92,
+    "h": 93,
     "oa": "https://openalex.org/S161160597",
     "link": "https://dblp.org/db/journals/siamads/index.html"
   },
@@ -20702,7 +20718,7 @@ export const journals = [
       },
       {
         "y": 2019,
-        "n": 492
+        "n": 491
       },
       {
         "y": 2020,
@@ -20730,7 +20746,7 @@ export const journals = [
       }
     ],
     "cites": 4.0,
-    "h": 168,
+    "h": 169,
     "oa": "https://openalex.org/S187806540",
     "link": ""
   },
@@ -20786,8 +20802,8 @@ export const journals = [
         "n": 476
       }
     ],
-    "cites": 3.4,
-    "h": 248,
+    "cites": 3.5,
+    "h": 251,
     "oa": "https://openalex.org/S4210235043",
     "link": ""
   },
@@ -20844,7 +20860,7 @@ export const journals = [
       }
     ],
     "cites": 2.6,
-    "h": 143,
+    "h": 144,
     "oa": "https://openalex.org/S158842918",
     "link": ""
   },
@@ -20974,7 +20990,7 @@ export const journals = [
       }
     ],
     "cites": 4.2,
-    "h": 255,
+    "h": 256,
     "oa": "https://openalex.org/S24688465",
     "link": ""
   },
@@ -21026,7 +21042,7 @@ export const journals = [
         "n": 78
       }
     ],
-    "cites": 3.5,
+    "cites": 3.6,
     "h": 31,
     "oa": "https://openalex.org/S4210184083",
     "link": ""
@@ -21141,7 +21157,7 @@ export const journals = [
       }
     ],
     "cites": 1.3,
-    "h": 119,
+    "h": 120,
     "oa": "https://openalex.org/S207319443",
     "link": ""
   },
@@ -21255,7 +21271,7 @@ export const journals = [
       }
     ],
     "cites": 2.6,
-    "h": 50,
+    "h": 51,
     "oa": "https://openalex.org/S2531583244",
     "link": "https://dblp.org/db/journals/compnet/index.html"
   },
@@ -21312,7 +21328,7 @@ export const journals = [
       }
     ],
     "cites": 3.6,
-    "h": 52,
+    "h": 53,
     "oa": "https://openalex.org/S3035517252",
     "link": "https://dblp.org/db/journals/ans/index.html"
   },
@@ -21369,7 +21385,7 @@ export const journals = [
       }
     ],
     "cites": 3.3,
-    "h": 192,
+    "h": 193,
     "oa": "https://openalex.org/S26186134",
     "link": "https://dblp.org/db/journals/socnet/index.html"
   },
@@ -21425,8 +21441,8 @@ export const journals = [
         "n": 94
       }
     ],
-    "cites": 6.7,
-    "h": 79,
+    "cites": 6.8,
+    "h": 80,
     "oa": "https://openalex.org/S2504380752",
     "link": "https://dblp.org/db/journals/epjds/index.html"
   },
@@ -21540,7 +21556,7 @@ export const journals = [
       }
     ],
     "cites": 1.7,
-    "h": 47,
+    "h": 48,
     "oa": "https://openalex.org/S2764714110",
     "link": ""
   },
@@ -21596,8 +21612,8 @@ export const journals = [
         "n": 221
       }
     ],
-    "cites": 7.2,
-    "h": 521,
+    "cites": 7.3,
+    "h": 523,
     "oa": "https://openalex.org/S4394736638",
     "link": ""
   },
@@ -21653,8 +21669,8 @@ export const journals = [
         "n": 104
       }
     ],
-    "cites": 10.0,
-    "h": 374,
+    "cites": 10.1,
+    "h": 376,
     "oa": "https://openalex.org/S119757635",
     "link": ""
   },
@@ -21711,7 +21727,7 @@ export const journals = [
       }
     ],
     "cites": 5.0,
-    "h": 269,
+    "h": 270,
     "oa": "https://openalex.org/S193920097",
     "link": "https://dblp.org/db/journals/mp/index.html"
   },
@@ -21768,7 +21784,7 @@ export const journals = [
       }
     ],
     "cites": 6.1,
-    "h": 213,
+    "h": 214,
     "oa": "https://openalex.org/S928796702",
     "link": "https://dblp.org/db/journals/siamjo/index.html"
   },
@@ -21882,7 +21898,7 @@ export const journals = [
       }
     ],
     "cites": 10.6,
-    "h": 533,
+    "h": 535,
     "oa": "https://openalex.org/S33323087",
     "link": "https://dblp.org/db/journals/mansci/index.html"
   },
@@ -21939,7 +21955,7 @@ export const journals = [
       }
     ],
     "cites": 2.6,
-    "h": 146,
+    "h": 147,
     "oa": "https://openalex.org/S165318533",
     "link": "https://dblp.org/db/journals/informs/index.html"
   },
@@ -21995,8 +22011,8 @@ export const journals = [
         "n": 65
       }
     ],
-    "cites": 8.0,
-    "h": 248,
+    "cites": 8.1,
+    "h": 250,
     "oa": "https://openalex.org/S160107561",
     "link": "https://dblp.org/db/journals/siamrev/index.html"
   },
@@ -22053,7 +22069,7 @@ export const journals = [
       }
     ],
     "cites": 4.8,
-    "h": 236,
+    "h": 237,
     "oa": "https://openalex.org/S165512578",
     "link": "https://dblp.org/db/journals/siamsc/index.html"
   },
@@ -22167,7 +22183,7 @@ export const journals = [
       }
     ],
     "cites": 5.2,
-    "h": 459,
+    "h": 461,
     "oa": "https://openalex.org/S148709879",
     "link": "https://dblp.org/db/journals/jcphy/index.html"
   },
@@ -22224,7 +22240,7 @@ export const journals = [
       }
     ],
     "cites": 15.9,
-    "h": 745,
+    "h": 748,
     "oa": "https://openalex.org/S45757444",
     "link": ""
   },
@@ -22280,8 +22296,8 @@ export const journals = [
         "n": 340
       }
     ],
-    "cites": 18.2,
-    "h": 643,
+    "cites": 18.3,
+    "h": 646,
     "oa": "https://openalex.org/S2298632",
     "link": ""
   },
@@ -22338,7 +22354,7 @@ export const journals = [
       }
     ],
     "cites": 4.0,
-    "h": 330,
+    "h": 332,
     "oa": "https://openalex.org/S123144817",
     "link": ""
   },
@@ -22394,8 +22410,8 @@ export const journals = [
         "n": 682
       }
     ],
-    "cites": 7.1,
-    "h": 566,
+    "cites": 7.2,
+    "h": 567,
     "oa": "https://openalex.org/S103225281",
     "link": ""
   },
@@ -22451,7 +22467,7 @@ export const journals = [
         "n": 353
       }
     ],
-    "cites": 5.1,
+    "cites": 5.2,
     "h": 291,
     "oa": "https://openalex.org/S121666818",
     "link": ""
@@ -22509,7 +22525,7 @@ export const journals = [
       }
     ],
     "cites": 5.5,
-    "h": 304,
+    "h": 307,
     "oa": "https://openalex.org/S86033158",
     "link": "https://dblp.org/db/journals/ploscb/index.html"
   },
@@ -22622,8 +22638,8 @@ export const journals = [
         "n": 93
       }
     ],
-    "cites": 8.3,
-    "h": 538,
+    "cites": 8.4,
+    "h": 540,
     "oa": "https://openalex.org/S35223124",
     "link": ""
   },
@@ -22679,8 +22695,8 @@ export const journals = [
         "n": 65
       }
     ],
-    "cites": 6.6,
-    "h": 474,
+    "cites": 6.7,
+    "h": 477,
     "oa": "https://openalex.org/S58854535",
     "link": ""
   },
@@ -22736,8 +22752,8 @@ export const journals = [
         "n": 185
       }
     ],
-    "cites": 14.7,
-    "h": 502,
+    "cites": 14.8,
+    "h": 504,
     "oa": "https://openalex.org/S192051125",
     "link": ""
   },
@@ -22794,7 +22810,7 @@ export const journals = [
       }
     ],
     "cites": 3.8,
-    "h": 319,
+    "h": 320,
     "oa": "https://openalex.org/S62013203",
     "link": ""
   },
@@ -22851,7 +22867,7 @@ export const journals = [
       }
     ],
     "cites": 4.4,
-    "h": 391,
+    "h": 393,
     "oa": "https://openalex.org/S88198767",
     "link": ""
   },
@@ -22908,7 +22924,7 @@ export const journals = [
       }
     ],
     "cites": 4.2,
-    "h": 254,
+    "h": 256,
     "oa": "https://openalex.org/S78735424",
     "link": "https://dblp.org/db/journals/cogsci/index.html"
   },
@@ -22964,8 +22980,8 @@ export const journals = [
         "n": 168
       }
     ],
-    "cites": 4.5,
-    "h": 256,
+    "cites": 4.6,
+    "h": 257,
     "oa": "https://openalex.org/S138679565",
     "link": ""
   },
@@ -23022,7 +23038,7 @@ export const journals = [
       }
     ],
     "cites": 1.2,
-    "h": 331,
+    "h": 332,
     "oa": "https://openalex.org/S42921845",
     "link": ""
   },
@@ -23096,7 +23112,7 @@ export const journals = [
     "subs": [
       {
         "y": 2016,
-        "n": 171
+        "n": 156
       },
       {
         "y": 2017,
@@ -23104,7 +23120,7 @@ export const journals = [
       },
       {
         "y": 2018,
-        "n": 437
+        "n": 435
       },
       {
         "y": 2019,
@@ -23135,7 +23151,7 @@ export const journals = [
         "n": 313
       }
     ],
-    "cites": 5.8,
+    "cites": 5.9,
     "h": 196,
     "oa": "https://openalex.org/S123151105",
     "link": ""
@@ -23306,8 +23322,8 @@ export const journals = [
         "n": 232
       }
     ],
-    "cites": 10.9,
-    "h": 252,
+    "cites": 11.1,
+    "h": 253,
     "oa": "https://openalex.org/S129839026",
     "link": "https://dblp.org/db/journals/jamia/index.html"
   },
@@ -23363,7 +23379,7 @@ export const journals = [
         "n": 107
       }
     ],
-    "cites": 20.6,
+    "cites": 20.8,
     "h": 147,
     "oa": "https://openalex.org/S4210237014",
     "link": ""
@@ -23420,8 +23436,8 @@ export const journals = [
         "n": 881
       }
     ],
-    "cites": 28.1,
-    "h": 201,
+    "cites": 28.5,
+    "h": 204,
     "oa": "https://openalex.org/S4210195431",
     "link": ""
   },
@@ -23478,7 +23494,7 @@ export const journals = [
       }
     ],
     "cites": 22.1,
-    "h": 251,
+    "h": 252,
     "oa": "https://openalex.org/S116571295",
     "link": "https://dblp.org/db/journals/mia/index.html"
   },
@@ -23535,7 +23551,7 @@ export const journals = [
       }
     ],
     "cites": 14.4,
-    "h": 351,
+    "h": 352,
     "oa": "https://openalex.org/S58069681",
     "link": "https://dblp.org/db/journals/tmi/index.html"
   },
@@ -23592,7 +23608,7 @@ export const journals = [
       }
     ],
     "cites": 4.5,
-    "h": 336,
+    "h": 337,
     "oa": "https://openalex.org/S5240358",
     "link": "https://dblp.org/db/journals/tbe/index.html"
   },
@@ -23648,7 +23664,7 @@ export const journals = [
         "n": 1141
       }
     ],
-    "cites": 9.0,
+    "cites": 9.1,
     "h": 186,
     "oa": "https://openalex.org/S2495854775",
     "link": "https://dblp.org/db/journals/titb/index.html"
@@ -23705,8 +23721,8 @@ export const journals = [
         "n": 204
       }
     ],
-    "cites": 8.7,
-    "h": 188,
+    "cites": 8.9,
+    "h": 189,
     "oa": "https://openalex.org/S11622463",
     "link": "https://dblp.org/db/journals/jbi/index.html"
   },
@@ -23762,7 +23778,7 @@ export const journals = [
         "n": 69
       }
     ],
-    "cites": 3.5,
+    "cites": 3.6,
     "h": 80,
     "oa": "https://openalex.org/S24717195",
     "link": ""
@@ -23820,7 +23836,7 @@ export const journals = [
       }
     ],
     "cites": 9.5,
-    "h": 398,
+    "h": 399,
     "oa": "https://openalex.org/S23772524",
     "link": ""
   },
@@ -23877,7 +23893,7 @@ export const journals = [
       }
     ],
     "cites": 8.1,
-    "h": 182,
+    "h": 183,
     "oa": "https://openalex.org/S50690046",
     "link": ""
   },
@@ -23933,8 +23949,8 @@ export const journals = [
         "n": 307
       }
     ],
-    "cites": 3.6,
-    "h": 445,
+    "cites": 3.7,
+    "h": 446,
     "oa": "https://openalex.org/S170967050",
     "link": ""
   },
@@ -24016,7 +24032,7 @@ export const journals = [
       },
       {
         "y": 2018,
-        "n": 278
+        "n": 277
       },
       {
         "y": 2019,
@@ -24047,8 +24063,8 @@ export const journals = [
         "n": 383
       }
     ],
-    "cites": 24.6,
-    "h": 682,
+    "cites": 24.7,
+    "h": 684,
     "oa": "https://openalex.org/S103895331",
     "link": ""
   },
@@ -24104,8 +24120,8 @@ export const journals = [
         "n": 428
       }
     ],
-    "cites": 15.6,
-    "h": 157,
+    "cites": 15.7,
+    "h": 158,
     "oa": "https://openalex.org/S4210232664",
     "link": ""
   },
@@ -24149,8 +24165,8 @@ export const journals = [
         "n": 341
       }
     ],
-    "cites": 8.6,
-    "h": 62,
+    "cites": 8.7,
+    "h": 63,
     "oa": "https://openalex.org/S4210202120",
     "link": ""
   },
@@ -24206,8 +24222,8 @@ export const journals = [
         "n": 1020
       }
     ],
-    "cites": 10.8,
-    "h": 444,
+    "cites": 10.9,
+    "h": 446,
     "oa": "https://openalex.org/S64016596",
     "link": ""
   },
@@ -24264,7 +24280,7 @@ export const journals = [
       }
     ],
     "cites": 7.3,
-    "h": 501,
+    "h": 502,
     "oa": "https://openalex.org/S66104727",
     "link": ""
   },
@@ -24321,7 +24337,7 @@ export const journals = [
       }
     ],
     "cites": 9.6,
-    "h": 402,
+    "h": 403,
     "oa": "https://openalex.org/S201921491",
     "link": ""
   },
@@ -24377,8 +24393,8 @@ export const journals = [
         "n": 510
       }
     ],
-    "cites": 12.4,
-    "h": 307,
+    "cites": 12.5,
+    "h": 309,
     "oa": "https://openalex.org/S59604973",
     "link": ""
   },
@@ -24434,7 +24450,7 @@ export const journals = [
         "n": 314
       }
     ],
-    "cites": 10.5,
+    "cites": 10.6,
     "h": 216,
     "oa": "https://openalex.org/S201762130",
     "link": ""
@@ -24492,7 +24508,7 @@ export const journals = [
       }
     ],
     "cites": 6.2,
-    "h": 188,
+    "h": 189,
     "oa": "https://openalex.org/S151498627",
     "link": ""
   },
@@ -24548,8 +24564,8 @@ export const journals = [
         "n": 1857
       }
     ],
-    "cites": 15.1,
-    "h": 424,
+    "cites": 15.2,
+    "h": 425,
     "oa": "https://openalex.org/S109565702",
     "link": ""
   },
@@ -24605,8 +24621,8 @@ export const journals = [
         "n": 44
       }
     ],
-    "cites": 7.2,
-    "h": 324,
+    "cites": 7.3,
+    "h": 325,
     "oa": "https://openalex.org/S118992489",
     "link": "https://dblp.org/db/journals/jacm/index.html"
   },
@@ -24663,7 +24679,7 @@ export const journals = [
       }
     ],
     "cites": 3.1,
-    "h": 265,
+    "h": 267,
     "oa": "https://openalex.org/S153560523",
     "link": "https://dblp.org/db/journals/siamcomp/index.html"
   },
@@ -24715,7 +24731,7 @@ export const journals = [
         "n": 30
       }
     ],
-    "cites": 3.7,
+    "cites": 4.0,
     "h": 17,
     "oa": "https://openalex.org/S4387285734",
     "link": "https://dblp.org/db/journals/theoretics/index.html"
@@ -24829,8 +24845,8 @@ export const journals = [
         "n": 48
       }
     ],
-    "cites": 3.5,
-    "h": 89,
+    "cites": 3.6,
+    "h": 90,
     "oa": "https://openalex.org/S137348503",
     "link": "https://dblp.org/db/journals/talg/index.html"
   },
@@ -24943,8 +24959,8 @@ export const journals = [
         "n": 278
       }
     ],
-    "cites": 18.5,
-    "h": 136,
+    "cites": 18.7,
+    "h": 138,
     "oa": "https://openalex.org/S4210195673",
     "link": ""
   },
@@ -25000,8 +25016,8 @@ export const journals = [
         "n": 379
       }
     ],
-    "cites": 10.5,
-    "h": 144,
+    "cites": 10.6,
+    "h": 146,
     "oa": "https://openalex.org/S4210226432",
     "link": "https://dblp.org/db/journals/quantum/index.html"
   },
@@ -25057,8 +25073,8 @@ export const journals = [
         "n": 217
       }
     ],
-    "cites": 13.5,
-    "h": 138,
+    "cites": 13.6,
+    "h": 140,
     "oa": "https://openalex.org/S2738600312",
     "link": ""
   },
@@ -25115,7 +25131,7 @@ export const journals = [
       }
     ],
     "cites": 3.7,
-    "h": 495,
+    "h": 498,
     "oa": "https://openalex.org/S164566984",
     "link": ""
   },
@@ -25171,8 +25187,8 @@ export const journals = [
         "n": 90
       }
     ],
-    "cites": 8.5,
-    "h": 61,
+    "cites": 8.6,
+    "h": 62,
     "oa": "https://openalex.org/S4210182817",
     "link": ""
   },
@@ -25228,7 +25244,7 @@ export const journals = [
         "n": 40
       }
     ],
-    "cites": 13.8,
+    "cites": 13.9,
     "h": 45,
     "oa": "https://openalex.org/S4210170170",
     "link": ""
@@ -25285,8 +25301,8 @@ export const journals = [
         "n": 3025
       }
     ],
-    "cites": 11.9,
-    "h": 1087,
+    "cites": 12.0,
+    "h": 1096,
     "oa": "https://openalex.org/S24807848",
     "link": ""
   },
@@ -25342,8 +25358,8 @@ export const journals = [
         "n": 411
       }
     ],
-    "cites": 12.6,
-    "h": 450,
+    "cites": 12.8,
+    "h": 454,
     "oa": "https://openalex.org/S156274416",
     "link": ""
   },
@@ -25399,8 +25415,8 @@ export const journals = [
         "n": 310
       }
     ],
-    "cites": 21.4,
-    "h": 276,
+    "cites": 21.9,
+    "h": 279,
     "oa": "https://openalex.org/S137042341",
     "link": ""
   },
@@ -25456,8 +25472,8 @@ export const journals = [
         "n": 32
       }
     ],
-    "cites": 59.9,
-    "h": 660,
+    "cites": 60.4,
+    "h": 663,
     "oa": "https://openalex.org/S73260565",
     "link": ""
   },
@@ -25545,8 +25561,8 @@ export const journals = [
         "n": 31
       }
     ],
-    "cites": 11.7,
-    "h": 372,
+    "cites": 12.0,
+    "h": 377,
     "oa": "https://openalex.org/S45918994",
     "link": ""
   },
@@ -25602,8 +25618,8 @@ export const journals = [
         "n": 6
       }
     ],
-    "cites": 14.9,
-    "h": 224,
+    "cites": 15.2,
+    "h": 225,
     "oa": "https://openalex.org/S113542759",
     "link": ""
   },
@@ -25659,8 +25675,8 @@ export const journals = [
         "n": 88
       }
     ],
-    "cites": 9.4,
-    "h": 295,
+    "cites": 9.7,
+    "h": 298,
     "oa": "https://openalex.org/S98347115",
     "link": ""
   },
@@ -25716,8 +25732,8 @@ export const journals = [
         "n": 18
       }
     ],
-    "cites": 10.6,
-    "h": 200,
+    "cites": 10.7,
+    "h": 202,
     "oa": "https://openalex.org/S130224168",
     "link": ""
   },
@@ -25773,8 +25789,8 @@ export const journals = [
         "n": 9
       }
     ],
-    "cites": 7.6,
-    "h": 176,
+    "cites": 7.8,
+    "h": 177,
     "oa": "https://openalex.org/S25010850",
     "link": ""
   },
@@ -25830,8 +25846,8 @@ export const journals = [
         "n": 65
       }
     ],
-    "cites": 7.5,
-    "h": 211,
+    "cites": 7.6,
+    "h": 213,
     "oa": "https://openalex.org/S171170845",
     "link": ""
   },
@@ -25887,8 +25903,8 @@ export const journals = [
         "n": 471
       }
     ],
-    "cites": 3.0,
-    "h": 223,
+    "cites": 3.1,
+    "h": 225,
     "oa": "https://openalex.org/S122441808",
     "link": ""
   },
@@ -26002,7 +26018,7 @@ export const journals = [
       }
     ],
     "cites": 4.4,
-    "h": 193,
+    "h": 195,
     "oa": "https://openalex.org/S67831204",
     "link": "https://dblp.org/db/journals/cgf/index.html"
   },
@@ -26116,7 +26132,7 @@ export const journals = [
       }
     ],
     "cites": 4.1,
-    "h": 73,
+    "h": 74,
     "oa": "https://openalex.org/S55152591",
     "link": "https://dblp.org/db/journals/ivs/index.html"
   },
@@ -26226,11 +26242,11 @@ export const journals = [
       },
       {
         "y": 2025,
-        "n": 37
+        "n": 35
       }
     ],
     "cites": 1.9,
-    "h": 237,
+    "h": 239,
     "oa": "https://openalex.org/S41650241",
     "link": ""
   },
@@ -26287,7 +26303,7 @@ export const journals = [
       }
     ],
     "cites": 3.5,
-    "h": 166,
+    "h": 168,
     "oa": "https://openalex.org/S170801797",
     "link": ""
   },
@@ -26401,7 +26417,7 @@ export const journals = [
       }
     ],
     "cites": 3.0,
-    "h": 165,
+    "h": 166,
     "oa": "https://openalex.org/S204374153",
     "link": ""
   },
@@ -26515,7 +26531,7 @@ export const journals = [
       }
     ],
     "cites": 2.5,
-    "h": 177,
+    "h": 179,
     "oa": "https://openalex.org/S147691735",
     "link": ""
   },
@@ -26571,7 +26587,7 @@ export const journals = [
         "n": 51
       }
     ],
-    "cites": 12.2,
+    "cites": 12.7,
     "h": 98,
     "oa": "https://openalex.org/S160466889",
     "link": ""
@@ -26628,8 +26644,8 @@ export const journals = [
         "n": 182
       }
     ],
-    "cites": 9.2,
-    "h": 106,
+    "cites": 9.4,
+    "h": 107,
     "oa": "https://openalex.org/S23735784",
     "link": ""
   },
@@ -26743,7 +26759,7 @@ export const journals = [
       }
     ],
     "cites": 3.1,
-    "h": 186,
+    "h": 187,
     "oa": "https://openalex.org/S207420867",
     "link": ""
   },
@@ -26800,7 +26816,7 @@ export const journals = [
       }
     ],
     "cites": 0.7,
-    "h": 57,
+    "h": 58,
     "oa": "https://openalex.org/S16595306",
     "link": ""
   },
@@ -26857,7 +26873,7 @@ export const journals = [
       }
     ],
     "cites": 0.7,
-    "h": 63,
+    "h": 64,
     "oa": "https://openalex.org/S71826845",
     "link": ""
   },
@@ -26914,7 +26930,7 @@ export const journals = [
       }
     ],
     "cites": 0.2,
-    "h": 64,
+    "h": 65,
     "oa": "https://openalex.org/S99675065",
     "link": ""
   },
@@ -27027,7 +27043,7 @@ export const journals = [
         "n": 46
       }
     ],
-    "cites": 2.0,
+    "cites": 2.1,
     "h": 49,
     "oa": "https://openalex.org/S2764439977",
     "link": ""
@@ -27199,7 +27215,7 @@ export const journals = [
       }
     ],
     "cites": 0.1,
-    "h": 26,
+    "h": 27,
     "oa": "https://openalex.org/S126848956",
     "link": ""
   },
@@ -27313,7 +27329,7 @@ export const journals = [
       }
     ],
     "cites": 0.9,
-    "h": 81,
+    "h": 82,
     "oa": "https://openalex.org/S55827047",
     "link": ""
   },
@@ -27369,7 +27385,7 @@ export const journals = [
         "n": 83
       }
     ],
-    "cites": 1.5,
+    "cites": 1.6,
     "h": 57,
     "oa": "https://openalex.org/S128470386",
     "link": ""
@@ -27385,6 +27401,10 @@ export const journals = [
     "rank": "ISCSD journal",
     "ccf": "N",
     "subs": [
+      {
+        "y": 2016,
+        "n": 0
+      },
       {
         "y": 2019,
         "n": 7
@@ -27602,7 +27622,7 @@ export const journals = [
       }
     ],
     "cites": 29.2,
-    "h": 610,
+    "h": 613,
     "oa": "https://openalex.org/S199944782",
     "link": "https://dblp.org/db/journals/pami/index.html"
   },
@@ -27659,7 +27679,7 @@ export const journals = [
       }
     ],
     "cites": 8.5,
-    "h": 252,
+    "h": 253,
     "oa": "https://openalex.org/S118988714",
     "link": "https://dblp.org/db/journals/jmlr/index.html"
   },
@@ -27716,7 +27736,7 @@ export const journals = [
       }
     ],
     "cites": 18.2,
-    "h": 151,
+    "h": 152,
     "oa": "https://openalex.org/S4393919742",
     "link": "https://dblp.org/db/journals/tmlr/index.html"
   },
@@ -27772,8 +27792,8 @@ export const journals = [
         "n": 110
       }
     ],
-    "cites": 7.5,
-    "h": 324,
+    "cites": 7.6,
+    "h": 325,
     "oa": "https://openalex.org/S196139623",
     "link": "https://dblp.org/db/journals/ai/index.html"
   },
@@ -27829,8 +27849,8 @@ export const journals = [
         "n": 133
       }
     ],
-    "cites": 9.3,
-    "h": 198,
+    "cites": 9.5,
+    "h": 199,
     "oa": "https://openalex.org/S139930977",
     "link": "https://dblp.org/db/journals/jair/index.html"
   },
@@ -27886,8 +27906,8 @@ export const journals = [
         "n": 285
       }
     ],
-    "cites": 18.3,
-    "h": 321,
+    "cites": 18.2,
+    "h": 323,
     "oa": "https://openalex.org/S25538012",
     "link": "https://dblp.org/db/journals/ijcv/index.html"
   },
@@ -27943,7 +27963,7 @@ export const journals = [
         "n": 509
       }
     ],
-    "cites": 15.7,
+    "cites": 15.8,
     "h": 302,
     "oa": "https://openalex.org/S30698027",
     "link": "https://dblp.org/db/journals/tkde/index.html"
@@ -28000,7 +28020,7 @@ export const journals = [
         "n": 171
       }
     ],
-    "cites": 11.0,
+    "cites": 11.1,
     "h": 103,
     "oa": "https://openalex.org/S41523882",
     "link": "https://dblp.org/db/journals/tkdd/index.html"
@@ -28057,8 +28077,8 @@ export const journals = [
         "n": 94
       }
     ],
-    "cites": 10.0,
-    "h": 158,
+    "cites": 10.1,
+    "h": 159,
     "oa": "https://openalex.org/S121920818",
     "link": "https://dblp.org/db/journals/datamine/index.html"
   },
@@ -28114,7 +28134,7 @@ export const journals = [
         "n": 807
       }
     ],
-    "cites": 13.1,
+    "cites": 13.2,
     "h": 268,
     "oa": "https://openalex.org/S4210175523",
     "link": "https://dblp.org/db/journals/tnn/index.html"
@@ -28171,7 +28191,7 @@ export const journals = [
         "n": 80
       }
     ],
-    "cites": 41.8,
+    "cites": 42.2,
     "h": 162,
     "oa": "https://openalex.org/S2729999759",
     "link": "https://dblp.org/db/journals/tacl/index.html"

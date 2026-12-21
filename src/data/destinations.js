@@ -3,7 +3,7 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-12-19.
+// Built 2026-12-21.
 export const destinations = {
  "items": [
   {
@@ -1115,6 +1115,38 @@ export const destinations = {
    ],
    "lat": 33.7545,
    "lon": -84.3898
+  },
+  {
+   "title": "ASE",
+   "desc": "International Conference on Automated Software Engineering",
+   "year": 2027,
+   "place": "El Paso, Texas, USA",
+   "date": "October 24-28, 2027",
+   "city": "El Paso",
+   "country": "United States",
+   "dest": "",
+   "icon": "",
+   "ccf": "A",
+   "core": "A*",
+   "sub": "SE",
+   "deadline": "2027-03-10",
+   "open": true,
+   "link": "https://conf.researchr.org/home/ase-2027",
+   "q": "el paso, texas, usa el paso united states ",
+   "field": "Software engineering",
+   "group": "computing",
+   "honors": [
+    {
+     "t": "CCF A",
+     "k": "ccf-a"
+    },
+    {
+     "t": "CORE A*",
+     "k": "core-as"
+    }
+   ],
+   "lat": 31.7601,
+   "lon": -106.487
   },
   {
    "title": "AsiaCCS",
@@ -2678,7 +2710,7 @@ export const destinations = {
    "desc": "IEEE European Test Symposium",
    "year": 2027,
    "place": "London, UK",
-   "date": "May 24-28, 2027",
+   "date": "May 24-27, 2027",
    "city": "London",
    "country": "United Kingdom",
    "dest": "UK & Ireland",
