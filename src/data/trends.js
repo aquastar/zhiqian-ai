@@ -2745,7 +2745,7 @@ export const trends = {
    "built": "2026-12-20"
   },
   "epi": {
-   "total": 1225,
+   "total": 1242,
    "journals": 5,
    "confs": [],
    "missing": [],
@@ -2753,15 +2753,15 @@ export const trends = {
     {
      "label": "COVID-19 pandemic",
      "id": "covid-19",
-     "n": 100,
-     "share": 8.2,
-     "growth": -55,
+     "n": 99,
+     "share": 8.0,
+     "growth": -57,
      "papers": 10
     },
     {
      "label": "SARS-CoV-2",
      "id": "sars-cov-2",
-     "n": 67,
+     "n": 68,
      "share": 5.5,
      "growth": -56,
      "papers": 10
@@ -2769,105 +2769,113 @@ export const trends = {
     {
      "label": "antimicrobial resistance",
      "id": "antimicrobial-resistance",
-     "n": 51,
+     "n": 52,
      "share": 4.2,
-     "growth": 8,
+     "growth": 4,
      "papers": 10
     },
     {
      "label": "respiratory syncytial virus",
      "id": "respiratory-syncytial-virus",
      "n": 35,
-     "share": 2.9,
-     "growth": 232,
+     "share": 2.8,
+     "growth": 230,
      "papers": 10
     },
     {
      "label": "basic reproduction number",
      "id": "basic-reproduction-number",
-     "n": 28,
-     "share": 2.3,
-     "growth": 40,
-     "papers": 10
-    },
-    {
-     "label": "infection control",
-     "id": "infection-control",
-     "n": 27,
-     "share": 2.2,
-     "growth": 22,
-     "papers": 10
-    },
-    {
-     "label": "monkeypox",
-     "id": "mpox",
-     "n": 27,
-     "share": 2.2,
-     "growth": -48,
+     "n": 30,
+     "share": 2.4,
+     "growth": 35,
      "papers": 10
     },
     {
      "label": "disease surveillance",
      "id": "disease-surveillance",
-     "n": 26,
-     "share": 2.1,
-     "growth": 23,
+     "n": 29,
+     "share": 2.3,
+     "growth": 30,
+     "papers": 10
+    },
+    {
+     "label": "infection control",
+     "id": "infection-control",
+     "n": 29,
+     "share": 2.3,
+     "growth": 24,
+     "papers": 10
+    },
+    {
+     "label": "monkeypox",
+     "id": "mpox",
+     "n": 28,
+     "share": 2.3,
+     "growth": -46,
      "papers": 10
     },
     {
      "label": "vaccine safety",
      "id": "vaccine-safety",
-     "n": 26,
-     "share": 2.1,
-     "growth": -31,
+     "n": 28,
+     "share": 2.3,
+     "growth": -32,
      "papers": 10
     },
     {
      "label": "vaccine effectiveness",
      "id": "vaccine-effectiveness",
-     "n": 24,
-     "share": 2.0,
-     "growth": -42,
+     "n": 23,
+     "share": 1.9,
+     "growth": -46,
      "papers": 10
     },
     {
      "label": "causal inference",
      "id": "causal-inference",
-     "n": 19,
-     "share": 1.6,
-     "growth": -14,
+     "n": 21,
+     "share": 1.7,
+     "growth": -1,
      "papers": 10
     },
     {
      "label": "nosocomial infections",
      "id": "nosocomial-infections",
-     "n": 19,
+     "n": 20,
      "share": 1.6,
-     "growth": 29,
+     "growth": 45,
+     "papers": 10
+    },
+    {
+     "label": "pandemic preparedness",
+     "id": "pandemic-preparedness",
+     "n": 19,
+     "share": 1.5,
+     "growth": 99,
      "papers": 10
     },
     {
      "label": "seroprevalence",
      "id": "seroprevalence",
      "n": 19,
-     "share": 1.6,
-     "growth": 20,
+     "share": 1.5,
+     "growth": 28,
      "papers": 10
     },
     {
      "label": "Plasmodium falciparum",
      "id": "plasmodium-falciparum",
-     "n": 18,
-     "share": 1.5,
-     "growth": 7,
+     "n": 17,
+     "share": 1.4,
+     "growth": 23,
      "papers": 10
     },
     {
-     "label": "pandemic preparedness",
-     "id": "pandemic-preparedness",
-     "n": 17,
-     "share": 1.4,
-     "growth": 102,
+     "label": "antimicrobial stewardship",
+     "id": "antimicrobial-stewardship",
+     "n": 16,
+     "share": 1.3,
+     "growth": 89,
      "papers": 10
     },
     {
@@ -2875,7 +2883,7 @@ export const trends = {
      "id": "dengue",
      "n": 16,
      "share": 1.3,
-     "growth": 17,
+     "growth": 8,
      "papers": 10
     },
     {
@@ -2887,31 +2895,23 @@ export const trends = {
      "papers": 10
     },
     {
+     "label": "tuberculosis",
+     "id": "tuberculosis",
+     "n": 16,
+     "share": 1.3,
+     "growth": -40,
+     "papers": 10
+    },
+    {
      "label": "whole genome sequencing",
      "id": "whole-genome-sequencing",
      "n": 16,
      "share": 1.3,
      "growth": -31,
      "papers": 10
-    },
-    {
-     "label": "antimicrobial stewardship",
-     "id": "antimicrobial-stewardship",
-     "n": 15,
-     "share": 1.2,
-     "growth": 78,
-     "papers": 10
-    },
-    {
-     "label": "antiviral therapy",
-     "id": "antiviral-therapy",
-     "n": 15,
-     "share": 1.2,
-     "growth": 29,
-     "papers": 10
     }
    ],
-   "built": "2026-11-22"
+   "built": "2026-12-22"
   },
   "materials": {
    "total": 3063,
