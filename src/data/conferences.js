@@ -3,7 +3,7 @@
 // CORE ranks are cross-checked against the official CORE2023 export from
 // portal.core.edu.au. Acceptance rates and submission counts come from
 // github.com/Xovee/cs-conf-stats (main track only).
-// Built 2026-12-22.
+// Built 2026-12-23.
 export const ranked = [
   {
     "title": "WACV",
@@ -12071,6 +12071,47 @@ export const ranked = [
     "tier": 2
   },
   {
+    "title": "AMIA",
+    "equivalent": "CCF B / CORE A",
+    "badge": "informatics",
+    "desc": "AMIA Annual Symposium",
+    "area": "biomed",
+    "proceedings": "full",
+    "note": "Full proceedings, indexed in PubMed. The central US biomedical-informatics meeting.",
+    "lastDeadline": "2026-03-10",
+    "link": "https://amia.org/education-events/amia-annual-symposium",
+    "frank": "informatics flagship",
+    "field": "",
+    "kind": "",
+    "why": "",
+    "estIsForDate": false,
+    "ccf": "N",
+    "core": "N",
+    "coreVerified": false,
+    "nextAbstract": "",
+    "cycles": 1,
+    "roundLabels": [],
+    "rates": [],
+    "rateSrc": "",
+    "rateSlug": "",
+    "rounds": [],
+    "dblp": "",
+    "best": "",
+    "csr": "",
+    "edition": "",
+    "sub": "",
+    "estimated": true,
+    "estFrom": "2026-03-10",
+    "nextDeadline": "2027-03-10",
+    "nextYear": null,
+    "notable": true,
+    "date": "",
+    "place": "",
+    "cc": "",
+    "city": "",
+    "tier": 2
+  },
+  {
     "title": "ICCV",
     "desc": "IEEE International Conference on Computer Vision",
     "area": "ai",
@@ -12079,18 +12120,19 @@ export const ranked = [
     "ccf": "A",
     "core": "A*",
     "coreVerified": true,
-    "nextDeadline": "2027-03-08",
+    "nextDeadline": "2027-03-11",
     "nextYear": 2027,
     "nextAbstract": "",
-    "estimated": true,
-    "estFrom": "2023-03-08",
+    "estimated": false,
+    "estFrom": "",
     "rounds": [
       {
-        "d": "2027-03-08",
+        "d": "2027-03-11",
         "label": "",
-        "est": true,
-        "from": "2023-03-08",
-        "abs": ""
+        "est": false,
+        "year": 2027,
+        "link": "https://iccv.thecvf.com/Conferences/2027",
+        "abs": "2027-03-04"
       }
     ],
     "dblp": "iccv",
@@ -12272,47 +12314,6 @@ export const ranked = [
     "rateSrc": "csc",
     "rateSlug": "iccv",
     "tier": 1
-  },
-  {
-    "title": "AMIA",
-    "equivalent": "CCF B / CORE A",
-    "badge": "informatics",
-    "desc": "AMIA Annual Symposium",
-    "area": "biomed",
-    "proceedings": "full",
-    "note": "Full proceedings, indexed in PubMed. The central US biomedical-informatics meeting.",
-    "lastDeadline": "2026-03-10",
-    "link": "https://amia.org/education-events/amia-annual-symposium",
-    "frank": "informatics flagship",
-    "field": "",
-    "kind": "",
-    "why": "",
-    "estIsForDate": false,
-    "ccf": "N",
-    "core": "N",
-    "coreVerified": false,
-    "nextAbstract": "",
-    "cycles": 1,
-    "roundLabels": [],
-    "rates": [],
-    "rateSrc": "",
-    "rateSlug": "",
-    "rounds": [],
-    "dblp": "",
-    "best": "",
-    "csr": "",
-    "edition": "",
-    "sub": "",
-    "estimated": true,
-    "estFrom": "2026-03-10",
-    "nextDeadline": "2027-03-10",
-    "nextYear": null,
-    "notable": true,
-    "date": "",
-    "place": "",
-    "cc": "",
-    "city": "",
-    "tier": 2
   },
   {
     "title": "ECML-PKDD",
@@ -19948,7 +19949,7 @@ export const journals = [
       }
     ],
     "cites": 5.6,
-    "h": 31,
+    "h": 32,
     "oa": "https://openalex.org/S4210180030",
     "link": "https://dblp.org/db/journals/tismir/index.html"
   },
@@ -20119,7 +20120,7 @@ export const journals = [
       }
     ],
     "cites": 5.7,
-    "h": 202,
+    "h": 203,
     "oa": "https://openalex.org/S39841227",
     "link": ""
   },
@@ -20404,7 +20405,7 @@ export const journals = [
       }
     ],
     "cites": 6.2,
-    "h": 231,
+    "h": 232,
     "oa": "https://openalex.org/S133363738",
     "link": "https://dblp.org/db/journals/tcst/index.html"
   },
@@ -21157,7 +21158,7 @@ export const journals = [
       }
     ],
     "cites": 1.3,
-    "h": 120,
+    "h": 121,
     "oa": "https://openalex.org/S207319443",
     "link": ""
   },
@@ -21727,7 +21728,7 @@ export const journals = [
       }
     ],
     "cites": 5.0,
-    "h": 270,
+    "h": 271,
     "oa": "https://openalex.org/S193920097",
     "link": "https://dblp.org/db/journals/mp/index.html"
   },
@@ -21784,7 +21785,7 @@ export const journals = [
       }
     ],
     "cites": 6.1,
-    "h": 214,
+    "h": 215,
     "oa": "https://openalex.org/S928796702",
     "link": "https://dblp.org/db/journals/siamjo/index.html"
   },
@@ -21898,7 +21899,7 @@ export const journals = [
       }
     ],
     "cites": 10.6,
-    "h": 535,
+    "h": 536,
     "oa": "https://openalex.org/S33323087",
     "link": "https://dblp.org/db/journals/mansci/index.html"
   },
@@ -21955,7 +21956,7 @@ export const journals = [
       }
     ],
     "cites": 2.6,
-    "h": 147,
+    "h": 148,
     "oa": "https://openalex.org/S165318533",
     "link": "https://dblp.org/db/journals/informs/index.html"
   },
@@ -22240,7 +22241,7 @@ export const journals = [
       }
     ],
     "cites": 15.9,
-    "h": 748,
+    "h": 749,
     "oa": "https://openalex.org/S45757444",
     "link": ""
   },
@@ -22296,7 +22297,7 @@ export const journals = [
         "n": 340
       }
     ],
-    "cites": 18.3,
+    "cites": 18.4,
     "h": 646,
     "oa": "https://openalex.org/S2298632",
     "link": ""
@@ -22354,7 +22355,7 @@ export const journals = [
       }
     ],
     "cites": 4.0,
-    "h": 332,
+    "h": 333,
     "oa": "https://openalex.org/S123144817",
     "link": ""
   },
@@ -22468,7 +22469,7 @@ export const journals = [
       }
     ],
     "cites": 5.2,
-    "h": 291,
+    "h": 292,
     "oa": "https://openalex.org/S121666818",
     "link": ""
   },
@@ -22554,7 +22555,7 @@ export const journals = [
       },
       {
         "y": 2019,
-        "n": 4862
+        "n": 4863
       },
       {
         "y": 2020,
@@ -22578,7 +22579,7 @@ export const journals = [
       },
       {
         "y": 2025,
-        "n": 18025
+        "n": 18020
       }
     ],
     "cites": 6.7,
@@ -22900,7 +22901,7 @@ export const journals = [
       },
       {
         "y": 2020,
-        "n": 190
+        "n": 189
       },
       {
         "y": 2021,
@@ -22981,7 +22982,7 @@ export const journals = [
       }
     ],
     "cites": 4.6,
-    "h": 257,
+    "h": 258,
     "oa": "https://openalex.org/S138679565",
     "link": ""
   },
@@ -23380,7 +23381,7 @@ export const journals = [
       }
     ],
     "cites": 20.8,
-    "h": 147,
+    "h": 148,
     "oa": "https://openalex.org/S4210237014",
     "link": ""
   },
@@ -24960,7 +24961,7 @@ export const journals = [
       }
     ],
     "cites": 18.7,
-    "h": 138,
+    "h": 139,
     "oa": "https://openalex.org/S4210195673",
     "link": ""
   },
@@ -25131,7 +25132,7 @@ export const journals = [
       }
     ],
     "cites": 3.7,
-    "h": 498,
+    "h": 499,
     "oa": "https://openalex.org/S164566984",
     "link": ""
   },
@@ -25244,7 +25245,7 @@ export const journals = [
         "n": 40
       }
     ],
-    "cites": 13.9,
+    "cites": 13.8,
     "h": 45,
     "oa": "https://openalex.org/S4210170170",
     "link": ""
@@ -25473,7 +25474,7 @@ export const journals = [
       }
     ],
     "cites": 60.4,
-    "h": 663,
+    "h": 664,
     "oa": "https://openalex.org/S73260565",
     "link": ""
   },
@@ -25562,7 +25563,7 @@ export const journals = [
       }
     ],
     "cites": 12.0,
-    "h": 377,
+    "h": 378,
     "oa": "https://openalex.org/S45918994",
     "link": ""
   },
@@ -25733,7 +25734,7 @@ export const journals = [
       }
     ],
     "cites": 10.7,
-    "h": 202,
+    "h": 203,
     "oa": "https://openalex.org/S130224168",
     "link": ""
   },
@@ -25904,7 +25905,7 @@ export const journals = [
       }
     ],
     "cites": 3.1,
-    "h": 225,
+    "h": 226,
     "oa": "https://openalex.org/S122441808",
     "link": ""
   },
@@ -26645,7 +26646,7 @@ export const journals = [
       }
     ],
     "cites": 9.4,
-    "h": 107,
+    "h": 108,
     "oa": "https://openalex.org/S23735784",
     "link": ""
   },
@@ -27061,7 +27062,7 @@ export const journals = [
     "subs": [
       {
         "y": 2016,
-        "n": 259
+        "n": 248
       },
       {
         "y": 2017,
@@ -27077,7 +27078,7 @@ export const journals = [
       },
       {
         "y": 2020,
-        "n": 146
+        "n": 145
       },
       {
         "y": 2021,
@@ -27101,7 +27102,7 @@ export const journals = [
       }
     ],
     "cites": 0.3,
-    "h": 53,
+    "h": 54,
     "oa": "https://openalex.org/S27349033",
     "link": ""
   },
@@ -27622,7 +27623,7 @@ export const journals = [
       }
     ],
     "cites": 29.3,
-    "h": 613,
+    "h": 614,
     "oa": "https://openalex.org/S199944782",
     "link": "https://dblp.org/db/journals/pami/index.html"
   },
@@ -27639,7 +27640,7 @@ export const journals = [
     "subs": [
       {
         "y": 2016,
-        "n": 179
+        "n": 178
       },
       {
         "y": 2017,
@@ -27679,7 +27680,7 @@ export const journals = [
       }
     ],
     "cites": 8.5,
-    "h": 253,
+    "h": 254,
     "oa": "https://openalex.org/S118988714",
     "link": "https://dblp.org/db/journals/jmlr/index.html"
   },
@@ -27793,7 +27794,7 @@ export const journals = [
       }
     ],
     "cites": 7.6,
-    "h": 325,
+    "h": 326,
     "oa": "https://openalex.org/S196139623",
     "link": "https://dblp.org/db/journals/ai/index.html"
   },
@@ -27849,7 +27850,7 @@ export const journals = [
         "n": 133
       }
     ],
-    "cites": 9.5,
+    "cites": 9.6,
     "h": 199,
     "oa": "https://openalex.org/S139930977",
     "link": "https://dblp.org/db/journals/jair/index.html"

@@ -3,7 +3,7 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-12-22.
+// Built 2026-12-23.
 export const destinations = {
  "items": [
   {
@@ -2719,7 +2719,7 @@ export const destinations = {
    "core": "B",
    "sub": "DS",
    "deadline": "2026-12-22",
-   "open": true,
+   "open": false,
    "link": "https://www.ets2027.co.uk/",
    "q": "london, uk london united kingdom ",
    "field": "Theology",
@@ -3552,8 +3552,8 @@ export const destinations = {
    "ccf": "A",
    "core": "A*",
    "sub": "AI",
-   "deadline": "",
-   "open": false,
+   "deadline": "2027-03-11",
+   "open": true,
    "link": "https://iccv.thecvf.com/Conferences/2027",
    "q": "hong kong, china hong kong hong kong ",
    "field": "AI · ML · Data Mining",
@@ -3857,7 +3857,7 @@ export const destinations = {
    "ccf": "B",
    "core": "A",
    "sub": "CG",
-   "deadline": "2026-12-30",
+   "deadline": "2027-01-10",
    "open": true,
    "link": "https://2027.ieeeicme.org/",
    "q": "xiamen, china xiamen china ",
@@ -6377,7 +6377,7 @@ export const destinations = {
    "core": "B",
    "sub": "NW",
    "deadline": "2026-12-22",
-   "open": true,
+   "open": false,
    "link": "https://secon2027.ieee-secon.org/",
    "q": "lisbon, portugal lisbon portugal ",
    "field": "Networking",
