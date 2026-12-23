@@ -879,7 +879,7 @@ export const trends = {
    "built": "2026-12-09"
   },
   "control": {
-   "total": 4345,
+   "total": 4360,
    "journals": 8,
    "confs": [
     "CDC",
@@ -891,15 +891,15 @@ export const trends = {
      "label": "multi-agent systems",
      "id": "multi-agent-systems",
      "n": 298,
-     "share": 6.9,
+     "share": 6.8,
      "growth": 0,
      "papers": 10
     },
     {
      "label": "model predictive control",
      "id": "model-predictive-control",
-     "n": 164,
-     "share": 3.8,
+     "n": 163,
+     "share": 3.7,
      "growth": -5,
      "papers": 10
     },
@@ -908,21 +908,21 @@ export const trends = {
      "id": "nonlinear-systems",
      "n": 157,
      "share": 3.6,
-     "growth": 3,
+     "growth": 4,
      "papers": 10
     },
     {
      "label": "control barrier functions",
      "id": "control-barrier-functions",
-     "n": 138,
+     "n": 139,
      "share": 3.2,
-     "growth": 46,
+     "growth": 49,
      "papers": 10
     },
     {
      "label": "optimal control",
      "id": "optimal-control",
-     "n": 135,
+     "n": 136,
      "share": 3.1,
      "growth": -1,
      "papers": 10
@@ -930,7 +930,7 @@ export const trends = {
     {
      "label": "data-driven control",
      "id": "data-driven-control",
-     "n": 127,
+     "n": 128,
      "share": 2.9,
      "growth": 19,
      "papers": 10
@@ -938,57 +938,57 @@ export const trends = {
     {
      "label": "state estimation",
      "id": "state-estimation",
-     "n": 119,
-     "share": 2.7,
-     "growth": -14,
+     "n": 121,
+     "share": 2.8,
+     "growth": -13,
      "papers": 10
     },
     {
      "label": "distributed optimization",
      "id": "distributed-optimization",
-     "n": 115,
-     "share": 2.6,
-     "growth": -4,
+     "n": 117,
+     "share": 2.7,
+     "growth": -1,
      "papers": 10
     },
     {
      "label": "distributed control",
      "id": "distributed-control",
-     "n": 109,
+     "n": 111,
      "share": 2.5,
-     "growth": -14,
+     "growth": -12,
      "papers": 10
     },
     {
      "label": "event-triggered control",
      "id": "event-triggered-control",
-     "n": 107,
-     "share": 2.5,
+     "n": 106,
+     "share": 2.4,
      "growth": 12,
      "papers": 10
     },
     {
      "label": "linear matrix inequalities",
      "id": "linear-matrix-inequalities",
-     "n": 102,
-     "share": 2.3,
-     "growth": -15,
+     "n": 104,
+     "share": 2.4,
+     "growth": -14,
      "papers": 10
     },
     {
      "label": "Lyapunov stability",
      "id": "lyapunov-stability",
-     "n": 101,
+     "n": 99,
      "share": 2.3,
-     "growth": 1,
+     "growth": -1,
      "papers": 10
     },
     {
      "label": "stability analysis",
      "id": "stability-analysis",
-     "n": 95,
+     "n": 98,
      "share": 2.2,
-     "growth": -8,
+     "growth": -5,
      "papers": 10
     },
     {
@@ -996,7 +996,7 @@ export const trends = {
      "id": "linear-time-invariant-systems",
      "n": 89,
      "share": 2.0,
-     "growth": 4,
+     "growth": 2,
      "papers": 10
     },
     {
@@ -1004,31 +1004,39 @@ export const trends = {
      "id": "input-to-state-stability",
      "n": 88,
      "share": 2.0,
-     "growth": 12,
+     "growth": 10,
      "papers": 10
     },
     {
      "label": "adaptive control",
      "id": "adaptive-control",
-     "n": 83,
+     "n": 84,
      "share": 1.9,
-     "growth": -30,
+     "growth": -29,
      "papers": 10
     },
     {
      "label": "collision avoidance",
      "id": "collision-avoidance",
-     "n": 76,
-     "share": 1.7,
-     "growth": -1,
+     "n": 77,
+     "share": 1.8,
+     "growth": 0,
      "papers": 10
     },
     {
      "label": "parameter estimation",
      "id": "parameter-estimation",
-     "n": 73,
+     "n": 75,
      "share": 1.7,
-     "growth": -2,
+     "growth": 2,
+     "papers": 10
+    },
+    {
+     "label": "robust control",
+     "id": "robust-control",
+     "n": 72,
+     "share": 1.7,
+     "growth": -29,
      "papers": 10
     },
     {
@@ -1038,17 +1046,9 @@ export const trends = {
      "share": 1.6,
      "growth": -12,
      "papers": 10
-    },
-    {
-     "label": "robust control",
-     "id": "robust-control",
-     "n": 71,
-     "share": 1.6,
-     "growth": -29,
-     "papers": 10
     }
    ],
-   "built": "2026-11-23"
+   "built": "2026-12-23"
   },
   "dynsys": {
    "total": 2642,
