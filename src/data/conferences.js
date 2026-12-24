@@ -3,61 +3,8 @@
 // CORE ranks are cross-checked against the official CORE2023 export from
 // portal.core.edu.au. Acceptance rates and submission counts come from
 // github.com/Xovee/cs-conf-stats (main track only).
-// Built 2026-12-23.
+// Built 2026-12-24.
 export const ranked = [
-  {
-    "title": "WACV",
-    "desc": "IEEE/CVF Winter Conference on Applications of Computer Vision",
-    "area": "ai",
-    "sub": "AI",
-    "frank": "",
-    "ccf": "N",
-    "core": "A",
-    "coreVerified": true,
-    "nextDeadline": "2026-06-26",
-    "nextYear": 2027,
-    "nextAbstract": "",
-    "estimated": false,
-    "estFrom": "",
-    "rounds": [
-      {
-        "d": "2026-06-26",
-        "label": "First round",
-        "est": false,
-        "year": 2027,
-        "link": "https://wacv.thecvf.com/",
-        "abs": "2026-06-19"
-      },
-      {
-        "d": "2026-08-28",
-        "label": "Second round",
-        "est": false,
-        "year": 2027,
-        "link": "https://wacv.thecvf.com/",
-        "abs": "2026-08-21"
-      }
-    ],
-    "dblp": "wacv",
-    "csr": "",
-    "edition": "",
-    "best": "",
-    "link": "https://wacv.thecvf.com/",
-    "date": "Jan 6 - 8, 2027",
-    "place": "Disney Springs, Buena Vista, FL, USA",
-    "cc": "us",
-    "city": "Disney World, a Space Coast rocket launch, Cuban sandwiches in Ybor City",
-    "cycles": 2,
-    "roundLabels": [
-      "First round",
-      "Second round"
-    ],
-    "proceedings": "full",
-    "rates": [],
-    "subs": [],
-    "rateSrc": "",
-    "rateSlug": "",
-    "tier": 2
-  },
   {
     "title": "WISE",
     "desc": "International Conference on Web Information Systems Engineering",
@@ -3169,6 +3116,58 @@ export const ranked = [
     "rateSrc": "csc",
     "rateSlug": "usenix-security",
     "tier": 1
+  },
+  {
+    "title": "WACV",
+    "desc": "IEEE/CVF Winter Conference on Applications of Computer Vision",
+    "area": "ai",
+    "sub": "AI",
+    "frank": "",
+    "ccf": "N",
+    "core": "A",
+    "coreVerified": true,
+    "nextDeadline": "2026-08-28",
+    "nextYear": 2027,
+    "nextAbstract": "",
+    "estimated": false,
+    "estFrom": "",
+    "rounds": [
+      {
+        "d": "2026-08-28",
+        "label": "Second round",
+        "est": false,
+        "year": 2027,
+        "link": "https://wacv.thecvf.com/",
+        "abs": "2026-08-21"
+      },
+      {
+        "d": "2027-07-18",
+        "label": "First round",
+        "est": true,
+        "from": "2025-07-18",
+        "abs": "2027-07-11"
+      }
+    ],
+    "dblp": "wacv",
+    "csr": "",
+    "edition": "",
+    "best": "",
+    "link": "https://wacv.thecvf.com/",
+    "date": "Jan 6 - 8, 2027",
+    "place": "Disney Springs, Buena Vista, FL, USA",
+    "cc": "us",
+    "city": "Disney World, a Space Coast rocket launch, Cuban sandwiches in Ybor City",
+    "cycles": 2,
+    "roundLabels": [
+      "First round",
+      "Second round"
+    ],
+    "proceedings": "full",
+    "rates": [],
+    "subs": [],
+    "rateSrc": "",
+    "rateSlug": "",
+    "tier": 2
   },
   {
     "title": "PacificVis",
