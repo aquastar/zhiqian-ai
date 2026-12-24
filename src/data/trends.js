@@ -1051,7 +1051,7 @@ export const trends = {
    "built": "2026-12-23"
   },
   "dynsys": {
-   "total": 2642,
+   "total": 2646,
    "journals": 5,
    "confs": [],
    "missing": [],
@@ -1061,15 +1061,15 @@ export const trends = {
      "id": "bifurcation-analysis",
      "n": 99,
      "share": 3.7,
-     "growth": 36,
+     "growth": 37,
      "papers": 10
     },
     {
      "label": "chaotic dynamics",
      "id": "chaotic-dynamics",
      "n": 78,
-     "share": 3.0,
-     "growth": -4,
+     "share": 2.9,
+     "growth": -5,
      "papers": 10
     },
     {
@@ -1077,7 +1077,7 @@ export const trends = {
      "id": "hopf-bifurcation",
      "n": 65,
      "share": 2.5,
-     "growth": 3,
+     "growth": 4,
      "papers": 10
     },
     {
@@ -1093,7 +1093,7 @@ export const trends = {
      "id": "bifurcation",
      "n": 60,
      "share": 2.3,
-     "growth": 3,
+     "growth": 4,
      "papers": 10
     },
     {
@@ -1107,9 +1107,9 @@ export const trends = {
     {
      "label": "multistability",
      "id": "multistability",
-     "n": 57,
-     "share": 2.2,
-     "growth": 15,
+     "n": 56,
+     "share": 2.1,
+     "growth": 13,
      "papers": 10
     },
     {
@@ -1131,9 +1131,9 @@ export const trends = {
     {
      "label": "chaos",
      "id": "chaos",
-     "n": 45,
+     "n": 44,
      "share": 1.7,
-     "growth": 55,
+     "growth": 52,
      "papers": 10
     },
     {
@@ -1148,7 +1148,7 @@ export const trends = {
      "label": "exact solutions",
      "id": "exact-solutions",
      "n": 41,
-     "share": 1.6,
+     "share": 1.5,
      "growth": -17,
      "papers": 10
     },
@@ -1165,7 +1165,7 @@ export const trends = {
      "id": "event-triggered-control",
      "n": 39,
      "share": 1.5,
-     "growth": 101,
+     "growth": 102,
      "papers": 10
     },
     {
@@ -1181,7 +1181,7 @@ export const trends = {
      "id": "limit-cycles",
      "n": 38,
      "share": 1.4,
-     "growth": 8,
+     "growth": 9,
      "papers": 10
     },
     {
@@ -1189,7 +1189,7 @@ export const trends = {
      "id": "parameter-estimation",
      "n": 37,
      "share": 1.4,
-     "growth": -10,
+     "growth": -12,
      "papers": 10
     },
     {
@@ -1213,11 +1213,11 @@ export const trends = {
      "id": "reaction-diffusion-systems",
      "n": 36,
      "share": 1.4,
-     "growth": 6,
+     "growth": 7,
      "papers": 10
     }
    ],
-   "built": "2026-11-24"
+   "built": "2026-12-24"
   },
   "complex": {
    "total": 941,
