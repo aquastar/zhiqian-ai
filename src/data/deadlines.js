@@ -64,6 +64,8 @@ export const deadlines = [
     { d: 20, name: 'NSF CICI', kind: 'nsf' },
     { d: 31, name: 'NSF CISE Core eligible again', kind: 'nsf', star: true },
     { d: 15, name: 'NIH Temporal Knowledge Graph Challenge submission', kind: 'nih', href: 'https://work.crowdplat.com/challenge/nih-temporal-knowledge-graph-challenge' },
+    { d: 19, name: 'CNS 2027 late-breaking poster abstract (midnight AoE, members only, $100, regular deadline closed Nov 3)', kind: 'paper', href: 'https://www.cogneurosociety.org/submit-a-poster/' },
+    { d: 27, name: 'SfN Neuroscience 2027 session proposals: symposium, minisymposium, workshops (5 PM EST)', kind: 'paper', href: 'https://www.sfn.org/meetings/neuroscience-2027/general-information/dates-and-deadlines' },
   ]},
   { month: 'Feb 2027', y: 2027, m: 1, items: [
     { d: 7, name: 'KDD 2027 Cycle 2 research track abstract', kind: 'paper', est: true, href: 'https://kdd2027.kdd.org/research-track-call-for-papers/', star: true },
@@ -92,6 +94,10 @@ export const deadlines = [
     { d: 26, name: 'ACM-BCB 2027 full paper, research and industry tracks (11:59 PM AoE, Boston Aug 10 to 13)', kind: 'paper', href: 'https://acm-bcb.org/research.php' },
     { d: 9, name: 'ISMIR 2027 abstract (tentative)', kind: 'paper', href: 'https://ismir2027.ismir.net/', star: true },
     { d: 16, name: 'ISMIR 2027 full paper (tentative)', kind: 'paper', href: 'https://ismir2027.ismir.net/', star: true },
+    { d: 20, name: 'CNS 2027 Annual Meeting, Cognitive Neuroscience Society, Boston (Mar 20 to 23)', kind: 'paper', href: 'https://www.cogneurosociety.org/annual-meeting' },
+  ]},
+  { month: 'May 2027', y: 2027, m: 4, items: [
+    { d: 25, name: 'SfN Neuroscience 2027 abstract (5 PM EDT, opens May 11, Chicago Oct 23 to 27)', kind: 'paper', href: 'https://www.sfn.org/meetings/neuroscience-2027/general-information/dates-and-deadlines' },
   ]},
   { month: 'Jun 2027', y: 2027, m: 5, items: [
     { d: 2, name: 'ISMIR 2027 notification (tentative)', kind: 'paper', href: 'https://ismir2027.ismir.net/' },
@@ -99,10 +105,14 @@ export const deadlines = [
   { month: 'Jul 2027', y: 2027, m: 6, items: [
     { d: 19, name: 'SIGIR 2027 conference, San Jose (Jul 19 to 24)', kind: 'paper', href: 'https://sigir2027.org/' },
   ]},
+  { month: 'Aug 2027', y: 2027, m: 7, items: [
+    { d: 12, name: 'SfN Neuroscience 2027 late-breaking abstract (opens Aug 5)', kind: 'paper', href: 'https://www.sfn.org/meetings/neuroscience-2027/general-information/dates-and-deadlines' },
+  ]},
   { month: 'Sep 2027', y: 2027, m: 8, items: [
     { d: 6, name: 'ISMIR 2027 conference, London, Queen Mary (Sep 6 to 10)', kind: 'paper', href: 'https://ismir2027.ismir.net/' },
   ]},
   { month: 'Oct 2027', y: 2027, m: 9, items: [
+    { d: 23, name: 'SfN Neuroscience 2027, Society for Neuroscience Annual Meeting, Chicago, McCormick Place (Oct 23 to 27)', kind: 'paper', href: 'https://www.sfn.org/meetings/neuroscience-2027' },
     { d: 29, name: 'SANE 2027, Speech and Audio in the Northeast (date not announced, usually late Oct or early Nov, alternates Boston and New York)', kind: 'paper', est: true, href: 'https://groups.google.com/g/nemisig' },
   ]},
 ];
