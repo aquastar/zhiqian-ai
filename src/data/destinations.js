@@ -3,7 +3,7 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-12-24.
+// Built 2026-12-25.
 export const destinations = {
  "items": [
   {
@@ -536,7 +536,7 @@ export const destinations = {
    "dest": "Southeast Asia",
    "icon": "leaf",
    "ccf": "B",
-   "core": "A*",
+   "core": "A",
    "sub": "AI",
    "deadline": "2026-12-11",
    "open": false,
@@ -546,12 +546,12 @@ export const destinations = {
    "group": "computing",
    "honors": [
     {
-     "t": "CORE A*",
-     "k": "core-as"
-    },
-    {
      "t": "CCF B",
      "k": "ccf-b"
+    },
+    {
+     "t": "CORE A",
+     "k": "core-a"
     }
    ],
    "lat": 21.0283,
@@ -1643,6 +1643,38 @@ export const destinations = {
    "lon": 4.8925
   },
   {
+   "title": "CIKM",
+   "desc": "ACM International Conference on Information and Knowledge Management",
+   "year": 2027,
+   "place": "International Convention Centre Sydney, Sydney, Australia",
+   "date": "November 1-5, 2027",
+   "city": "Sydney",
+   "country": "Australia",
+   "dest": "Australia & NZ",
+   "icon": "kiwi-bird",
+   "ccf": "B",
+   "core": "A",
+   "sub": "DB",
+   "deadline": "",
+   "open": false,
+   "link": "https://cikm2027.org/",
+   "q": "international convention centre sydney, sydney, australia sydney australia ",
+   "field": "AI · ML · Data Mining",
+   "group": "computing",
+   "honors": [
+    {
+     "t": "CCF B",
+     "k": "ccf-b"
+    },
+    {
+     "t": "CORE A",
+     "k": "core-a"
+    }
+   ],
+   "lat": -33.8752,
+   "lon": 151.1997
+  },
+  {
    "title": "CNS",
    "desc": "Cognitive Neuroscience Society Annual Meeting",
    "year": 2027,
@@ -2624,6 +2656,34 @@ export const destinations = {
    "lon": 103.8195
   },
   {
+   "title": "ER",
+   "desc": "International Conference on Conceptual Modeling",
+   "year": 2027,
+   "place": "Guimarães, Portugal",
+   "date": "October 19-22, 2027",
+   "city": "Guimarães",
+   "country": "Portugal",
+   "dest": "Spain & Portugal",
+   "icon": "sun",
+   "ccf": "C",
+   "core": "N",
+   "sub": "DB",
+   "deadline": "",
+   "open": false,
+   "link": "https://er2027.dsi.uminho.pt/",
+   "q": "guimarães, portugal guimarães portugal ",
+   "field": "AI · ML · Data Mining",
+   "group": "computing",
+   "honors": [
+    {
+     "t": "CCF C",
+     "k": "ccf-c"
+    }
+   ],
+   "lat": 41.4418,
+   "lon": -8.2956
+  },
+  {
    "title": "ESORICS",
    "desc": "European Symposium on Research in Computer Security",
    "year": 2027,
@@ -2865,7 +2925,7 @@ export const destinations = {
    "desc": "European Conference on Computer Systems",
    "year": 2027,
    "place": "Rabat, Morocco",
-   "date": "April 19-23, 2027",
+   "date": "April 19-22, 2027",
    "city": "Rabat",
    "country": "Morocco",
    "dest": "",
@@ -7372,6 +7432,38 @@ export const destinations = {
    "lon": 24.8557
   },
   {
+   "title": "WISE",
+   "desc": "International Conference on Web Information Systems Engineering",
+   "year": 2027,
+   "place": "Hangzhou, China",
+   "date": "November 1-5, 2027",
+   "city": "Hangzhou",
+   "country": "China",
+   "dest": "",
+   "icon": "",
+   "ccf": "B",
+   "core": "B",
+   "sub": "DB",
+   "deadline": "",
+   "open": false,
+   "link": "https://www.wise-conferences.org/2027/index.html",
+   "q": "hangzhou, china hangzhou china ",
+   "field": "AI · ML · Data Mining",
+   "group": "computing",
+   "honors": [
+    {
+     "t": "CCF B",
+     "k": "ccf-b"
+    },
+    {
+     "t": "CORE B",
+     "k": "core-b"
+    }
+   ],
+   "lat": 30.249,
+   "lon": 120.2052
+  },
+  {
    "title": "World Sleep",
    "desc": "World Sleep Congress",
    "year": 2027,
@@ -7784,7 +7876,7 @@ export const destinations = {
   {
    "name": "Spain & Portugal",
    "icon": "sun",
-   "n": 10
+   "n": 11
   },
   {
    "name": "Netherlands",
@@ -7809,7 +7901,7 @@ export const destinations = {
   {
    "name": "Australia & NZ",
    "icon": "kiwi-bird",
-   "n": 8
+   "n": 9
   },
   {
    "name": "South America",
