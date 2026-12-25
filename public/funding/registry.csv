@@ -7,7 +7,7 @@ first_seen_date,sponsor,program,deadline,url
 2026-10-09,ONR,FY2027 Young Investigator Program N0001426SF004,2026-10-30,https://www.onr.navy.mil/work-with-us/funding-opportunities/fiscal-year-fy-2027-young-investigator-program-yip
 2026-10-09,AFOSR,FY2027 YIP FA955026S0003,2026-12-11,https://simpler.grants.gov/opportunity/c342c01d-4f34-440f-8bb2-4bdd4d763df0
 2026-10-09,DOE SC,FY2027 Open Call DE-FOA-0003665,rolling to 2027-09-30,https://science.osti.gov/grants/FOAs/FOAs/2027/DE-FOA-0003665
-2026-10-09,DOE SC,Genesis Mission Graduate Fellowship DE-FOA-0003673,LOI 2026-11-09,https://science.osti.gov/grants/FOAs/FOAs/2027/DE-FOA-0003673
+2026-10-09,DOE SC,Genesis Mission Graduate Fellowship DE-FOA-0003673,"LOI 2026-11-09 (passed), full application 2027-01-12 11:59 PM ET",https://science.osti.gov/grants/FOAs/FOAs/2027/DE-FOA-0003673
 2026-10-09,DARPA IPTO,Office-Wide BAA HR001126S0011,abstract rolling to 2027-06-22 2 PM,https://simpler.grants.gov/opportunity/4ec76651-17d7-47fd-ac5e-377e8673b3a4
 2026-10-09,DARPA IPTO,Intrinsic Market Resilience DARPA-PS-26-138,2026-12-07 2 PM ET,https://www.darpa.mil/research/programs/intrinsic-market-resilience-imr
 2026-10-09,DARPA DSO,Office-Wide BAA HR001126S0015,rolling to 2027-08-27,https://simpler.grants.gov/opportunity/1903b420-64ef-4f26-a4c1-c857d4de4f00
@@ -57,14 +57,14 @@ first_seen_date,sponsor,program,deadline,url
 2026-10-14,NSF,NAIRR Pilot resource requests,"rolling, monthly 15th",https://nairrpilot.org/opportunities/allocations
 2026-10-14,Thinking Machines,Tinker Research Grants,rolling,https://thinkingmachines.ai/news/tinker-research-and-teaching-grants/
 2026-10-14,Anthropic,Fellows Program,"rolling (listed posting now 404, current postings jobs/5183044008 and siblings)",https://job-boards.greenhouse.io/anthropic/jobs/5023394008
-2026-10-14,Anthropic,AI for Science API credits,monthly review 2026-11-02,https://support.claude.com/en/articles/11199177-anthropics-ai-for-science-program
+2026-10-14,Anthropic,AI for Science API credits,"monthly review, first Monday (next 2027-01-04)",https://support.claude.com/en/articles/11199177-anthropics-ai-for-science-program
 2026-10-14,Alzheimer's Association,BFDN Bridge Funding,LOI 2026-10-30,https://www.alz.org/research/for_researchers/grants/types-of-grants
 2026-10-14,Alzheimer's Association,PTC-EM-AI,"LOI 2026-10-20 (passed), full by invitation 2027-01-05 5 PM ET (Jan 7 for ISTAART members)",https://www.alz.org/research/for_researchers/grants/types-of-grants
 2026-10-14,AFRL RI,Knowledge Discovery BAA FA8750-24-S-7006,FY27 white paper 2026-11-30,https://govcontractfinder.com/contracts/automated-processes-for-knowledge-discovery-and-information--FA875024S7006
 2026-10-14,ONR,Long Range BAA N0001425SB001,2026-12-31,https://www.onr.navy.mil/work-with-us/funding-opportunities/fy25-long-range-broad-agency-announcement-baa-navy-and-marine
 2026-10-14,AFOSR,Open BAA FA955026S0001,rolling,https://simpler.grants.gov/opportunity/de479d2e-aad1-466a-acc3-d5d11cf7918d
 2026-10-14,ARL ARO,Foundational Research BAA W911NF-23-S-0001,to 2027-11-20,https://simpler.grants.gov/opportunity/5e185327-5f25-4c09-889a-43615e1f54da
-2026-10-14,AMD,AI and HPC Cluster allocation,2026-11-15,https://www.amd.com/en/corporate/university-program/ai-hpc-cluster.html
+2026-10-14,AMD,AI and HPC Cluster allocation,"rolling, quarterly review (current window 2026-11-16 to 2027-02-15, decision 2027-03-15)",https://www.amd.com/en/corporate/university-program/ai-hpc-cluster.html
 2026-10-14,EA Funds,Transformative AI Fund,rolling,https://funds.effectivealtruism.org/funds/transformative-ai
 2026-10-14,UR CTSI,Pilot Studies TS01,LOI 2026-10-26,https://www.urmc.rochester.edu/clinical-translational-science-institute/funding/request-for-applications-pilot-studies
 2026-10-14,NIH NIDCD,Translational R01 RFA-DC-25-002,2027-02-12 (also 2027-10-12),https://grants.nih.gov/grants/guide/rfa-files/RFA-DC-25-002.html
@@ -96,7 +96,7 @@ first_seen_date,sponsor,program,deadline,url
 2026-10-14,Cisco Research,Semiconductor Reliability RFP,rolling,https://research.cisco.com/open-rfps/semiconductor-reliability
 2026-10-14,NIST CHIPS,CRDO BAA 2025-NIST-CHIPS-CRDO-01,"closed 2026-09-15, expected Nov 2026 reopening not yet posted on grants.gov as of 2026-12-18",https://www.nist.gov/chips/chips-rd-funding-opportunities
 2026-10-14,ORAU,Powe Junior Faculty Awards 2027 (limited),2027-01-06,https://www.orau.org/partnerships/grant-programs/powe/index.html
-2026-10-14,Humboldt,Research Fellowship experienced,opens 2026-11-15,https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship
+2026-10-14,Humboldt,Research Fellowship experienced,"closed (November 2026 call reached 800 cap), next call opens 2027-03-15",https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship
 2026-10-14,Brain Research Foundation,2027 Seed Grant (limited),"LOI TBD (round opened 2026-08-07, invited institutions only)",https://www.thebrf.org/seed-grants/
 2026-10-14,Iliad,2026 RFP,none stated,https://www.iliad.ac/opportunity/2026-request-for-proposals
 2026-10-14,GTR Foundation,AI Safety Fund,"closed, not accepting applications",https://www.gtr-foundation.org/gtr-ai-safety-fund
@@ -116,25 +116,25 @@ first_seen_date,sponsor,program,deadline,url
 2026-10-14,Simons Foundation,Scientific Software Faculty Award and Fellows-to-Faculty 2027,"2027-01-21, 2027-01-13",https://www.simonsfoundation.org/funding-opportunities/
 2026-10-14,ARIA,Precision Mitochondria RFP,2026-11-09,https://aria.org.uk/opportunity-spaces/programmable-physiology/precision-mitochondria/funding
 2026-10-14,Blavatnik,"National Awards 2027 (limited, unverified)",2026-12-02,https://blavatnikawards.org/
-2026-10-14,Oticon Foundation,research grants (unverified),rolling,https://www.williamdemantfonden.dk/how-to-apply
+2026-10-14,Oticon Foundation,research grants (unverified),"rolling (William Demant Fonden, PhD stipends typically 12-01)",https://www.williamdemantfonden.dk/how-to-apply
 2026-10-14,NSF,X-Labs future topics RFI,2026-10-30,https://www.nsf.gov/news/nsf-announces-3-additional-topics-part-nsf-x-labs-initiative
 2026-10-14,NIH NIDCD,Strategic Plan 2028 to 2032 RFI,2026-10-26,https://www.federalregister.gov/documents/2026/08/25/2026-17311/request-for-information-rfi-request-for-information-on-new-and-emerging-areas-of-science-relevant-to
 2026-10-14,NSF,SINI under PCLNet (announced),TBD,https://www.nsf.gov/news/nsf-lays-foundation-next-generation-technologies-support
 2026-10-14,DARPA NSF,AI Forge (no solicitation yet),none,https://www.darpa.mil/research/programs/ai-forge
 2026-10-14,NIH Common Fund,DP2 New Innovator RFA-RM-28-002 (forecast),est 2027-08-19,https://simpler.grants.gov/opportunity/469a39ab-1b4c-471e-b612-5e979f656f27
-2026-10-14,NIH NIBIB,Trailblazer R21 reissue FOR-EB-26-001 (forecast),TBD,https://simpler.grants.gov/opportunity/9f06c317-b398-4482-89b1-57bcf35363f3
+2026-10-14,NIH NIBIB,Trailblazer R21 reissue FOR-EB-26-001 (forecast),"closed (PAR-27-120 archived 2026-10-27, reissue not posted)",https://simpler.grants.gov/opportunity/9f06c317-b398-4482-89b1-57bcf35363f3
 2026-10-14,NIH Common Fund,Bridge2AI Stage 2 RFA-RM-28-010 (forecast),est 2027-03-01,https://simpler.grants.gov/opportunity/602cbc1a-d601-44f1-90d7-e6914ba594a6
-2026-10-14,NIH NIA,Precision Aging RFA-AG-26-022 (forecast),TBD,https://simpler.grants.gov/opportunity/b19c89bb-baf4-4121-a24f-28891f9b1111
-2026-10-14,NIH NIA,Digital Health ADRD U54 RFA-AG-27-002 (forecast),TBD,https://simpler.grants.gov/opportunity/e4a95157-fd31-4a44-96ef-cfa0f95ec39c
-2026-10-14,DOE SC,Genesis Mission FY27 Phase I and II competition (expected),TBD,https://simpler.grants.gov/opportunity/0228b895-9cb3-4160-8acc-58709e75c3c7
+2026-10-14,NIH NIA,Precision Aging RFA-AG-26-022 (forecast),"forecast, est. due 2026-10-06 passed, NOFO not posted",https://simpler.grants.gov/opportunity/b19c89bb-baf4-4121-a24f-28891f9b1111
+2026-10-14,NIH NIA,Digital Health ADRD U54 RFA-AG-27-002 (forecast),"forecast, est. due 2026-05-25 passed, NOFO not posted",https://simpler.grants.gov/opportunity/e4a95157-fd31-4a44-96ef-cfa0f95ec39c
+2026-10-14,DOE SC,Genesis Mission FY27 Phase I and II competition (expected),"rolling to 2027-09-30 (DE-FOA-0003612 open, FY27 second Phase I and II competition by amendment planned)",https://simpler.grants.gov/opportunity/0228b895-9cb3-4160-8acc-58709e75c3c7
 2026-10-14,Genesis Mission Consortium,industry compute pledges (no route yet),none,https://www.nextgov.com/artificial-intelligence/2026/10/white-house-unveils-billions-investments-genesis-mission/416517/
-2026-10-14,DARPA,YFA 2027 (not yet posted),2026-11-06 (unverified),https://www.darpa.mil/work-with-us/for-universities/young-faculty-award
-2026-10-14,Empire AI,next compute allocation RFP (expected),TBD,https://docs.ccr.buffalo.edu/en/latest/howto/empireai/
-2026-10-14,FNIH,Music as Medicine (2026 closed),next cycle TBD,https://fnih.org/our-programs/powering-science/music-as-medicine/
-2026-10-14,Unconventional AI,Unconventional Grant (2026 closed),next cycle TBD,https://unconv.ai/grant/
+2026-10-14,DARPA,YFA 2027 (not yet posted),none (Cycle 2 solicitation not posted),https://www.darpa.mil/work-with-us/for-universities/young-faculty-award
+2026-10-14,Empire AI,next compute allocation RFP (expected),"closed (early 2026 round), next allocation RFP expected, not announced",https://docs.ccr.buffalo.edu/en/latest/howto/empireai/
+2026-10-14,FNIH,Music as Medicine (2026 closed),"closed (2026 nominations), next cycle TBD",https://fnih.org/our-programs/powering-science/music-as-medicine/
+2026-10-14,Unconventional AI,Unconventional Grant (2026 closed),"closed (2026 cycle ended, pre-proposal was 2026-05-15), next cycle TBD",https://unconv.ai/grant/
 2026-10-16,PCORI,Improving Methods for Conducting Patient-Centered CER Cycle 1 2027,LOI 2027-01-06,https://www.pcori.org/funding-opportunities/announcement/improving-methods-conducting-patient-centered-comparative-clinical-effectiveness-research-pcori-funding-announcement-cycle-1-2027
 2026-10-16,Simons Foundation,Targeted Grants in MPS,rolling LOI,https://www.simonsfoundation.org/funding-opportunities/
-2026-10-16,Coefficient Giving,Navigating Transformative AI rolling funds (Technical AI Safety RFP closed),rolling,https://coefficientgiving.org/funds/navigating-transformative-ai/
+2026-10-16,Coefficient Giving,Navigating Transformative AI rolling funds (Technical AI Safety RFP closed),"rolling (capacity building RFP), technical AI safety RFP none open, governance RFP closed 2026-01-25",https://coefficientgiving.org/funds/navigating-transformative-ai/
 2026-10-16,NSF,"X-Labs Computation at the Limit of Physics and From Sequence to Function (limited, not open)",BU internal 2026-11-11,https://www.nsf.gov/news/nsf-announces-3-additional-topics-part-nsf-x-labs-initiative
 2026-10-16,NIH Common Fund,PRIMED-AI RFA-RM-27-013 and RFA-RM-27-012,2026-10-19,https://simpler.grants.gov/opportunity/360c4588-1512-4fa4-9b61-52a3f1d6c368
 2026-10-16,NYS ESD,Downstate Semiconductor Chip Design Center RFA (partner only),concept 2026-10-26,https://esd.ny.gov/doing-business-ny/requests-proposals/downstate-semiconductor-chip-design-center-rfa
@@ -160,14 +160,14 @@ first_seen_date,sponsor,program,deadline,url
 2026-10-16,NYS ESD NYSTAR,NY Global Entrepreneurs Program Round 2,TBD,https://esd-nystar.submittable.com/submit
 2026-10-16,Arnold Ventures,Criminal Justice causal research RFP,none,https://www.arnoldventures.org/grants
 2026-10-16,"Mellon, McKnight","Emerging Faculty Leaders, Scholar Awards (unverified)","2026-12-01, 2026-11-03",https://research.fas.harvard.edu/current-opportunities
-2026-10-16,ARPA-H,ASCENT-IBO ARPA-H-SN-26-158 (unverified),TBD,https://arpa-h.gov/explore-funding/initiatives-and-sprints/ascent-ibo/faqs
+2026-10-16,ARPA-H,ASCENT-IBO ARPA-H-SN-26-158 (unverified),closed (solution summary 2026-10-15),https://arpa-h.gov/explore-funding/initiatives-and-sprints/ascent-ibo/faqs
 2026-10-16,AFAR,Beeson K76,2026-11-10,https://www.afar.org/funding-opportunities
 2026-10-16,ONR,DoN HBCU/MI N0001426SF001,2026-12-11,https://www.onr.navy.mil/work-with-us/funding-opportunities/announcements
 2026-10-16,CDC,1CDP Innovation Challenge,2026-10-28,https://www.usa.gov/challenges/1cdp-innovation-challenge
 2026-10-16,USDA NIFA,"SBIR II, HSI, 1890, Citrus, Tribal, NLGCA NOFOs",2026-11-02 to 12-03,https://www.nifa.usda.gov/grants/funding-opportunities
 2026-10-16,Lloyd's Register Foundation,NEST small grants,n/a,https://www.lrfoundation.org.uk/calls-for-funding
-2026-10-16,ACL NIDILRR,"FY2027 forecasts incl RERC Blind Low Vision REGE-0313, KT DPKT-0310",TBD,https://simpler.grants.gov/search?query=NIDILRR
-2026-10-16,Schmidt Sciences,AI Interpretability program (no RFP yet),none,https://www.schmidtsciences.org/ai-interpretability/
+2026-10-16,ACL NIDILRR,"FY2027 forecasts incl RERC Blind Low Vision REGE-0313, KT DPKT-0310","forecast, est. due 2027-04-22 (REGE-0313)",https://simpler.grants.gov/search?query=NIDILRR
+2026-10-16,Schmidt Sciences,AI Interpretability program (no RFP yet),"none (no open call, inquiries by email)",https://www.schmidtsciences.org/ai-interpretability/
 2026-10-16,NSF,SINI under PCLNet (solicitation soon) and Open Knowledge Network,TBD,https://www.nsf.gov/news/nsf-lays-foundation-next-generation-technologies-support
 2026-10-23,DARPA DSO,Young Faculty Award 2027 DARPARA2701 (posted 2026-10-20),2027-01-13,https://simpler.grants.gov/opportunity/e2105ef4-a8d8-4849-97ec-7d075ed72a0e
 2026-10-23,NIA AITC network,AITC Annual National Research Award Competition AITC-ARA-27-001,"LOI 2026-11-16 (passed), full 2027-01-22 5 PM PT",https://aitcc.ai/rfa/aitc-ara-27-001
@@ -195,7 +195,7 @@ first_seen_date,sponsor,program,deadline,url
 2026-10-23,SIGNALS,"ESD NeuroCatalyst Fund, EPA Innovative Water Technology NOI, IARPA ARCADE, ACC Rock Island AI BAA W519TC-25-S-0001, NIDDK RFA-DK-28-116, NICHD RFA-HD-28-006, NCCIH RFA-AT-27-002, Anthropic Public Benefit Fund",none,https://esd.ny.gov/sites/default/files/media/document/NeuroCatalyst-Fund-Administrator-RFP.pdf
 2026-10-26,NIH via UCSF MDRN,U24 Music Networks Pilot Research Program AD/ADRD 2026 RFA,2026-11-20,https://mdrn.ucsf.edu/funding-opportunities
 2026-10-26,Arena,Academic Partnerships Program Fall 2026,2026-10-30,https://arena.ai/blog/academic-program-fall-2026
-2026-10-26,Griffiss Institute and AFRL/RI,"NSF supplement for graduate student intern at AFRL/RI, and AFRL/RI Fellowship senior track",rolling,https://www.griffissinstitute.org/information-institute/
+2026-10-26,Griffiss Institute and AFRL/RI,"NSF supplement for graduate student intern at AFRL/RI, and AFRL/RI Fellowship senior track","rolling (NSF supplement via NSF program manager), VFRP window 2026-10-15 to 2027-01-04",https://www.griffissinstitute.org/information-institute/
 2026-10-26,NSF CISE,PESOSE NSF 26-506 with DCL NSF 26-015 AI Agent Ecosystems,2027-03-02 5 PM local,https://www.nsf.gov/funding/opportunities/dcl-advancing-artificial-intelligence-ai-agent-ecosystems
 2026-10-26,NSF CISE,SaTC NSF 25-515,2027-01-25,https://simpler.grants.gov/opportunity/be60945c-b310-496b-aacd-b21483440fa2
 2026-10-26,AFRL RI,Foundations of Trusted Systems BAA FA875025S7001,open to 2028-12-05 (FY28 white papers recommended by 2027-09-03),https://simpler.grants.gov/opportunity/ff8fbbe7-3760-439d-bfbc-4b5de37295d6
@@ -204,11 +204,11 @@ first_seen_date,sponsor,program,deadline,url
 2026-10-26,DHS S&T,Long Range BAA LRBAA 24-01,rolling to 2029-05-31,https://dhs.gov/science-and-technology/st-lrbaa
 2026-10-26,DOT FAA,Aviation Research Grants Program 20-01,open to 2027-09-07,https://simpler.grants.gov/opportunity/721d5c2c-af72-4c33-8ce6-013b1e8ad59b
 2026-10-26,DOJ NIJ,Human Trafficking O-NIJ-2026-172799 and School Safety O-NIJ-2026-172796,"2026-11-16, 2026-11-23",https://nij.ojp.gov/funding/current
-2026-10-26,LLNL,Faculty Mini Sabbatical Program,none stated,https://st.llnl.gov/about-us/AEO/university-collaborations
+2026-10-26,LLNL,Faculty Mini Sabbatical Program,2027-01-15 (Summer 2027 call),https://st.llnl.gov/about-us/AEO/university-collaborations
 2026-10-26,Laude Institute,Slingshots request route,rolling,https://laude.org/slingshots
 2026-10-26,NIH NIBIB,NextTech R18 RFA-EB-28-004,2027-02-01 (also 2027-09-17),https://simpler.grants.gov/opportunity/50e5b762-c9bc-49bb-817e-ece3e37c28e6
 2026-10-26,NOAA NOS NCCOS,Coastal flood natural infrastructure NOAA-NOS-NCCOS-2026-32934,"LOI required 2026-11-09 (passed), full 2027-02-12",https://simpler.grants.gov/opportunity/d7849569-60f9-44bc-879c-d356b0460132
-2026-10-26,Paradigm 3,Research Fund,rolling,https://www.paradigm3.org/research/fund
+2026-10-26,Paradigm 3,Research Fund,rolling (email inquiry),https://www.paradigm3.org/research/fund
 2026-10-26,Center on Long-Term Risk,CLR Fund,rolling,https://longtermrisk.org/grantmaking/
 2026-10-26,IARPA,Solutions Marketplace,rolling,https://www.iarpa.gov/marketplace
 2026-10-26,AFOSR,Conference and Workshop Support FA955026S0002 (unverified),rolling to 2029-08-31 (number verified on grants.gov),https://simpler.grants.gov/search?query=FA955026S0002
@@ -220,7 +220,7 @@ first_seen_date,sponsor,program,deadline,url
 2026-10-27,SemEval 2027,"Task 7 CLaS Cross Lingual Alignment and Steering, and Task 3 Semantic Change",registration 2026-12-31,https://clas-semeval2027.github.io/clas.semeval2027/task/
 2026-10-27,UCSD ABKGroup and NVIDIA,ISPD 2027 Contest MCMM Post CTS Buffering and Sizing,"registration 2026-12-05, final 2027-03-20",https://github.com/ABKGroup/ISPD27-Contest
 2026-10-27,NIH NLM,SPARK dbGaP Challenge and SPARK PubMed/PMC Challenge,"code 2027-01-15, submissions 2027-01-18 to 2027-01-31",https://www.nih.gov/challenges/semantic-precision-ai-retrieval-knowledge-spark-dbgap-challenge
-2026-10-27,NIH NIMHD SCHARE,"Whole Person Data Integration (reg 2026-11-23), Digital Twins and Synthetic Data (reg 2027-02-19), Smart Devices and Sensing (reg 2026-12-18)",see dates,https://www.nih.gov/challenges
+2026-10-27,NIH NIMHD SCHARE,"Whole Person Data Integration (reg 2026-11-23), Digital Twins and Synthetic Data (reg 2027-02-19), Smart Devices and Sensing (reg 2026-12-18)","Whole Person submission 2027-01-22 (registration closed 2026-11-23), Digital Twins registration 2027-02-19 and Phase I proposal 2027-04-19, Smart Devices registration closed 2026-12-18 (proposal 2027-02-15)",https://www.nih.gov/challenges
 2026-10-27,NIH NCATS,Real World Evidence Innovation Challenge,registration 2027-02-02,https://www.nih.gov/challenges/real-world-evidence-innovation-challenge
 2026-10-27,NIH NIDDK,Kidney AI Discovery: From Nebulae to Nephrons,2027-04-29,https://www.nih.gov/challenges/kidney-artificial-intelligence-discovery-challenge-nebulae-nephrons
 2026-10-27,NIH DPCPSI,"Prize for Excellence in Disability Health Research 2026, and Advancing Inclusion of People with Disabilities in Clinical Research Challenge",2027-01-15,https://www.nih.gov/challenges/advancing-inclusion-people-disabilities-clinical-research-challenge
@@ -231,20 +231,20 @@ first_seen_date,sponsor,program,deadline,url
 2026-11-02,DARPA IPTO,Nassau Proposers Day DARPA-SN-27-08,"registration 2026-11-07, event 2026-12-10",https://www.darpa.mil/events/2026/proposers-day-nassau
 2026-11-02,DARPA IPTO,FastVacc RFI DARPA-SN-27-13 (unverified),2026-11-13,https://www.darpa.mil/rss/opportunities.xml
 2026-11-02,NOAA OAR CPO,SI/ML Innovation for Earth System Science and Hazard Resilience NOAA-OAR-CPO-2027-33392,"LOI 2026-11-17 (passed, optional), full 2027-02-09",https://simpler.grants.gov/opportunity/df29db0f-809b-40ad-9cbe-c7954b9e5cfd
-2026-11-02,Survival and Flourishing Fund,Rolling Application (Speculation Grants),rolling,https://survivalandflourishing.fund/2026/application
+2026-11-02,Survival and Flourishing Fund,Rolling Application (Speculation Grants),"rolling application open (2026 S-Process main round closed 2026-04-22, late applications roll to next round)",https://survivalandflourishing.fund/2026/application
 2026-11-02,Iliad,Open Call for Research Projects,rolling,https://www.iliad.ac/opportunity/open-call-fund-your-bet
 2026-11-02,Microsoft AI Economy Institute,AIEI Cohort 4 Open Call AI and Jobs,2026-12-31,https://www.microsoft.com/en-us/research/group/aiei/aiei-open-call-4/
 2026-11-02,Siemens EDA,Academic Partner Grant,not stated,https://www.siemens.com/en-us/company/academic-future-workforce/educators/eda-higher-education-software/
 2026-11-02,AFRL RI,ATA-AI BAA FA8750-24-S-7004 Amd 5 (unverified),FY27 white paper 2026-11-30,https://www.bwcoconsulting.com/fod/afrl-ata-ai-baa-fa8750-24-s-7004
 2026-11-02,NSF and BSF,NSF-BSF joint route,follows NSF dates,https://trdf.technion.ac.il/en/calls-for-proposals/nsf-bsf-programs/
 2026-11-02,NASA OSTEM,FY2027 EPSCoR Basic Research NNH27ZHA001C (EPSCoR states only),2027-02-01 11:59 PM ET,https://simpler.grants.gov/search?query=NNH27ZHA001C
-2026-11-02,Teach Access,Faculty Grants,not stated,https://www.teachaccess.org/initiatives/grants/faqs/
+2026-11-02,Teach Access,Faculty Grants,not stated on FAQ,https://www.teachaccess.org/initiatives/grants/faqs/
 2026-11-02,Mozilla Foundation,Fellowship 2027 to 2028 (unverified),LOI 2026-12-17,https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/
 2026-11-02,Cure Alzheimer's Fund,Letter of inquiry,rolling,https://curealz.org/the-research/grant-process/
 2026-11-02,Convergent Research,Ideas for Focused Research Organizations,anytime,https://www.convergentresearch.org/get-involved
 2026-11-02,American Academy of Audiology Foundation,Investigator Research Grant,2027-01-31,https://www.audiology.org/foundation/our-work/research-and-education/
-2026-11-02,DEVCOM Analysis Center,Applied Research BAA (unverified),about 2028-01,none
-2026-11-02,ACL NIDILRR,RERC RecTech HHS-2027-ACL-NIDILRR-REGE-0312 and other FY27 forecasts,TBD,https://simpler.grants.gov/search?query=NIDILRR
+2026-11-02,DEVCOM Analysis Center,Applied Research BAA (unverified),"2028-01-04 (W911NF-23-S-0003 open, verified on grants.gov)","not stated|whitepaper about 5 pp, full technical proposal no page limit stated|none"
+2026-11-02,ACL NIDILRR,RERC RecTech HHS-2027-ACL-NIDILRR-REGE-0312 and other FY27 forecasts,"forecast, est. due 2027-04-15 (REGE-0312)",https://simpler.grants.gov/search?query=NIDILRR
 2026-11-02,AFOSR and Taiwan NSTC,Frontiers in Materials and Nanostructures FA955027S0002,"white paper 2026-11-18 (passed), full by invitation 2027-02-19 11:59 PM ET",https://simpler.grants.gov/opportunity/d08645c9-6162-453f-84dc-92d4614dc711
 2026-11-02,NOAA NOS,FY2026 to 2028 BAA NOAA-NOS-MB-2027-33927,2028-09-30,https://simpler.grants.gov/search?query=NOAA-NOS-MB-2027-33927
 2026-11-02,DOE NETL,SCALED DE-FOA-0003641,2027-02-08 5 PM ET (concept paper required first),https://simpler.grants.gov/opportunity/f5ae758f-11a7-4897-81c2-553821ff2270
@@ -266,9 +266,9 @@ first_seen_date,sponsor,program,deadline,url
 2026-11-06,AFRL 711 HPW,CHEERS BAA FA238424S2233,"2027-09-30 (Open Period 1 white papers, FA238424S2334, umbrella MAA open to 2044-08-22)",https://simpler.grants.gov/search?query=FA238424S2233
 2026-11-06,AFRL RI Griffiss,Visiting Faculty Research Program FY27,2027-01-04,https://griffissinstitute.org/
 2026-11-06,Alfred P. Sloan Foundation,Exploratory Grantmaking in Technology LOI (unverified),rolling,https://sloan.org/programs/technology
-2026-11-06,BlueDot Impact,Rapid Grants,rolling,https://bluedot.org/grants
-2026-11-06,NSF TIP and UIDP,Industry-Integrated PhD Scholars NSF 2624416,rolling,https://uidp.org/i-phd-scholars/
-2026-11-06,Natural Hazards Center,Health and Extreme Weather Quick Response Award,rolling,https://hazards.colorado.edu/health-and-extreme-weather-research/call-for-proposals-4
+2026-11-06,BlueDot Impact,Rapid Grants,rolling (Orientation Fund by 2026-12-31),https://bluedot.org/grants
+2026-11-06,NSF TIP and UIDP,Industry-Integrated PhD Scholars NSF 2624416,2027-01-15 for Fall 2027 cohort (partnership application),https://uidp.org/i-phd-scholars/
+2026-11-06,Natural Hazards Center,Health and Extreme Weather Quick Response Award,rolling until funds exhausted,https://hazards.colorado.edu/health-and-extreme-weather-research/call-for-proposals-4
 2026-11-06,Lloyd's Register Foundation,Small Grants Programme,2026-12-14,https://www.lrfoundation.org.uk/
 2026-11-06,Open Technology Fund,Internet Freedom Fund,rolling,https://www.opentech.fund/funds/internet-freedom-fund/
 2026-11-06,Research!America,Public Engagement Content Awards and Civic Engagement Microgrants,2026-11-30 4 PM ET,https://www.researchamerica.org/civic-science/
@@ -376,3 +376,13 @@ first_seen_date,sponsor,program,deadline,url
 2026-12-18,NDIF and Northeastern,Looped Lens Challenge Phase 2 (opened 2026-12-09),Phase 2 close not stated,https://ndif.us/looped-lens-challenge/
 2026-12-18,NSF TIP,Quantum+X Grand Research Challenge (COMPETES),Phase 1 2027-04-09 11:59 PM ET,https://www.nsf.gov/funding/initiatives/grand-research-challenges/quantum-x
 2026-12-18,Mozilla Data Collective,Speaking Fast and Slow speech rate conversion (posting date unverified),2027-01-19 23:59 UTC,https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/
+2026-12-25,DOE Office of Science,"Early Career Research Program DE-FOA-0003666 (posted 2026-12-22, ASCR topic 2 Scalable Scientific SI)","preapplication 2027-01-28 5 PM ET required, full 2027-04-01 11:59 PM ET",https://www.grants.gov/search-results-detail/364471
+2026-12-25,DARPA IPTO,"DISCO Proposers Day DARPA-SN-27-25 (posted 2026-12-18, listed as early signal on 2026-12-18)","registration 2027-01-11 5 PM ET, event 2027-01-27",https://sam.gov/opp/aaf6f74528894079ba6f1083d367ea95/view
+2026-12-25,Convergent Research and Coefficient Giving,"AI Resilience FRO Open Call (Project Tailwind, opens 2027-01-12)",2027-02-01,https://www.convergentresearch.org/coefficient-giving-landing-page
+2026-12-25,Michael J. Fox Foundation,2027 Parkinson's Biomarker Innovation and Advancement RFA (issued 2026-11-02),"preproposal windows, current to 2027-01-07, next 2027-01-08 to 03-11",https://www.michaeljfox.org/sites/default/files/media/document/2027%20Biomarkers%20RFA%20Overview_11.02.26.pdf
+2026-12-25,NAMM Foundation,Music Research Grants (music education and workforce),"2027-04-01 (page gives no year, opens February)",https://www.nammfoundation.org/node/1494
+2026-12-25,Renaissance Philanthropy,"Open Source for Science Fund, Open Source for the Life Sciences (closed 2026-07-21, next call TBD)",closed,https://os4science.org/funding_opportunity/os4ls/
+2026-12-25,Salesforce AI Research,"Academic grants (blog 2026-01-29, no open call)",not stated,https://www.salesforce.com/blog/ai-research-academic-grants/
+2026-12-25,DOT OST-R,"RFI Transportation Management Systems Data Translation Tool, docket DOT-OST-2026-5050",2027-02-01,https://www.federalregister.gov/documents/2026/12/17/2026-25729/transportation-management-systems-data-translation-tool-request-for-information
+2026-12-25,various,"NEW low fit batch: IES Education Evidence Hubs 84.305E and Special Education Evidence Hubs 84.324E (2027-03-04, up to $7.5M), DOT Drone Infrastructure Inspection Grants DOT-HASS-FY26-DIIG (2027-02-19, governments only), NASA ESI SmallSat NNH26ZTR001N-26ESI-B8 (2027-01-19), ACL AoA forecasts HHS-2027-ACL-AOA-CGPS-0024 and PPUC-0069, SAMHSA forecasts, DARPA ESCAPE Proposers Day DARPA-SN-27-26, NIH RFA-MD-27-001, RFA-AI-28-007, RFA-AI-28-030, RFA-HD-28-007, RFA-OD-27-007, RFA-MD-28-001, PAR-28-064, PAR-28-044, RFA-AA-28-008 to 010, RFA-CA-28-007 and 008, RFA-DA-28-015, NYS OMH MH263046",various,https://www.grants.gov/
+2026-12-25,various,"OLD first seen low fit batch: NSF DRMS PD-23-1321 (2027-01-19), NSF MMS 19-575 (2027-01-28), NSF SL-AI PD-19-127Y (2027-02-10), NSF NCSES 24-587 (2027-01-19), CLIR Recordings at Risk (LOI 2027-02-23), Packard Fellowships 2027, Regeneron Prize 2027, ISPA Inspection Prize, ARIA Accelerated Adaptation evaluation partner (2027-01-07), UKRI Explainable AI (unverified), AAO-HNSF Lilly hearing loss grant, NYSERDA PON 6189, 6225, 6256 and RFP 6157, AFRL RI Aerial Layer Networking BAA FA8750-23-S-7002 (unverified, rolling to 2027-09-30), SmartPilot Agentic-KG Challenge",various,https://www.nsf.gov/
