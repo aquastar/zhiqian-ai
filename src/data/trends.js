@@ -359,7 +359,7 @@ export const trends = {
    "built": "2026-12-06"
   },
   "eda": {
-   "total": 2225,
+   "total": 2232,
    "journals": 4,
    "confs": [
     "DAC",
@@ -375,25 +375,25 @@ export const trends = {
     {
      "label": "energy efficiency",
      "id": "energy-efficiency",
-     "n": 333,
+     "n": 335,
      "share": 15.0,
-     "growth": 18,
+     "growth": 19,
      "papers": 10
     },
     {
      "label": "in-memory computing",
      "id": "in-memory-computing",
-     "n": 142,
-     "share": 6.4,
-     "growth": 14,
+     "n": 141,
+     "share": 6.3,
+     "growth": 13,
      "papers": 10
     },
     {
      "label": "large language models",
      "id": "large-language-models",
-     "n": 110,
+     "n": 109,
      "share": 4.9,
-     "growth": 1860,
+     "growth": 1838,
      "papers": 10
     },
     {
@@ -401,39 +401,39 @@ export const trends = {
      "id": "design-space-exploration",
      "n": 71,
      "share": 3.2,
-     "growth": 5,
+     "growth": 3,
      "papers": 10
     },
     {
      "label": "hardware accelerators",
      "id": "hardware-accelerators",
-     "n": 65,
-     "share": 2.9,
-     "growth": 5,
+     "n": 67,
+     "share": 3.0,
+     "growth": 8,
      "papers": 10
     },
     {
      "label": "hardware-software co-design",
      "id": "hardware-software-co-design",
-     "n": 62,
+     "n": 63,
      "share": 2.8,
-     "growth": -4,
+     "growth": -3,
      "papers": 10
     },
     {
      "label": "FPGA implementation",
      "id": "fpga-implementation",
-     "n": 59,
-     "share": 2.7,
-     "growth": 0,
+     "n": 58,
+     "share": 2.6,
+     "growth": -2,
      "papers": 10
     },
     {
      "label": "hardware security",
      "id": "hardware-security",
-     "n": 56,
-     "share": 2.5,
-     "growth": -20,
+     "n": 58,
+     "share": 2.6,
+     "growth": -18,
      "papers": 10
     },
     {
@@ -445,35 +445,27 @@ export const trends = {
      "papers": 10
     },
     {
+     "label": "edge computing",
+     "id": "edge-computing",
+     "n": 49,
+     "share": 2.2,
+     "growth": -13,
+     "papers": 10
+    },
+    {
      "label": "graph neural networks",
      "id": "graph-neural-networks",
      "n": 49,
      "share": 2.2,
-     "growth": 20,
-     "papers": 10
-    },
-    {
-     "label": "edge computing",
-     "id": "edge-computing",
-     "n": 48,
-     "share": 2.2,
-     "growth": -14,
+     "growth": 24,
      "papers": 10
     },
     {
      "label": "FPGA",
      "id": "fpga",
-     "n": 45,
-     "share": 2.0,
-     "growth": -11,
-     "papers": 10
-    },
-    {
-     "label": "edge devices",
-     "id": "edge-devices",
-     "n": 41,
-     "share": 1.8,
-     "growth": 22,
+     "n": 47,
+     "share": 2.1,
+     "growth": -7,
      "papers": 10
     },
     {
@@ -481,7 +473,7 @@ export const trends = {
      "id": "fpga-accelerator",
      "n": 40,
      "share": 1.8,
-     "growth": 30,
+     "growth": 29,
      "papers": 10
     },
     {
@@ -493,10 +485,18 @@ export const trends = {
      "papers": 10
     },
     {
+     "label": "edge devices",
+     "id": "edge-devices",
+     "n": 39,
+     "share": 1.7,
+     "growth": 16,
+     "papers": 10
+    },
+    {
      "label": "large language model inference",
      "id": "large-language-model-inference",
-     "n": 36,
-     "share": 1.6,
+     "n": 38,
+     "share": 1.7,
      "growth": null,
      "papers": 10
     },
@@ -511,9 +511,17 @@ export const trends = {
     {
      "label": "electronic design automation",
      "id": "electronic-design-automation",
-     "n": 34,
+     "n": 35,
+     "share": 1.6,
+     "growth": 107,
+     "papers": 10
+    },
+    {
+     "label": "fault tolerance",
+     "id": "fault-tolerance",
+     "n": 33,
      "share": 1.5,
-     "growth": 102,
+     "growth": -13,
      "papers": 10
     },
     {
@@ -521,19 +529,11 @@ export const trends = {
      "id": "65-nm-cmos",
      "n": 32,
      "share": 1.4,
-     "growth": 27,
-     "papers": 10
-    },
-    {
-     "label": "fault tolerance",
-     "id": "fault-tolerance",
-     "n": 32,
-     "share": 1.4,
-     "growth": -16,
+     "growth": 26,
      "papers": 10
     }
    ],
-   "built": "2026-11-25"
+   "built": "2026-12-25"
   },
   "audio": {
    "total": 4592,
