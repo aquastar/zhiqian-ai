@@ -3,7 +3,7 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-12-25.
+// Built 2026-12-26.
 export const destinations = {
  "items": [
   {
@@ -1280,6 +1280,38 @@ export const destinations = {
    "lon": 116.3913
   },
   {
+   "title": "BMVC",
+   "desc": "British Machine Vision Conference",
+   "year": 2027,
+   "place": "Bath, UK",
+   "date": "September 13-16, 2027",
+   "city": "Bath",
+   "country": "United Kingdom",
+   "dest": "UK & Ireland",
+   "icon": "crown",
+   "ccf": "C",
+   "core": "A",
+   "sub": "AI",
+   "deadline": "",
+   "open": false,
+   "link": "https://bmvc2027.bmva.org/",
+   "q": "bath, uk bath united kingdom ",
+   "field": "AI · ML · Data Mining",
+   "group": "computing",
+   "honors": [
+    {
+     "t": "CORE A",
+     "k": "core-a"
+    },
+    {
+     "t": "CCF C",
+     "k": "ccf-c"
+    }
+   ],
+   "lat": 51.3814,
+   "lon": -2.3597
+  },
+  {
    "title": "CADE",
    "desc": "The Conference on Automated Deduction",
    "year": 2027,
@@ -1846,7 +1878,7 @@ export const destinations = {
    "desc": "International Conference on Concurrency Theory",
    "year": 2027,
    "place": "Lucca, Italy",
-   "date": "September 6-10, 2027",
+   "date": "September 7-10, 2027",
    "city": "Lucca",
    "country": "Italy",
    "dest": "Italy",
@@ -2632,6 +2664,38 @@ export const destinations = {
    ],
    "lat": 46.0109,
    "lon": 8.9581
+  },
+  {
+   "title": "EMNLP",
+   "desc": "The annual Conference on Empirical Methods in Natural Language Processing",
+   "year": 2027,
+   "place": "Barceló Maya Riviera, Mexico",
+   "date": "November 2-7, 2027",
+   "city": "Barceló Maya Riviera",
+   "country": "Mexico",
+   "dest": "",
+   "icon": "",
+   "ccf": "B",
+   "core": "A*",
+   "sub": "AI",
+   "deadline": "2027-04-05",
+   "open": true,
+   "link": "https://2027.emnlp.org/",
+   "q": "barceló maya riviera, mexico barceló maya riviera mexico ",
+   "field": "AI · ML · Data Mining",
+   "group": "computing",
+   "honors": [
+    {
+     "t": "CORE A*",
+     "k": "core-as"
+    },
+    {
+     "t": "CCF B",
+     "k": "ccf-b"
+    }
+   ],
+   "lat": 20.4842,
+   "lon": -87.249
   },
   {
    "title": "Epidemics",
@@ -4699,8 +4763,8 @@ export const destinations = {
    "ccf": "B",
    "core": "A*",
    "sub": "CG",
-   "deadline": "",
-   "open": false,
+   "deadline": "2027-03-15",
+   "open": true,
    "link": "https://www.ieeeismar.net/2027/",
    "q": "kobe, japan kobe japan ",
    "field": "Graphics & multimedia",
@@ -6722,8 +6786,8 @@ export const destinations = {
    "ccf": "A",
    "core": "A*",
    "sub": "DB",
-   "deadline": "2026-07-26",
-   "open": false,
+   "deadline": "2027-01-25",
+   "open": true,
    "link": "https://kdd2027.kdd.org/",
    "q": "san jose, california, usa san jose united states ",
    "field": "AI · ML · Data Mining",
@@ -7896,7 +7960,7 @@ export const destinations = {
   {
    "name": "UK & Ireland",
    "icon": "crown",
-   "n": 12
+   "n": 13
   },
   {
    "name": "Australia & NZ",

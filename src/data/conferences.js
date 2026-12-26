@@ -3,7 +3,7 @@
 // CORE ranks are cross-checked against the official CORE2023 export from
 // portal.core.edu.au. Acceptance rates and submission counts come from
 // github.com/Xovee/cs-conf-stats (main track only).
-// Built 2026-12-25.
+// Built 2026-12-26.
 export const ranked = [
   {
     "title": "WISE",
@@ -1145,11 +1145,12 @@ export const ranked = [
         "abs": "2026-07-19"
       },
       {
-        "d": "2027-02-08",
-        "label": "second round",
-        "est": true,
-        "from": "2026-02-08",
-        "abs": "2027-02-01"
+        "d": "2027-01-25",
+        "label": "2nd round of 2 total rounds",
+        "est": false,
+        "year": 2027,
+        "link": "https://kdd2027.kdd.org/",
+        "abs": "2027-01-18"
       }
     ],
     "dblp": "kdd",
@@ -1161,8 +1162,11 @@ export const ranked = [
     "place": "San Jose, California, USA",
     "cc": "us",
     "city": "Vietnamese food on Story Road, the Winchester Mystery House, the Santa Cruz boardwalk",
-    "cycles": 1,
-    "roundLabels": [],
+    "cycles": 2,
+    "roundLabels": [
+      "1st round of 2 total rounds",
+      "2nd round of 2 total rounds"
+    ],
     "proceedings": "full",
     "rates": [
       {
@@ -2092,10 +2096,11 @@ export const ranked = [
         "abs": ""
       },
       {
-        "d": "2027-05-19",
+        "d": "2027-04-05",
         "label": "ARR Submission",
-        "est": true,
-        "from": "2025-05-19",
+        "est": false,
+        "year": 2027,
+        "link": "https://2027.emnlp.org/",
         "abs": ""
       }
     ],
@@ -4587,7 +4592,7 @@ export const ranked = [
       },
       {
         "y": 2018,
-        "r": 32.0
+        "r": 34.2
       },
       {
         "y": 2019,
@@ -4649,7 +4654,7 @@ export const ranked = [
       },
       {
         "y": 2018,
-        "n": 981
+        "n": 984
       },
       {
         "y": 2019,
@@ -6018,6 +6023,10 @@ export const ranked = [
       {
         "y": 2025,
         "r": 29.8
+      },
+      {
+        "y": 2026,
+        "r": 28.6
       }
     ],
     "subs": [
@@ -6220,6 +6229,10 @@ export const ranked = [
       {
         "y": 2025,
         "n": 735
+      },
+      {
+        "y": 2026,
+        "n": 740
       }
     ],
     "rateSrc": "csc",
@@ -14138,7 +14151,7 @@ export const ranked = [
       },
       {
         "y": 2022,
-        "r": 25.7
+        "r": 27.7
       },
       {
         "y": 2023,
@@ -14272,7 +14285,7 @@ export const ranked = [
       },
       {
         "y": 2022,
-        "n": 10411
+        "n": 9634
       },
       {
         "y": 2023,
@@ -14322,10 +14335,10 @@ export const ranked = [
     "csr": "",
     "edition": "",
     "best": "",
-    "link": "https://bmvc2026.bmva.org/",
-    "date": "",
-    "place": "",
-    "cc": "",
+    "link": "https://bmvc2027.bmva.org/",
+    "date": "September 13-16, 2027",
+    "place": "Bath, UK",
+    "cc": "gb",
     "city": "",
     "cycles": 1,
     "roundLabels": [],
@@ -21442,7 +21455,7 @@ export const journals = [
       }
     ],
     "cites": 6.8,
-    "h": 81,
+    "h": 80,
     "oa": "https://openalex.org/S2504380752",
     "link": "https://dblp.org/db/journals/epjds/index.html"
   },
@@ -21613,7 +21626,7 @@ export const journals = [
       }
     ],
     "cites": 7.3,
-    "h": 523,
+    "h": 524,
     "oa": "https://openalex.org/S4394736638",
     "link": ""
   },
@@ -21841,7 +21854,7 @@ export const journals = [
       }
     ],
     "cites": 6.2,
-    "h": 337,
+    "h": 338,
     "oa": "https://openalex.org/S125775545",
     "link": "https://dblp.org/db/journals/ior/index.html"
   },
@@ -22069,7 +22082,7 @@ export const journals = [
       }
     ],
     "cites": 4.8,
-    "h": 237,
+    "h": 238,
     "oa": "https://openalex.org/S165512578",
     "link": "https://dblp.org/db/journals/siamsc/index.html"
   },
@@ -22183,7 +22196,7 @@ export const journals = [
       }
     ],
     "cites": 5.2,
-    "h": 462,
+    "h": 463,
     "oa": "https://openalex.org/S148709879",
     "link": "https://dblp.org/db/journals/jcphy/index.html"
   },
@@ -22240,7 +22253,7 @@ export const journals = [
       }
     ],
     "cites": 16.0,
-    "h": 749,
+    "h": 750,
     "oa": "https://openalex.org/S45757444",
     "link": ""
   },
@@ -22411,7 +22424,7 @@ export const journals = [
       }
     ],
     "cites": 7.2,
-    "h": 567,
+    "h": 568,
     "oa": "https://openalex.org/S103225281",
     "link": ""
   },
@@ -23836,7 +23849,7 @@ export const journals = [
       }
     ],
     "cites": 9.5,
-    "h": 399,
+    "h": 400,
     "oa": "https://openalex.org/S23772524",
     "link": ""
   },
@@ -24064,7 +24077,7 @@ export const journals = [
       }
     ],
     "cites": 24.7,
-    "h": 684,
+    "h": 685,
     "oa": "https://openalex.org/S103895331",
     "link": ""
   },
@@ -24903,7 +24916,7 @@ export const journals = [
       }
     ],
     "cites": 2.0,
-    "h": 144,
+    "h": 145,
     "oa": "https://openalex.org/S89324355",
     "link": "https://dblp.org/db/journals/algorithmica/index.html"
   },
@@ -25294,7 +25307,7 @@ export const journals = [
       },
       {
         "y": 2024,
-        "n": 2531
+        "n": 2532
       },
       {
         "y": 2025,
@@ -25302,7 +25315,7 @@ export const journals = [
       }
     ],
     "cites": 12.0,
-    "h": 1097,
+    "h": 1098,
     "oa": "https://openalex.org/S24807848",
     "link": ""
   },
@@ -25416,7 +25429,7 @@ export const journals = [
       }
     ],
     "cites": 21.9,
-    "h": 279,
+    "h": 280,
     "oa": "https://openalex.org/S137042341",
     "link": ""
   },
@@ -25675,7 +25688,7 @@ export const journals = [
         "n": 88
       }
     ],
-    "cites": 9.7,
+    "cites": 9.6,
     "h": 299,
     "oa": "https://openalex.org/S98347115",
     "link": ""
@@ -26131,7 +26144,7 @@ export const journals = [
         "n": 26
       }
     ],
-    "cites": 4.1,
+    "cites": 4.2,
     "h": 74,
     "oa": "https://openalex.org/S55152591",
     "link": "https://dblp.org/db/journals/ivs/index.html"
@@ -26474,7 +26487,7 @@ export const journals = [
       }
     ],
     "cites": 1.1,
-    "h": 197,
+    "h": 198,
     "oa": "https://openalex.org/S184849641",
     "link": ""
   },
@@ -26530,7 +26543,7 @@ export const journals = [
         "n": 130
       }
     ],
-    "cites": 2.5,
+    "cites": 2.6,
     "h": 179,
     "oa": "https://openalex.org/S147691735",
     "link": ""
@@ -26587,7 +26600,7 @@ export const journals = [
         "n": 51
       }
     ],
-    "cites": 12.7,
+    "cites": 12.8,
     "h": 98,
     "oa": "https://openalex.org/S160466889",
     "link": ""
@@ -28077,7 +28090,7 @@ export const journals = [
         "n": 94
       }
     ],
-    "cites": 10.1,
+    "cites": 10.2,
     "h": 159,
     "oa": "https://openalex.org/S121920818",
     "link": "https://dblp.org/db/journals/datamine/index.html"
@@ -28191,7 +28204,7 @@ export const journals = [
         "n": 80
       }
     ],
-    "cites": 42.3,
+    "cites": 42.4,
     "h": 162,
     "oa": "https://openalex.org/S2729999759",
     "link": "https://dblp.org/db/journals/tacl/index.html"
