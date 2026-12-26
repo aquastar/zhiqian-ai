@@ -2914,7 +2914,7 @@ export const trends = {
    "built": "2026-12-22"
   },
   "materials": {
-   "total": 3063,
+   "total": 3074,
    "journals": 5,
    "confs": [],
    "missing": [],
@@ -2924,31 +2924,31 @@ export const trends = {
      "id": "machine-learning-interatomic-potentials",
      "n": 102,
      "share": 3.3,
-     "growth": 157,
+     "growth": 159,
      "papers": 10
     },
     {
      "label": "high-entropy alloys",
      "id": "high-entropy-alloys",
      "n": 72,
-     "share": 2.4,
-     "growth": 25,
+     "share": 2.3,
+     "growth": 16,
      "papers": 10
     },
     {
      "label": "two-dimensional materials",
      "id": "2d-materials",
-     "n": 63,
-     "share": 2.1,
-     "growth": 14,
+     "n": 61,
+     "share": 2.0,
+     "growth": 13,
      "papers": 10
     },
     {
      "label": "ionic conductivity",
      "id": "ionic-conductivity",
-     "n": 58,
-     "share": 1.9,
-     "growth": 51,
+     "n": 56,
+     "share": 1.8,
+     "growth": 46,
      "papers": 10
     },
     {
@@ -2956,7 +2956,7 @@ export const trends = {
      "id": "materials-discovery",
      "n": 55,
      "share": 1.8,
-     "growth": 141,
+     "growth": 109,
      "papers": 10
     },
     {
@@ -2964,7 +2964,7 @@ export const trends = {
      "id": "metal-organic-frameworks",
      "n": 55,
      "share": 1.8,
-     "growth": -7,
+     "growth": -6,
      "papers": 10
     },
     {
@@ -2972,7 +2972,15 @@ export const trends = {
      "id": "strain-hardening",
      "n": 49,
      "share": 1.6,
-     "growth": 13,
+     "growth": 14,
+     "papers": 10
+    },
+    {
+     "label": "microstructure evolution",
+     "id": "microstructural-evolution",
+     "n": 44,
+     "share": 1.4,
+     "growth": 31,
      "papers": 10
     },
     {
@@ -2980,87 +2988,79 @@ export const trends = {
      "id": "crystal-structure",
      "n": 43,
      "share": 1.4,
-     "growth": 5,
-     "papers": 10
-    },
-    {
-     "label": "microstructure evolution",
-     "id": "microstructural-evolution",
-     "n": 43,
-     "share": 1.4,
-     "growth": 32,
+     "growth": 9,
      "papers": 10
     },
     {
      "label": "active learning (machine learning)",
      "id": "active-learning-machine-learning",
-     "n": 42,
-     "share": 1.4,
-     "growth": 84,
-     "papers": 10
-    },
-    {
-     "label": "lattice thermal conductivity",
-     "id": "lattice-thermal-conductivity",
      "n": 41,
      "share": 1.3,
-     "growth": 42,
-     "papers": 10
-    },
-    {
-     "label": "oxygen vacancies",
-     "id": "oxygen-vacancies",
-     "n": 40,
-     "share": 1.3,
-     "growth": 51,
+     "growth": 81,
      "papers": 10
     },
     {
      "label": "grain boundaries",
      "id": "grain-boundaries",
-     "n": 39,
+     "n": 41,
      "share": 1.3,
-     "growth": 12,
+     "growth": 18,
      "papers": 10
     },
     {
-     "label": "graph neural networks",
-     "id": "graph-neural-networks",
-     "n": 39,
+     "label": "oxygen vacancies",
+     "id": "oxygen-vacancies",
+     "n": 41,
      "share": 1.3,
-     "growth": 224,
+     "growth": 56,
      "papers": 10
     },
     {
      "label": "phase-field simulation",
      "id": "phase-field-modeling",
-     "n": 39,
+     "n": 41,
      "share": 1.3,
-     "growth": 71,
+     "growth": 56,
      "papers": 10
     },
     {
-     "label": "solid electrolytes",
-     "id": "solid-electrolytes",
-     "n": 39,
+     "label": "lattice thermal conductivity",
+     "id": "lattice-thermal-conductivity",
+     "n": 40,
      "share": 1.3,
-     "growth": 71,
+     "growth": 39,
      "papers": 10
     },
     {
      "label": "phase stability",
      "id": "phase-stability",
-     "n": 38,
-     "share": 1.2,
-     "growth": -1,
+     "n": 39,
+     "share": 1.3,
+     "growth": 2,
      "papers": 10
     },
     {
      "label": "phase transitions",
      "id": "phase-transitions",
+     "n": 39,
+     "share": 1.3,
+     "growth": 133,
+     "papers": 10
+    },
+    {
+     "label": "graph neural networks",
+     "id": "graph-neural-networks",
      "n": 38,
      "share": 1.2,
-     "growth": 143,
+     "growth": 218,
+     "papers": 10
+    },
+    {
+     "label": "solid electrolytes",
+     "id": "solid-electrolytes",
+     "n": 38,
+     "share": 1.2,
+     "growth": 67,
      "papers": 10
     },
     {
@@ -3068,7 +3068,7 @@ export const trends = {
      "id": "thermoelectric-materials",
      "n": 38,
      "share": 1.2,
-     "growth": -19,
+     "growth": -18,
      "papers": 10
     },
     {
@@ -3076,11 +3076,11 @@ export const trends = {
      "id": "hardness",
      "n": 37,
      "share": 1.2,
-     "growth": 156,
+     "growth": 181,
      "papers": 10
     }
    ],
-   "built": "2026-11-26"
+   "built": "2026-12-26"
   },
   "power": {
    "total": 4083,
