@@ -3262,7 +3262,7 @@ export const trends = {
      "id": "hausdorff-dimension",
      "n": 20,
      "share": 3.0,
-     "growth": 46,
+     "growth": 45,
      "papers": 10
     },
     {
@@ -3270,7 +3270,7 @@ export const trends = {
      "id": "3-manifolds",
      "n": 16,
      "share": 2.4,
-     "growth": 405,
+     "growth": 402,
      "papers": 10
     },
     {
@@ -3278,7 +3278,7 @@ export const trends = {
      "id": "p-adic-hodge-theory",
      "n": 12,
      "share": 1.8,
-     "growth": 468,
+     "growth": 464,
      "papers": 10
     },
     {
@@ -3286,7 +3286,7 @@ export const trends = {
      "id": "moduli-spaces",
      "n": 11,
      "share": 1.6,
-     "growth": 30,
+     "growth": 29,
      "papers": 10
     },
     {
@@ -3294,15 +3294,7 @@ export const trends = {
      "id": "modular-forms",
      "n": 9,
      "share": 1.3,
-     "growth": 184,
-     "papers": 10
-    },
-    {
-     "label": "asymptotic behavior",
-     "id": "asymptotic-behavior",
-     "n": 7,
-     "share": 1.0,
-     "growth": 66,
+     "growth": 182,
      "papers": 10
     },
     {
@@ -3318,7 +3310,7 @@ export const trends = {
      "id": "flag-varieties",
      "n": 7,
      "share": 1.0,
-     "growth": 66,
+     "growth": 65,
      "papers": 10
     },
     {
@@ -3326,7 +3318,7 @@ export const trends = {
      "id": "free-groups",
      "n": 7,
      "share": 1.0,
-     "growth": 231,
+     "growth": 229,
      "papers": 8
     },
     {
@@ -3342,7 +3334,7 @@ export const trends = {
      "id": "reductive-groups",
      "n": 7,
      "share": 1.0,
-     "growth": -26,
+     "growth": -27,
      "papers": 10
     },
     {
@@ -3350,7 +3342,7 @@ export const trends = {
      "id": "riemannian-manifolds",
      "n": 7,
      "share": 1.0,
-     "growth": 66,
+     "growth": 65,
      "papers": 10
     },
     {
@@ -3366,7 +3358,15 @@ export const trends = {
      "id": "4-manifolds",
      "n": 6,
      "share": 0.9,
-     "growth": 89,
+     "growth": 88,
+     "papers": 10
+    },
+    {
+     "label": "asymptotic behavior",
+     "id": "asymptotic-behavior",
+     "n": 6,
+     "share": 0.9,
+     "growth": 41,
      "papers": 10
     },
     {
@@ -3374,7 +3374,7 @@ export const trends = {
      "id": "cluster-algebras",
      "n": 6,
      "share": 0.9,
-     "growth": 468,
+     "growth": 464,
      "papers": 10
     },
     {
@@ -3382,7 +3382,7 @@ export const trends = {
      "id": "convex-bodies",
      "n": 6,
      "share": 0.9,
-     "growth": -5,
+     "growth": -6,
      "papers": 10
     },
     {
@@ -3390,7 +3390,7 @@ export const trends = {
      "id": "extra-dimensions",
      "n": 6,
      "share": 0.9,
-     "growth": 468,
+     "growth": 464,
      "papers": 10
     },
     {
@@ -3406,7 +3406,7 @@ export const trends = {
      "id": "mapping-class-group",
      "n": 6,
      "share": 0.9,
-     "growth": 42,
+     "growth": 41,
      "papers": 10
     },
     {
@@ -3414,11 +3414,11 @@ export const trends = {
      "id": "projective-space",
      "n": 6,
      "share": 0.9,
-     "growth": 89,
+     "growth": 88,
      "papers": 8
     }
    ],
-   "built": "2026-11-27"
+   "built": "2026-12-27"
   },
   "physics": {
    "total": 3794,
