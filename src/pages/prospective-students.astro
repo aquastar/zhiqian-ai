@@ -27,13 +27,14 @@ const MAIL = 'mailto:zhiqian.chen@rit.edu?subject=';
 
       <h3>Basic requirements</h3>
       <ul class="reqs">
+        <li class="must"><strong>Research experience is required</strong> (see <a href="#research-experience">below</a>)</li>
         <li>A background in engineering, computer science, mathematics or a related field</li>
         <li>Solid coding skills</li>
         <li>Solid mathematics</li>
         <li>Genuine passion and motivation for research</li>
       </ul>
 
-      <h3 id="research-experience">Research experience (required)</h3>
+      <h3 id="research-experience">Research experience <span class="must">(required)</span></h3>
       <p>A Ph.D. is a research degree, and the best sign that someone will thrive in one is that they have already done research. This is the one requirement I do not waive.</p>
       <ul class="reqs">
         <li><strong>The clearest evidence is a paper</strong>, published or accepted, to which you made a substantial contribution. A first-author paper at a strong venue in AI or your own field is ideal.</li>
@@ -45,7 +46,7 @@ const MAIL = 'mailto:zhiqian.chen@rit.edu?subject=';
       <h3 id="path">Not ready yet? The usual path to a Ph.D.</h3>
       <p>Many applicants write to me before they have done any research. If that is you, please build the experience first. The usual path looks like this:</p>
       <ol class="reqs">
-        <li><strong>Join a research group as an intern.</strong> Work with any faculty member, beyond coursework. It can be at your own school, with <a href="#intern">my group</a> (remote is welcome), or at any other institution.</li>
+        <li><strong>Join a research group as an intern.</strong> Work with any faculty member beyond coursework. It can be at your old school or any other institute.</li>
         <li><strong>Own one research question.</strong> Stay on it long enough, usually six months to a year, to do a clear part of the work yourself.</li>
         <li><strong>Write it up as a paper.</strong> Aim to get it accepted at a conference or journal. A paper is the clearest evidence that you can do research.</li>
         <li><strong>Then apply.</strong> Send me the paper and ask the person who supervised you for a letter.</li>
@@ -58,8 +59,9 @@ const MAIL = 'mailto:zhiqian.chen@rit.edu?subject=';
         <h2>Research interns</h2>
         <a class="email-btn" href={MAIL + 'Research%20intern'}><i class="fas fa-envelope" aria-hidden="true"></i>Email me</a>
       </div>
-      <p>Both remote and in-person interns are welcome, and high school students are welcome to apply as well. Openings come up throughout the year, sometimes on a monthly basis, and are filled case by case.</p>
-      <p class="email-note"><strong>In your email</strong>, please include your CV and a short note on what you would like to work on. I will keep you in mind for the next suitable project.</p>
+      <p>Undergraduate, master's, and high school students may apply. I accept interns only in a small number of cases, so please make sure your application shows clear research potential.</p>
+      <p>The strongest evidence of research potential is research you have already done, ideally with a paper or other research output.</p>
+      <p class="email-note"><strong>In your email, please start with your research activity</strong>: what you worked on, what you did yourself, and links to any paper or output. Then attach your CV. I may not be able to reply to inquiries that do not show research potential.</p>
     </section>
 
     <section class="track-block" id="capstone">
@@ -97,6 +99,8 @@ const MAIL = 'mailto:zhiqian.chen@rit.edu?subject=';
   .track-block > p.email-note { background:#FDF1E7; border-radius:6px; padding:9px 13px; }
   .reqs { margin:0 0 10px; padding-left:20px; color:#2E3A47; font-size:.95rem; line-height:1.55; text-align:left; }
   .reqs li { margin-bottom:5px; }
+  .must { color:#C0392B; font-weight:700; }
+  .must a { color:#C0392B; }
   a.email-btn { display:inline-flex; align-items:center; gap:7px; padding:5px 14px; border-radius:6px; background:var(--accent); color:#fff; font-size:.88rem; font-weight:600; text-decoration:none; }
   a.email-btn:hover { background:#A84600; }
   @media (max-width: 600px) { .track-block { padding:14px 14px; } }
