@@ -3,7 +3,7 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-12-26.
+// Built 2026-12-27.
 export const destinations = {
  "items": [
   {
@@ -7862,6 +7862,38 @@ export const destinations = {
    ],
    "lat": 37.5667,
    "lon": 126.9783
+  },
+  {
+   "title": "VLDB",
+   "desc": "International Conference on Very Large Data Bases",
+   "year": 2028,
+   "place": "Marrakech, Morocco",
+   "date": "August 28 - September 1, 2028",
+   "city": "Marrakech",
+   "country": "Morocco",
+   "dest": "",
+   "icon": "",
+   "ccf": "A",
+   "core": "A*",
+   "sub": "DB",
+   "deadline": "",
+   "open": false,
+   "link": "https://www.vldb.org/2028/",
+   "q": "marrakech, morocco marrakech morocco ",
+   "field": "AI · ML · Data Mining",
+   "group": "computing",
+   "honors": [
+    {
+     "t": "CCF A",
+     "k": "ccf-a"
+    },
+    {
+     "t": "CORE A*",
+     "k": "core-as"
+    }
+   ],
+   "lat": 31.6258,
+   "lon": -7.9892
   },
   {
    "title": "ICM",
