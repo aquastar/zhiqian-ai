@@ -3,50 +3,8 @@
 // CORE ranks are cross-checked against the official CORE2023 export from
 // portal.core.edu.au. Acceptance rates and submission counts come from
 // github.com/Xovee/cs-conf-stats (main track only).
-// Built 2026-12-27.
+// Built 2026-12-28.
 export const ranked = [
-  {
-    "title": "WISE",
-    "desc": "International Conference on Web Information Systems Engineering",
-    "area": "ai",
-    "sub": "DB",
-    "frank": "",
-    "ccf": "B",
-    "core": "B",
-    "coreVerified": true,
-    "nextDeadline": "2026-06-30",
-    "nextYear": 2026,
-    "nextAbstract": "",
-    "estimated": false,
-    "estFrom": "",
-    "rounds": [
-      {
-        "d": "2026-06-30",
-        "label": "Extended submission deadline",
-        "est": false,
-        "year": 2026,
-        "link": "https://conferences.sigappfr.org/wise2026/",
-        "abs": ""
-      }
-    ],
-    "dblp": "wise",
-    "csr": "",
-    "edition": "",
-    "best": "",
-    "link": "https://conferences.sigappfr.org/wise2026/",
-    "date": "November 1-5, 2026",
-    "place": "Venice, Italy",
-    "cc": "it",
-    "city": "cicchetti and spritz standing up, a gondola through the back canals, glassblowing on Murano",
-    "cycles": 1,
-    "roundLabels": [],
-    "proceedings": "full",
-    "rates": [],
-    "subs": [],
-    "rateSrc": "",
-    "rateSlug": "",
-    "tier": 2
-  },
   {
     "title": "VLDB",
     "desc": "International Conference on Very Large Data Bases",
@@ -15295,6 +15253,47 @@ export const ranked = [
     "tier": 3
   },
   {
+    "title": "WISE",
+    "desc": "International Conference on Web Information Systems Engineering",
+    "area": "ai",
+    "sub": "DB",
+    "frank": "",
+    "ccf": "B",
+    "core": "B",
+    "coreVerified": true,
+    "nextDeadline": "2027-07-17",
+    "nextYear": 2027,
+    "nextAbstract": "",
+    "estimated": true,
+    "estFrom": "2025-07-17",
+    "rounds": [
+      {
+        "d": "2027-07-17",
+        "label": "",
+        "est": true,
+        "from": "2025-07-17",
+        "abs": ""
+      }
+    ],
+    "dblp": "wise",
+    "csr": "",
+    "edition": "",
+    "best": "",
+    "link": "https://www.wise-conferences.org/2027/index.html",
+    "date": "November 1-5, 2027",
+    "place": "Hangzhou, China",
+    "cc": "cn",
+    "city": "West Lake at dawn, picking Longjing tea, dongpo pork",
+    "cycles": 1,
+    "roundLabels": [],
+    "proceedings": "full",
+    "rates": [],
+    "subs": [],
+    "rateSrc": "",
+    "rateSlug": "",
+    "tier": 2
+  },
+  {
     "title": "ML4H",
     "desc": "Machine Learning for Health Symposium",
     "area": "biomed",
@@ -19855,7 +19854,7 @@ export const journals = [
       }
     ],
     "cites": 4.0,
-    "h": 155,
+    "h": 156,
     "oa": "https://openalex.org/S37538908",
     "link": "https://dblp.org/db/journals/tvlsi/index.html"
   },
@@ -24464,7 +24463,7 @@ export const journals = [
       }
     ],
     "cites": 10.6,
-    "h": 216,
+    "h": 217,
     "oa": "https://openalex.org/S201762130",
     "link": ""
   },
@@ -24578,7 +24577,7 @@ export const journals = [
       }
     ],
     "cites": 15.2,
-    "h": 425,
+    "h": 426,
     "oa": "https://openalex.org/S109565702",
     "link": ""
   },
@@ -27634,7 +27633,7 @@ export const journals = [
         "n": 942
       }
     ],
-    "cites": 29.3,
+    "cites": 29.4,
     "h": 614,
     "oa": "https://openalex.org/S199944782",
     "link": "https://dblp.org/db/journals/pami/index.html"
@@ -27748,7 +27747,7 @@ export const journals = [
         "n": 1417
       }
     ],
-    "cites": 18.2,
+    "cites": 18.3,
     "h": 154,
     "oa": "https://openalex.org/S4393919742",
     "link": "https://dblp.org/db/journals/tmlr/index.html"

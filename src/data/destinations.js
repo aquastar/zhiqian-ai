@@ -3,7 +3,7 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-12-27.
+// Built 2026-12-28.
 export const destinations = {
  "items": [
   {
@@ -2586,8 +2586,8 @@ export const destinations = {
    "ccf": "B",
    "core": "B",
    "sub": "HI",
-   "deadline": "",
-   "open": false,
+   "deadline": "2027-02-24",
+   "open": true,
    "link": "https://ecscw.eusset.eu/2027/",
    "q": "limassol, cyprus limassol cyprus ",
    "field": "HCI",
