@@ -1389,7 +1389,7 @@ export const trends = {
    "built": "2026-12-21"
   },
   "netsci": {
-   "total": 300,
+   "total": 303,
    "journals": 5,
    "confs": [],
    "missing": [],
@@ -1407,7 +1407,7 @@ export const trends = {
      "id": "community-detection",
      "n": 15,
      "share": 5.0,
-     "growth": 31,
+     "growth": 30,
      "papers": 10
     },
     {
@@ -1415,7 +1415,7 @@ export const trends = {
      "id": "bipartite-graphs",
      "n": 13,
      "share": 4.3,
-     "growth": 79,
+     "growth": 77,
      "papers": 10
     },
     {
@@ -1423,7 +1423,7 @@ export const trends = {
      "id": "large-language-models",
      "n": 13,
      "share": 4.3,
-     "growth": 526,
+     "growth": 520,
      "papers": 10
     },
     {
@@ -1431,7 +1431,15 @@ export const trends = {
      "id": "network-centrality",
      "n": 13,
      "share": 4.3,
-     "growth": -40,
+     "growth": -38,
+     "papers": 10
+    },
+    {
+     "label": "social networks",
+     "id": "social-networks",
+     "n": 13,
+     "share": 4.3,
+     "growth": -35,
      "papers": 10
     },
     {
@@ -1439,15 +1447,15 @@ export const trends = {
      "id": "twitter",
      "n": 13,
      "share": 4.3,
-     "growth": -22,
+     "growth": -23,
      "papers": 10
     },
     {
-     "label": "social networks",
-     "id": "social-networks",
-     "n": 12,
-     "share": 4.0,
-     "growth": -39,
+     "label": "network dynamics",
+     "id": "network-dynamics",
+     "n": 11,
+     "share": 3.6,
+     "growth": 75,
      "papers": 10
     },
     {
@@ -1455,7 +1463,7 @@ export const trends = {
      "id": "agent-based-modeling",
      "n": 10,
      "share": 3.3,
-     "growth": 382,
+     "growth": 377,
      "papers": 10
     },
     {
@@ -1463,7 +1471,7 @@ export const trends = {
      "id": "community-structure",
      "n": 10,
      "share": 3.3,
-     "growth": 221,
+     "growth": 218,
      "papers": 10
     },
     {
@@ -1471,15 +1479,7 @@ export const trends = {
      "id": "homophily",
      "n": 10,
      "share": 3.3,
-     "growth": 20,
-     "papers": 10
-    },
-    {
-     "label": "network dynamics",
-     "id": "network-dynamics",
-     "n": 10,
-     "share": 3.3,
-     "growth": 61,
+     "growth": 19,
      "papers": 10
     },
     {
@@ -1487,7 +1487,15 @@ export const trends = {
      "id": "dynamic-networks",
      "n": 9,
      "share": 3.0,
-     "growth": -38,
+     "growth": -39,
+     "papers": 10
+    },
+    {
+     "label": "network topology",
+     "id": "network-topology",
+     "n": 9,
+     "share": 3.0,
+     "growth": -5,
      "papers": 10
     },
     {
@@ -1495,23 +1503,15 @@ export const trends = {
      "id": "personal-networks",
      "n": 9,
      "share": 3.0,
-     "growth": 73,
-     "papers": 10
-    },
-    {
-     "label": "network topology",
-     "id": "network-topology",
-     "n": 8,
-     "share": 2.7,
-     "growth": -14,
+     "growth": 72,
      "papers": 10
     },
     {
      "label": "social media",
      "id": "social-media",
      "n": 8,
-     "share": 2.7,
-     "growth": -4,
+     "share": 2.6,
+     "growth": -5,
      "papers": 10
     },
     {
@@ -1519,7 +1519,7 @@ export const trends = {
      "id": "covid-19",
      "n": 7,
      "share": 2.3,
-     "growth": -48,
+     "growth": -49,
      "papers": 10
     },
     {
@@ -1527,7 +1527,7 @@ export const trends = {
      "id": "network-robustness",
      "n": 7,
      "share": 2.3,
-     "growth": -4,
+     "growth": -5,
      "papers": 10
     },
     {
@@ -1535,7 +1535,7 @@ export const trends = {
      "id": "degree-distribution",
      "n": 6,
      "share": 2.0,
-     "growth": 44,
+     "growth": 43,
      "papers": 10
     },
     {
@@ -1543,7 +1543,7 @@ export const trends = {
      "id": "information-dissemination",
      "n": 6,
      "share": 2.0,
-     "growth": -17,
+     "growth": -18,
      "papers": 10
     },
     {
@@ -1551,11 +1551,11 @@ export const trends = {
      "id": "network-structure",
      "n": 6,
      "share": 2.0,
-     "growth": -17,
+     "growth": -18,
      "papers": 10
     }
    ],
-   "built": "2026-11-28"
+   "built": "2026-12-28"
   },
   "uq": {
    "total": 393,
