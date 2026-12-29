@@ -2065,7 +2065,7 @@ export const trends = {
    "built": "2026-12-18"
   },
   "neuro": {
-   "total": 20771,
+   "total": 20749,
    "journals": 7,
    "confs": [],
    "missing": [],
@@ -2073,9 +2073,9 @@ export const trends = {
     {
      "label": "hippocampus",
      "id": "hippocampus",
-     "n": 373,
+     "n": 377,
      "share": 1.8,
-     "growth": 1,
+     "growth": 2,
      "papers": 10
     },
     {
@@ -2083,23 +2083,31 @@ export const trends = {
      "id": "aging",
      "n": 320,
      "share": 1.5,
-     "growth": 22,
+     "growth": 21,
      "papers": 10
     },
     {
      "label": "Alzheimer's disease",
      "id": "alzheimer-s-disease",
-     "n": 247,
+     "n": 248,
      "share": 1.2,
-     "growth": -1,
+     "growth": 1,
+     "papers": 10
+    },
+    {
+     "label": "neural oscillations",
+     "id": "neural-oscillations",
+     "n": 243,
+     "share": 1.2,
+     "growth": 57,
      "papers": 10
     },
     {
      "label": "gene expression regulation",
      "id": "gene-expression-regulation",
-     "n": 234,
+     "n": 230,
      "share": 1.1,
-     "growth": 24,
+     "growth": 22,
      "papers": 10
     },
     {
@@ -2107,69 +2115,61 @@ export const trends = {
      "id": "decision-making",
      "n": 226,
      "share": 1.1,
-     "growth": 7,
-     "papers": 10
-    },
-    {
-     "label": "neural oscillations",
-     "id": "neural-oscillations",
-     "n": 226,
-     "share": 1.1,
-     "growth": 47,
+     "growth": 8,
      "papers": 10
     },
     {
      "label": "neurodegeneration",
      "id": "neurodegeneration",
-     "n": 209,
+     "n": 206,
      "share": 1.0,
-     "growth": -23,
+     "growth": -25,
      "papers": 10
     },
     {
      "label": "neural circuits",
      "id": "neural-circuits",
-     "n": 208,
+     "n": 201,
      "share": 1.0,
-     "growth": 88,
+     "growth": 80,
      "papers": 10
     },
     {
      "label": "visual cortex",
      "id": "visual-cortex",
-     "n": 196,
-     "share": 0.9,
-     "growth": 25,
-     "papers": 10
-    },
-    {
-     "label": "protein-protein interaction",
-     "id": "protein-protein-interaction",
-     "n": 194,
-     "share": 0.9,
-     "growth": 3,
+     "n": 200,
+     "share": 1.0,
+     "growth": 26,
      "papers": 10
     },
     {
      "label": "mouse model",
      "id": "mouse-model",
-     "n": 193,
+     "n": 190,
      "share": 0.9,
-     "growth": -20,
+     "growth": -22,
+     "papers": 10
+    },
+    {
+     "label": "protein-protein interaction",
+     "id": "protein-protein-interaction",
+     "n": 187,
+     "share": 0.9,
+     "growth": -1,
      "papers": 10
     },
     {
      "label": "gene expression",
      "id": "gene-expression",
-     "n": 186,
+     "n": 182,
      "share": 0.9,
-     "growth": 9,
+     "growth": 6,
      "papers": 10
     },
     {
      "label": "basal ganglia",
      "id": "basal-ganglia",
-     "n": 180,
+     "n": 181,
      "share": 0.9,
      "growth": 40,
      "papers": 10
@@ -2179,23 +2179,31 @@ export const trends = {
      "id": "auditory-cortex",
      "n": 179,
      "share": 0.9,
-     "growth": 80,
-     "papers": 10
-    },
-    {
-     "label": "synaptic plasticity",
-     "id": "synaptic-plasticity",
-     "n": 179,
-     "share": 0.9,
-     "growth": -15,
+     "growth": 81,
      "papers": 10
     },
     {
      "label": "single-cell transcriptomics",
      "id": "single-cell-transcriptomics",
-     "n": 178,
-     "share": 0.9,
-     "growth": 13,
+     "n": 176,
+     "share": 0.8,
+     "growth": 12,
+     "papers": 10
+    },
+    {
+     "label": "synaptic plasticity",
+     "id": "synaptic-plasticity",
+     "n": 174,
+     "share": 0.8,
+     "growth": -17,
+     "papers": 10
+    },
+    {
+     "label": "innate immunity",
+     "id": "innate-immunity",
+     "n": 165,
+     "share": 0.8,
+     "growth": 19,
      "papers": 10
     },
     {
@@ -2203,35 +2211,27 @@ export const trends = {
      "id": "neuroplasticity",
      "n": 164,
      "share": 0.8,
-     "growth": 62,
+     "growth": 63,
      "papers": 10
     },
     {
-     "label": "prefrontal cortex",
-     "id": "prefrontal-cortex",
-     "n": 158,
+     "label": "human brain",
+     "id": "human-brain",
+     "n": 163,
      "share": 0.8,
-     "growth": 17,
+     "growth": 251,
      "papers": 10
     },
     {
      "label": "transcriptional regulation",
      "id": "transcriptional-regulation",
-     "n": 158,
+     "n": 160,
      "share": 0.8,
      "growth": -22,
      "papers": 10
-    },
-    {
-     "label": "functional connectivity",
-     "id": "functional-connectivity",
-     "n": 156,
-     "share": 0.8,
-     "growth": -24,
-     "papers": 10
     }
    ],
-   "built": "2026-11-29"
+   "built": "2026-12-29"
   },
   "psych": {
    "total": 1261,
