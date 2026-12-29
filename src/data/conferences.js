@@ -3,345 +3,8 @@
 // CORE ranks are cross-checked against the official CORE2023 export from
 // portal.core.edu.au. Acceptance rates and submission counts come from
 // github.com/Xovee/cs-conf-stats (main track only).
-// Built 2026-12-28.
+// Built 2026-12-29.
 export const ranked = [
-  {
-    "title": "VLDB",
-    "desc": "International Conference on Very Large Data Bases",
-    "area": "ai",
-    "sub": "DB",
-    "frank": "",
-    "ccf": "A",
-    "core": "A*",
-    "coreVerified": true,
-    "nextDeadline": "2026-07-01",
-    "nextYear": 2027,
-    "nextAbstract": "",
-    "estimated": false,
-    "estFrom": "",
-    "rounds": [
-      {
-        "d": "2026-07-01",
-        "label": "",
-        "est": false,
-        "year": 2027,
-        "link": "https://www.vldb.org/2027/",
-        "abs": "2026-06-25"
-      },
-      {
-        "d": "2026-08-01",
-        "label": "",
-        "est": false,
-        "year": 2027,
-        "link": "https://www.vldb.org/2027/",
-        "abs": "2026-07-25"
-      },
-      {
-        "d": "2026-09-01",
-        "label": "",
-        "est": false,
-        "year": 2027,
-        "link": "https://www.vldb.org/2027/",
-        "abs": "2026-08-25"
-      },
-      {
-        "d": "2026-10-01",
-        "label": "",
-        "est": false,
-        "year": 2027,
-        "link": "https://www.vldb.org/2027/",
-        "abs": "2026-09-25"
-      },
-      {
-        "d": "2026-11-01",
-        "label": "",
-        "est": false,
-        "year": 2027,
-        "link": "https://www.vldb.org/2027/",
-        "abs": "2026-10-25"
-      },
-      {
-        "d": "2026-12-01",
-        "label": "",
-        "est": false,
-        "year": 2027,
-        "link": "https://www.vldb.org/2027/",
-        "abs": "2026-11-25"
-      },
-      {
-        "d": "2027-01-01",
-        "label": "",
-        "est": false,
-        "year": 2027,
-        "link": "https://www.vldb.org/2027/",
-        "abs": "2026-12-25"
-      },
-      {
-        "d": "2027-02-01",
-        "label": "",
-        "est": false,
-        "year": 2027,
-        "link": "https://www.vldb.org/2027/",
-        "abs": "2027-01-25"
-      },
-      {
-        "d": "2027-03-01",
-        "label": "",
-        "est": false,
-        "year": 2027,
-        "link": "https://www.vldb.org/2027/",
-        "abs": "2027-02-25"
-      },
-      {
-        "d": "2027-04-01",
-        "label": "",
-        "est": true,
-        "from": "2025-04-01",
-        "abs": ""
-      },
-      {
-        "d": "2027-05-01",
-        "label": "",
-        "est": true,
-        "from": "2025-05-01",
-        "abs": ""
-      },
-      {
-        "d": "2027-06-01",
-        "label": "",
-        "est": true,
-        "from": "2025-06-01",
-        "abs": ""
-      }
-    ],
-    "dblp": "vldb",
-    "csr": "DB",
-    "edition": "53rd",
-    "best": "vldb",
-    "link": "https://www.vldb.org/2027/",
-    "date": "August 23 - August 27, 2027",
-    "place": "Athens, Greece",
-    "cc": "gr",
-    "city": "rooftop dinner under the lit Acropolis, souvlaki on Mitropoleos, Sunday flea at Monastiraki",
-    "cycles": 12,
-    "roundLabels": [],
-    "proceedings": "full",
-    "rates": [
-      {
-        "y": 1985,
-        "r": 15.1
-      },
-      {
-        "y": 1986,
-        "r": 19.4
-      },
-      {
-        "y": 1988,
-        "r": 17.8
-      },
-      {
-        "y": 1991,
-        "r": 15.7
-      },
-      {
-        "y": 1994,
-        "r": 18.4
-      },
-      {
-        "y": 1995,
-        "r": 17.5
-      },
-      {
-        "y": 1996,
-        "r": 13.8
-      },
-      {
-        "y": 1997,
-        "r": 14.9
-      },
-      {
-        "y": 1998,
-        "r": 15.5
-      },
-      {
-        "y": 1999,
-        "r": 13.2
-      },
-      {
-        "y": 2000,
-        "r": 15.2
-      },
-      {
-        "y": 2001,
-        "r": 17.5
-      },
-      {
-        "y": 2002,
-        "r": 16.0
-      },
-      {
-        "y": 2003,
-        "r": 18.2
-      },
-      {
-        "y": 2004,
-        "r": 17.9
-      },
-      {
-        "y": 2005,
-        "r": 16.4
-      },
-      {
-        "y": 2006,
-        "r": 13.3
-      },
-      {
-        "y": 2007,
-        "r": 18.2
-      },
-      {
-        "y": 2008,
-        "r": 17.1
-      },
-      {
-        "y": 2009,
-        "r": 17.4
-      },
-      {
-        "y": 2010,
-        "r": 17.6
-      },
-      {
-        "y": 2011,
-        "r": 18.1
-      },
-      {
-        "y": 2012,
-        "r": 20.3
-      },
-      {
-        "y": 2013,
-        "r": 22.7
-      },
-      {
-        "y": 2015,
-        "r": 21.3
-      },
-      {
-        "y": 2025,
-        "r": 22.9
-      }
-    ],
-    "subs": [
-      {
-        "y": 1985,
-        "n": 298
-      },
-      {
-        "y": 1986,
-        "n": 247
-      },
-      {
-        "y": 1988,
-        "n": 236
-      },
-      {
-        "y": 1991,
-        "n": 318
-      },
-      {
-        "y": 1994,
-        "n": 293
-      },
-      {
-        "y": 1995,
-        "n": 297
-      },
-      {
-        "y": 1996,
-        "n": 349
-      },
-      {
-        "y": 1997,
-        "n": 355
-      },
-      {
-        "y": 1998,
-        "n": 328
-      },
-      {
-        "y": 1999,
-        "n": 387
-      },
-      {
-        "y": 2000,
-        "n": 349
-      },
-      {
-        "y": 2001,
-        "n": 337
-      },
-      {
-        "y": 2002,
-        "n": 431
-      },
-      {
-        "y": 2003,
-        "n": 411
-      },
-      {
-        "y": 2004,
-        "n": 463
-      },
-      {
-        "y": 2005,
-        "n": 517
-      },
-      {
-        "y": 2006,
-        "n": 626
-      },
-      {
-        "y": 2007,
-        "n": 594
-      },
-      {
-        "y": 2008,
-        "n": 590
-      },
-      {
-        "y": 2009,
-        "n": 575
-      },
-      {
-        "y": 2010,
-        "n": 478
-      },
-      {
-        "y": 2011,
-        "n": 553
-      },
-      {
-        "y": 2012,
-        "n": 659
-      },
-      {
-        "y": 2013,
-        "n": 559
-      },
-      {
-        "y": 2015,
-        "n": 710
-      },
-      {
-        "y": 2025,
-        "n": 1613
-      }
-    ],
-    "rateSrc": "csc",
-    "rateSlug": "vldb",
-    "tier": 1
-  },
   {
     "title": "BIBM",
     "desc": "IEEE International Conference on Bioinformatics and Biomedicine",
@@ -2028,6 +1691,342 @@ export const ranked = [
     ],
     "rateSrc": "csc",
     "rateSlug": "hpca",
+    "tier": 1
+  },
+  {
+    "title": "VLDB",
+    "desc": "International Conference on Very Large Data Bases",
+    "area": "ai",
+    "sub": "DB",
+    "frank": "",
+    "ccf": "A",
+    "core": "A*",
+    "coreVerified": true,
+    "nextDeadline": "2026-08-01",
+    "nextYear": 2027,
+    "nextAbstract": "",
+    "estimated": false,
+    "estFrom": "",
+    "rounds": [
+      {
+        "d": "2026-08-01",
+        "label": "",
+        "est": false,
+        "year": 2027,
+        "link": "https://www.vldb.org/2027/",
+        "abs": "2026-07-25"
+      },
+      {
+        "d": "2026-09-01",
+        "label": "",
+        "est": false,
+        "year": 2027,
+        "link": "https://www.vldb.org/2027/",
+        "abs": "2026-08-25"
+      },
+      {
+        "d": "2026-10-01",
+        "label": "",
+        "est": false,
+        "year": 2027,
+        "link": "https://www.vldb.org/2027/",
+        "abs": "2026-09-25"
+      },
+      {
+        "d": "2026-11-01",
+        "label": "",
+        "est": false,
+        "year": 2027,
+        "link": "https://www.vldb.org/2027/",
+        "abs": "2026-10-25"
+      },
+      {
+        "d": "2026-12-01",
+        "label": "",
+        "est": false,
+        "year": 2027,
+        "link": "https://www.vldb.org/2027/",
+        "abs": "2026-11-25"
+      },
+      {
+        "d": "2027-01-01",
+        "label": "",
+        "est": false,
+        "year": 2027,
+        "link": "https://www.vldb.org/2027/",
+        "abs": "2026-12-25"
+      },
+      {
+        "d": "2027-02-01",
+        "label": "",
+        "est": false,
+        "year": 2027,
+        "link": "https://www.vldb.org/2027/",
+        "abs": "2027-01-25"
+      },
+      {
+        "d": "2027-03-01",
+        "label": "",
+        "est": false,
+        "year": 2027,
+        "link": "https://www.vldb.org/2027/",
+        "abs": "2027-02-25"
+      },
+      {
+        "d": "2027-04-01",
+        "label": "",
+        "est": true,
+        "from": "2025-04-01",
+        "abs": ""
+      },
+      {
+        "d": "2027-05-01",
+        "label": "",
+        "est": true,
+        "from": "2025-05-01",
+        "abs": ""
+      },
+      {
+        "d": "2027-06-01",
+        "label": "",
+        "est": true,
+        "from": "2025-06-01",
+        "abs": ""
+      },
+      {
+        "d": "2027-07-01",
+        "label": "",
+        "est": true,
+        "from": "2025-07-01",
+        "abs": ""
+      }
+    ],
+    "dblp": "vldb",
+    "csr": "DB",
+    "edition": "53rd",
+    "best": "vldb",
+    "link": "https://www.vldb.org/2027/",
+    "date": "August 23 - August 27, 2027",
+    "place": "Athens, Greece",
+    "cc": "gr",
+    "city": "rooftop dinner under the lit Acropolis, souvlaki on Mitropoleos, Sunday flea at Monastiraki",
+    "cycles": 12,
+    "roundLabels": [],
+    "proceedings": "full",
+    "rates": [
+      {
+        "y": 1985,
+        "r": 15.1
+      },
+      {
+        "y": 1986,
+        "r": 19.4
+      },
+      {
+        "y": 1988,
+        "r": 17.8
+      },
+      {
+        "y": 1991,
+        "r": 15.7
+      },
+      {
+        "y": 1994,
+        "r": 18.4
+      },
+      {
+        "y": 1995,
+        "r": 17.5
+      },
+      {
+        "y": 1996,
+        "r": 13.8
+      },
+      {
+        "y": 1997,
+        "r": 14.9
+      },
+      {
+        "y": 1998,
+        "r": 15.5
+      },
+      {
+        "y": 1999,
+        "r": 13.2
+      },
+      {
+        "y": 2000,
+        "r": 15.2
+      },
+      {
+        "y": 2001,
+        "r": 17.5
+      },
+      {
+        "y": 2002,
+        "r": 16.0
+      },
+      {
+        "y": 2003,
+        "r": 18.2
+      },
+      {
+        "y": 2004,
+        "r": 17.9
+      },
+      {
+        "y": 2005,
+        "r": 16.4
+      },
+      {
+        "y": 2006,
+        "r": 13.3
+      },
+      {
+        "y": 2007,
+        "r": 18.2
+      },
+      {
+        "y": 2008,
+        "r": 17.1
+      },
+      {
+        "y": 2009,
+        "r": 17.4
+      },
+      {
+        "y": 2010,
+        "r": 17.6
+      },
+      {
+        "y": 2011,
+        "r": 18.1
+      },
+      {
+        "y": 2012,
+        "r": 20.3
+      },
+      {
+        "y": 2013,
+        "r": 22.7
+      },
+      {
+        "y": 2015,
+        "r": 21.3
+      },
+      {
+        "y": 2025,
+        "r": 22.9
+      }
+    ],
+    "subs": [
+      {
+        "y": 1985,
+        "n": 298
+      },
+      {
+        "y": 1986,
+        "n": 247
+      },
+      {
+        "y": 1988,
+        "n": 236
+      },
+      {
+        "y": 1991,
+        "n": 318
+      },
+      {
+        "y": 1994,
+        "n": 293
+      },
+      {
+        "y": 1995,
+        "n": 297
+      },
+      {
+        "y": 1996,
+        "n": 349
+      },
+      {
+        "y": 1997,
+        "n": 355
+      },
+      {
+        "y": 1998,
+        "n": 328
+      },
+      {
+        "y": 1999,
+        "n": 387
+      },
+      {
+        "y": 2000,
+        "n": 349
+      },
+      {
+        "y": 2001,
+        "n": 337
+      },
+      {
+        "y": 2002,
+        "n": 431
+      },
+      {
+        "y": 2003,
+        "n": 411
+      },
+      {
+        "y": 2004,
+        "n": 463
+      },
+      {
+        "y": 2005,
+        "n": 517
+      },
+      {
+        "y": 2006,
+        "n": 626
+      },
+      {
+        "y": 2007,
+        "n": 594
+      },
+      {
+        "y": 2008,
+        "n": 590
+      },
+      {
+        "y": 2009,
+        "n": 575
+      },
+      {
+        "y": 2010,
+        "n": 478
+      },
+      {
+        "y": 2011,
+        "n": 553
+      },
+      {
+        "y": 2012,
+        "n": 659
+      },
+      {
+        "y": 2013,
+        "n": 559
+      },
+      {
+        "y": 2015,
+        "n": 710
+      },
+      {
+        "y": 2025,
+        "n": 1613
+      }
+    ],
+    "rateSrc": "csc",
+    "rateSlug": "vldb",
     "tier": 1
   },
   {
@@ -20587,7 +20586,7 @@ export const journals = [
       }
     ],
     "cites": 3.5,
-    "h": 203,
+    "h": 204,
     "oa": "https://openalex.org/S56603566",
     "link": "https://dblp.org/db/journals/scl/index.html"
   },
@@ -21055,7 +21054,7 @@ export const journals = [
       }
     ],
     "cites": 3.6,
-    "h": 31,
+    "h": 32,
     "oa": "https://openalex.org/S4210184083",
     "link": ""
   },
@@ -22765,7 +22764,7 @@ export const journals = [
       }
     ],
     "cites": 14.8,
-    "h": 505,
+    "h": 506,
     "oa": "https://openalex.org/S192051125",
     "link": ""
   },
@@ -26942,7 +26941,7 @@ export const journals = [
       }
     ],
     "cites": 0.2,
-    "h": 65,
+    "h": 66,
     "oa": "https://openalex.org/S99675065",
     "link": ""
   },

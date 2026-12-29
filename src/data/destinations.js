@@ -3,7 +3,7 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-12-28.
+// Built 2026-12-29.
 export const destinations = {
  "items": [
   {
@@ -1707,6 +1707,38 @@ export const destinations = {
    "lon": 151.1997
   },
   {
+   "title": "CLUSTER",
+   "desc": "IEEE International Conference on Cluster Computing",
+   "year": 2027,
+   "place": "Rennes, France",
+   "date": "September 21-24, 2027",
+   "city": "Rennes",
+   "country": "France",
+   "dest": "France",
+   "icon": "wine-bottle",
+   "ccf": "B",
+   "core": "C",
+   "sub": "DS",
+   "deadline": "",
+   "open": false,
+   "link": "https://clustercomp.org/2027/",
+   "q": "rennes, france rennes france ",
+   "field": "Architecture & systems",
+   "group": "computing",
+   "honors": [
+    {
+     "t": "CCF B",
+     "k": "ccf-b"
+    },
+    {
+     "t": "CORE C",
+     "k": "core-c"
+    }
+   ],
+   "lat": 48.1113,
+   "lon": -1.68
+  },
+  {
    "title": "CNS",
    "desc": "Cognitive Neuroscience Society Annual Meeting",
    "year": 2027,
@@ -1727,6 +1759,34 @@ export const destinations = {
    "honors": [],
    "lat": 42.3588,
    "lon": -71.0578
+  },
+  {
+   "title": "CODES+ISSS",
+   "desc": "International Conference on Hardware/Software Co-design and System Synthesis",
+   "year": 2027,
+   "place": "Long Beach, California, USA",
+   "date": "October 10-15, 2027",
+   "city": "Long Beach",
+   "country": "United States",
+   "dest": "California",
+   "icon": "sun",
+   "ccf": "B",
+   "core": "N",
+   "sub": "DS",
+   "deadline": "2027-03-29",
+   "open": true,
+   "link": "https://esweek.org/codes_isss_cfp/",
+   "q": "long beach, california, usa long beach united states ",
+   "field": "Architecture & systems",
+   "group": "computing",
+   "honors": [
+    {
+     "t": "CCF B",
+     "k": "ccf-b"
+    }
+   ],
+   "lat": 33.769,
+   "lon": -118.1916
   },
   {
    "title": "CogSci",
@@ -2696,6 +2756,34 @@ export const destinations = {
    ],
    "lat": 20.4842,
    "lon": -87.249
+  },
+  {
+   "title": "EMSOFT",
+   "desc": "International Conference on Embedded Software",
+   "year": 2027,
+   "place": "Long Beach, California, USA",
+   "date": "October 10-15, 2027",
+   "city": "Long Beach",
+   "country": "United States",
+   "dest": "California",
+   "icon": "sun",
+   "ccf": "B",
+   "core": "N",
+   "sub": "MX",
+   "deadline": "2027-03-29",
+   "open": true,
+   "link": "https://esweek.org/emsoft/",
+   "q": "long beach, california, usa long beach united states ",
+   "field": "Interdisciplinary computing",
+   "group": "computing",
+   "honors": [
+    {
+     "t": "CCF B",
+     "k": "ccf-b"
+    }
+   ],
+   "lat": 33.769,
+   "lon": -118.1916
   },
   {
    "title": "Epidemics",
@@ -7957,7 +8045,7 @@ export const destinations = {
   {
    "name": "California",
    "icon": "sun",
-   "n": 14
+   "n": 16
   },
   {
    "name": "Italy",
@@ -7982,7 +8070,7 @@ export const destinations = {
   {
    "name": "France",
    "icon": "wine-bottle",
-   "n": 5
+   "n": 6
   },
   {
    "name": "Germany",
