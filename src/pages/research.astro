@@ -152,6 +152,13 @@ const inKindAwards = [
   },
   {
     agency: 'NAIRR', logo: '/icons/nairr.svg',
+    title: 'NAIRR Pilot research allocation: Beyond Triples: Graph-Theoretic Signatures of How Large Language Models Store, Edit, and Lose Knowledge',
+    awardNo: 'NAIRR260414', period: '12/2026–12/2027', amount: '3,000 GPU Hours', role: 'Sole PI',
+    desc: 'Purdue Anvil: 3,000 GPU hours on H100.',
+    link: '',
+  },
+  {
+    agency: 'NAIRR', logo: '/icons/nairr.svg',
     title: 'NAIRR Pilot Start-up Project',
     awardNo: '', period: '02/2026–05/2026', amount: '2,000 GPU Hours', role: 'Sole PI',
     desc: 'NAIRR pilot allocation for GPU-based research.',
@@ -471,7 +478,7 @@ const service = [
           })}
         </div>
       <h4 class="aw-group">In-kind awards (computing resources), counted apart from external funding</h4>
-      <p class="section-lead">Total in kind: 6,000 GPU hours, 6 months of Cloud TPU and $5,000 in cloud credits.</p>
+      <p class="section-lead">Total in kind: 9,000 GPU hours, 6 months of Cloud TPU and $5,000 in cloud credits.</p>
       <div class="awards">
           {inKindAwards.map((g) => {
             const RowTag = g.link && g.link !== '#' ? 'a' : 'div';
