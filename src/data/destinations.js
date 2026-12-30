@@ -3,7 +3,7 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-12-29.
+// Built 2026-12-30.
 export const destinations = {
  "items": [
   {
@@ -2975,6 +2975,38 @@ export const destinations = {
    ],
    "lat": 37.9756,
    "lon": 23.7348
+  },
+  {
+   "title": "Euro-Par",
+   "desc": "European Conference on Parallel and Distributed Computing",
+   "year": 2027,
+   "place": "Groningen, Netherlands",
+   "date": "August 23-27, 2027",
+   "city": "Groningen",
+   "country": "Netherlands",
+   "dest": "Netherlands",
+   "icon": "bicycle",
+   "ccf": "B",
+   "core": "B",
+   "sub": "DS",
+   "deadline": "",
+   "open": false,
+   "link": "https://2027.euro-par.org/",
+   "q": "groningen, netherlands groningen netherlands ",
+   "field": "Architecture & systems",
+   "group": "computing",
+   "honors": [
+    {
+     "t": "CCF B",
+     "k": "ccf-b"
+    },
+    {
+     "t": "CORE B",
+     "k": "core-b"
+    }
+   ],
+   "lat": 53.2191,
+   "lon": 6.568
   },
   {
    "title": "EUROCRYPT",
@@ -8065,7 +8097,7 @@ export const destinations = {
   {
    "name": "Netherlands",
    "icon": "bicycle",
-   "n": 12
+   "n": 13
   },
   {
    "name": "France",
