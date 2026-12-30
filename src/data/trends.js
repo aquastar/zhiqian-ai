@@ -1727,7 +1727,7 @@ export const trends = {
    "built": "2026-12-11"
   },
   "opt": {
-   "total": 1040,
+   "total": 1117,
    "journals": 5,
    "confs": [],
    "missing": [],
@@ -1736,72 +1736,80 @@ export const trends = {
      "label": "non-convex optimization",
      "id": "nonconvex-optimization",
      "n": 38,
-     "share": 3.7,
-     "growth": 21,
+     "share": 3.4,
+     "growth": 33,
      "papers": 10
     },
     {
      "label": "combinatorial optimization",
      "id": "combinatorial-optimization",
      "n": 36,
-     "share": 3.5,
-     "growth": 94,
+     "share": 3.2,
+     "growth": 100,
      "papers": 10
     },
     {
      "label": "approximation algorithms",
      "id": "approximation-algorithms",
-     "n": 19,
-     "share": 1.8,
-     "growth": -22,
+     "n": 22,
+     "share": 2.0,
+     "growth": -1,
      "papers": 10
     },
     {
      "label": "first-order methods",
      "id": "first-order-methods",
      "n": 19,
-     "share": 1.8,
-     "growth": 64,
+     "share": 1.7,
+     "growth": 79,
      "papers": 10
     },
     {
      "label": "exact algorithms",
      "id": "exact-algorithms",
      "n": 17,
-     "share": 1.6,
-     "growth": 109,
+     "share": 1.5,
+     "growth": 129,
      "papers": 10
     },
     {
      "label": "dynamic pricing",
      "id": "dynamic-pricing",
      "n": 16,
-     "share": 1.5,
-     "growth": 38,
+     "share": 1.4,
+     "growth": 16,
+     "papers": 10
+    },
+    {
+     "label": "information asymmetry",
+     "id": "information-asymmetry",
+     "n": 16,
+     "share": 1.4,
+     "growth": -6,
      "papers": 10
     },
     {
      "label": "robust optimization",
      "id": "robust-optimization",
      "n": 16,
-     "share": 1.5,
-     "growth": -24,
+     "share": 1.4,
+     "growth": -16,
      "papers": 10
     },
     {
      "label": "stochastic optimization",
      "id": "stochastic-optimization",
      "n": 16,
-     "share": 1.5,
-     "growth": 53,
+     "share": 1.4,
+     "growth": 68,
      "papers": 10
     },
     {
      "label": "computational complexity",
      "id": "computational-complexity",
      "n": 15,
-     "share": 1.4,
-     "growth": 43,
+     "share": 1.3,
+     "growth": 57,
      "papers": 10
     },
     {
@@ -1809,7 +1817,7 @@ export const trends = {
      "id": "column-generation",
      "n": 14,
      "share": 1.3,
-     "growth": 141,
+     "growth": 164,
      "papers": 10
     },
     {
@@ -1817,7 +1825,7 @@ export const trends = {
      "id": "distributionally-robust-optimization",
      "n": 14,
      "share": 1.3,
-     "growth": -29,
+     "growth": -30,
      "papers": 10
     },
     {
@@ -1825,7 +1833,7 @@ export const trends = {
      "id": "nonsmooth-optimization",
      "n": 14,
      "share": 1.3,
-     "growth": -7,
+     "growth": 2,
      "papers": 10
     },
     {
@@ -1837,11 +1845,19 @@ export const trends = {
      "papers": 10
     },
     {
+     "label": "mixed-integer linear programming",
+     "id": "mixed-integer-linear-programming",
+     "n": 13,
+     "share": 1.2,
+     "growth": 23,
+     "papers": 10
+    },
+    {
      "label": "mixed integer programming",
      "id": "mixed-integer-programming",
      "n": 13,
      "share": 1.2,
-     "growth": -25,
+     "growth": -18,
      "papers": 10
     },
     {
@@ -1849,51 +1865,35 @@ export const trends = {
      "id": "semidefinite-programming",
      "n": 13,
      "share": 1.2,
-     "growth": -34,
+     "growth": -28,
      "papers": 10
     },
     {
      "label": "branch and bound",
      "id": "branch-and-bound",
      "n": 12,
-     "share": 1.2,
-     "growth": 3,
+     "share": 1.1,
+     "growth": 13,
      "papers": 10
     },
     {
-     "label": "mixed-integer linear programming",
-     "id": "mixed-integer-linear-programming",
+     "label": "corporate governance",
+     "id": "corporate-governance",
      "n": 12,
-     "share": 1.2,
-     "growth": 3,
+     "share": 1.1,
+     "growth": 62,
      "papers": 10
     },
     {
      "label": "online algorithms",
      "id": "online-algorithms",
      "n": 12,
-     "share": 1.2,
-     "growth": 416,
-     "papers": 10
-    },
-    {
-     "label": "facility location",
-     "id": "facility-location",
-     "n": 11,
      "share": 1.1,
-     "growth": 5,
-     "papers": 10
-    },
-    {
-     "label": "global convergence",
-     "id": "global-convergence",
-     "n": 11,
-     "share": 1.1,
-     "growth": -41,
+     "growth": 466,
      "papers": 10
     }
    ],
-   "built": "2026-11-30"
+   "built": "2026-12-30"
   },
   "amath": {
    "total": 1138,
