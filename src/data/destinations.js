@@ -3,7 +3,7 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-12-30.
+// Built 2026-12-31.
 export const destinations = {
  "items": [
   {
@@ -4217,6 +4217,38 @@ export const destinations = {
    "lon": -6.2606
   },
   {
+   "title": "ICPP",
+   "desc": "International Conference on Parallel Processing",
+   "year": 2027,
+   "place": "Sapporo, Japan",
+   "date": "September 13-17, 2027",
+   "city": "Sapporo",
+   "country": "Japan",
+   "dest": "Japan",
+   "icon": "torii-gate",
+   "ccf": "B",
+   "core": "B",
+   "sub": "DS",
+   "deadline": "",
+   "open": false,
+   "link": "https://icpp2027.github.io/",
+   "q": "sapporo, japan sapporo japan ",
+   "field": "Architecture & systems",
+   "group": "computing",
+   "honors": [
+    {
+     "t": "CCF B",
+     "k": "ccf-b"
+    },
+    {
+     "t": "CORE B",
+     "k": "core-b"
+    }
+   ],
+   "lat": 43.0619,
+   "lon": 141.3543
+  },
+  {
    "title": "ICRA",
    "desc": "IEEE International Conference on Robotics and Automation",
    "year": 2027,
@@ -5052,6 +5084,38 @@ export const destinations = {
    ],
    "lat": -34.9059,
    "lon": -56.1913
+  },
+  {
+   "title": "ITC",
+   "desc": "International Test Conference",
+   "year": 2027,
+   "place": "Grand Hyatt San Antonio Riverwalk, TX, USA",
+   "date": "October 10-15, 2027",
+   "city": "TX",
+   "country": "United States",
+   "dest": "",
+   "icon": "",
+   "ccf": "B",
+   "core": "A",
+   "sub": "DS",
+   "deadline": "2027-04-09",
+   "open": true,
+   "link": "https://www.itctestweek.org/",
+   "q": "grand hyatt san antonio riverwalk, tx, usa tx united states texas",
+   "field": "Architecture & systems",
+   "group": "computing",
+   "honors": [
+    {
+     "t": "CCF B",
+     "k": "ccf-b"
+    },
+    {
+     "t": "CORE A",
+     "k": "core-a"
+    }
+   ],
+   "lat": 31.2639,
+   "lon": -98.5456
   },
   {
    "title": "IUI",
@@ -8072,7 +8136,7 @@ export const destinations = {
   {
    "name": "Japan",
    "icon": "torii-gate",
-   "n": 11
+   "n": 12
   },
   {
    "name": "California",
