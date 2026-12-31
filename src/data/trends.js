@@ -3421,7 +3421,7 @@ export const trends = {
    "built": "2026-12-27"
   },
   "physics": {
-   "total": 3794,
+   "total": 3762,
    "journals": 6,
    "confs": [],
    "missing": [],
@@ -3431,15 +3431,15 @@ export const trends = {
      "id": "spin-orbit-coupling",
      "n": 68,
      "share": 1.8,
-     "growth": 60,
+     "growth": 61,
      "papers": 10
     },
     {
      "label": "quantum simulation",
      "id": "quantum-simulation",
      "n": 55,
-     "share": 1.4,
-     "growth": -8,
+     "share": 1.5,
+     "growth": -7,
      "papers": 10
     },
     {
@@ -3447,7 +3447,7 @@ export const trends = {
      "id": "spintronics",
      "n": 50,
      "share": 1.3,
-     "growth": 121,
+     "growth": 123,
      "papers": 10
     },
     {
@@ -3461,9 +3461,9 @@ export const trends = {
     {
      "label": "quantum many-body systems",
      "id": "quantum-many-body-systems",
-     "n": 46,
+     "n": 47,
      "share": 1.2,
-     "growth": 92,
+     "growth": 98,
      "papers": 10
     },
     {
@@ -3471,7 +3471,7 @@ export const trends = {
      "id": "time-reversal-symmetry-breaking",
      "n": 46,
      "share": 1.2,
-     "growth": 15,
+     "growth": 16,
      "papers": 10
     },
     {
@@ -3479,15 +3479,7 @@ export const trends = {
      "id": "open-quantum-systems",
      "n": 44,
      "share": 1.2,
-     "growth": -6,
-     "papers": 10
-    },
-    {
-     "label": "quantum error correction",
-     "id": "quantum-error-correction",
-     "n": 43,
-     "share": 1.1,
-     "growth": 102,
+     "growth": -5,
      "papers": 10
     },
     {
@@ -3495,7 +3487,7 @@ export const trends = {
      "id": "electron-phonon-coupling",
      "n": 41,
      "share": 1.1,
-     "growth": 47,
+     "growth": 48,
      "papers": 10
     },
     {
@@ -3503,7 +3495,7 @@ export const trends = {
      "id": "strongly-correlated-electron-systems",
      "n": 41,
      "share": 1.1,
-     "growth": 62,
+     "growth": 63,
      "papers": 10
     },
     {
@@ -3515,11 +3507,19 @@ export const trends = {
      "papers": 10
     },
     {
+     "label": "quantum error correction",
+     "id": "quantum-error-correction",
+     "n": 40,
+     "share": 1.1,
+     "growth": 89,
+     "papers": 10
+    },
+    {
      "label": "Berry curvature",
      "id": "berry-curvature",
      "n": 38,
      "share": 1.0,
-     "growth": 90,
+     "growth": 92,
      "papers": 10
     },
     {
@@ -3527,7 +3527,7 @@ export const trends = {
      "id": "energy-dissipation",
      "n": 37,
      "share": 1.0,
-     "growth": 32,
+     "growth": 33,
      "papers": 10
     },
     {
@@ -3535,15 +3535,7 @@ export const trends = {
      "id": "phase-transitions",
      "n": 37,
      "share": 1.0,
-     "growth": -16,
-     "papers": 10
-    },
-    {
-     "label": "heavy-ion collisions",
-     "id": "heavy-ion-collisions",
-     "n": 36,
-     "share": 0.9,
-     "growth": 42,
+     "growth": -12,
      "papers": 10
     },
     {
@@ -3551,7 +3543,7 @@ export const trends = {
      "id": "decoherence",
      "n": 34,
      "share": 0.9,
-     "growth": 11,
+     "growth": 12,
      "papers": 10
     },
     {
@@ -3559,7 +3551,7 @@ export const trends = {
      "id": "quantum-metrology",
      "n": 34,
      "share": 0.9,
-     "growth": -9,
+     "growth": -8,
      "papers": 10
     },
     {
@@ -3567,7 +3559,7 @@ export const trends = {
      "id": "topological-defects",
      "n": 34,
      "share": 0.9,
-     "growth": -9,
+     "growth": -8,
      "papers": 10
     },
     {
@@ -3575,7 +3567,7 @@ export const trends = {
      "id": "transition-metal-dichalcogenides",
      "n": 34,
      "share": 0.9,
-     "growth": 16,
+     "growth": 12,
      "papers": 10
     },
     {
@@ -3583,11 +3575,19 @@ export const trends = {
      "id": "charge-density-wave",
      "n": 33,
      "share": 0.9,
-     "growth": -5,
+     "growth": -4,
+     "papers": 10
+    },
+    {
+     "label": "heavy-ion collisions",
+     "id": "heavy-ion-collisions",
+     "n": 33,
+     "share": 0.9,
+     "growth": 32,
      "papers": 10
     }
    ],
-   "built": "2026-12-02"
+   "built": "2026-12-31"
   },
   "quantum": {
    "total": 3643,
