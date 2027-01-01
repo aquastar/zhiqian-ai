@@ -3,496 +3,9 @@
 // CCF A or B, or CORE A* or A, every hand-kept venue on the field
 // tabs, and the venues added by hand in the script. Destinations mix cities, countries and
 // regions, because that is how people choose where to go.
-// Built 2026-12-31.
+// Built 2027-01-01.
 export const destinations = {
  "items": [
-  {
-   "title": "ACM SIGGRAPH ASIA",
-   "desc": "ACM SIGGRAPH Annual Conference in Asia",
-   "year": 2026,
-   "place": "KLCC, Kuala Lumpur, Malaysia",
-   "date": "December 1-4, 2026",
-   "city": "KLCC",
-   "country": "Malaysia",
-   "dest": "Southeast Asia",
-   "icon": "leaf",
-   "ccf": "N",
-   "core": "A*",
-   "sub": "CG",
-   "deadline": "2026-05-12",
-   "open": false,
-   "link": "https://asia.siggraph.org/2026/",
-   "q": "klcc, kuala lumpur, malaysia klcc malaysia ",
-   "field": "Graphics & multimedia",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "CORE A*",
-     "k": "core-as"
-    }
-   ],
-   "lat": 3.1592,
-   "lon": 101.7134
-  },
-  {
-   "title": "ACSAC",
-   "desc": "Annual Computer Security Applications Conference",
-   "year": 2026,
-   "place": "Los Angeles, California, USA",
-   "date": "December 7-11, 2026",
-   "city": "Los Angeles",
-   "country": "United States",
-   "dest": "California",
-   "icon": "sun",
-   "ccf": "B",
-   "core": "A",
-   "sub": "SC",
-   "deadline": "2026-05-26",
-   "open": false,
-   "link": "https://www.acsac.org/2026/",
-   "q": "los angeles, california, usa los angeles united states ",
-   "field": "Security, other",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "CCF B",
-     "k": "ccf-b"
-    },
-    {
-     "t": "CORE A",
-     "k": "core-a"
-    }
-   ],
-   "lat": 34.0537,
-   "lon": -118.2428
-  },
-  {
-   "title": "AGU",
-   "desc": "American Geophysical Union Annual Meeting",
-   "year": 2026,
-   "place": "San Francisco, California, USA",
-   "date": "December 7-11, 2026",
-   "city": "San Francisco",
-   "country": "United States",
-   "dest": "California",
-   "icon": "sun",
-   "ccf": "N",
-   "core": "N",
-   "deadline": "",
-   "open": false,
-   "link": "https://www.agu.org/annual-meeting",
-   "q": "san francisco, california, usa san francisco united states ",
-   "field": "Dynamical systems",
-   "group": "math",
-   "honors": [
-    {
-     "t": "Earth and space science flagship",
-     "k": "field"
-    }
-   ],
-   "lat": 37.7879,
-   "lon": -122.4075
-  },
-  {
-   "title": "AI4Mat",
-   "desc": "AI for Accelerated Materials Design, NeurIPS workshop",
-   "year": 2026,
-   "place": "Sydney, Australia",
-   "date": "December 12, 2026",
-   "city": "Sydney",
-   "country": "Australia",
-   "dest": "Australia & NZ",
-   "icon": "kiwi-bird",
-   "ccf": "N",
-   "core": "N",
-   "deadline": "",
-   "open": false,
-   "link": "https://sites.google.com/view/ai4mat",
-   "q": "sydney, australia sydney australia ",
-   "field": "Materials",
-   "group": "science",
-   "honors": [],
-   "lat": -33.8698,
-   "lon": 151.2083
-  },
-  {
-   "title": "ASIACRYPT",
-   "desc": "International Conference on the Theory and Application of Cryptology and Information Security",
-   "year": 2026,
-   "place": "Hong Kong, China",
-   "date": "December 7-11, 2026",
-   "city": "Hong Kong",
-   "country": "Hong Kong",
-   "dest": "Hong Kong",
-   "icon": "city",
-   "ccf": "B",
-   "core": "A",
-   "sub": "SC",
-   "deadline": "2026-05-22",
-   "open": false,
-   "link": "https://asiacrypt.iacr.org/2026/",
-   "q": "hong kong, china hong kong hong kong ",
-   "field": "Security, other",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "CCF B",
-     "k": "ccf-b"
-    },
-    {
-     "t": "CORE A",
-     "k": "core-a"
-    }
-   ],
-   "lat": 22.2818,
-   "lon": 114.1583
-  },
-  {
-   "title": "AusDM",
-   "desc": "Australasian Data Science and Machine Learning Conference",
-   "year": 2026,
-   "place": "Sydney, New South Wales, Australia",
-   "date": "December 2-4, 2026",
-   "deadline": "2026-07-26",
-   "open": false,
-   "link": "https://ausdm26.ausdm.org/",
-   "city": "Sydney",
-   "country": "Australia",
-   "dest": "UK & Ireland",
-   "icon": "crown",
-   "q": "sydney, new south wales, australia sydney australia ",
-   "ccf": "N",
-   "core": "N",
-   "field": "AI · ML · Data Mining",
-   "group": "computing",
-   "honors": [],
-   "lat": -33.8698,
-   "lon": 151.2083
-  },
-  {
-   "title": "BIBM",
-   "desc": "IEEE International Conference on Bioinformatics and Biomedicine",
-   "year": 2026,
-   "place": "Dallas, USA",
-   "date": "Dec 1-4, 2026",
-   "city": "Dallas",
-   "country": "United States",
-   "dest": "",
-   "icon": "",
-   "ccf": "B",
-   "core": "N",
-   "sub": "MX",
-   "deadline": "2026-07-05",
-   "open": false,
-   "link": "https://ieeebibm.org/BIBM2026/",
-   "q": "dallas, usa dallas united states ",
-   "field": "Biomedical",
-   "group": "science",
-   "honors": [
-    {
-     "t": "CCF B",
-     "k": "ccf-b"
-    }
-   ],
-   "lat": 32.7763,
-   "lon": -96.7969
-  },
-  {
-   "title": "CDC",
-   "honor": "CSS flagship",
-   "desc": "IEEE Conference on Decision and Control",
-   "year": 2026,
-   "place": "Honolulu, Hawaii, USA",
-   "date": "December 15-18, 2026",
-   "deadline": "2026-03-31",
-   "open": false,
-   "link": "https://cdc2026.ieeecss.org/",
-   "city": "Honolulu",
-   "country": "United States",
-   "dest": "Hawaii",
-   "icon": "umbrella-beach",
-   "q": "honolulu, hawaii, usa honolulu united states ",
-   "ccf": "N",
-   "core": "N",
-   "field": "Control",
-   "group": "science",
-   "honors": [
-    {
-     "t": "CSS flagship",
-     "k": "field"
-    }
-   ],
-   "lat": 21.3045,
-   "lon": -157.8557
-  },
-  {
-   "title": "Complex Networks",
-   "desc": "International Conference on Complex Networks and their Applications",
-   "year": 2026,
-   "place": "Granada, Spain",
-   "date": "December 2-4, 2026",
-   "city": "Granada",
-   "country": "Spain",
-   "dest": "Spain & Portugal",
-   "icon": "sun",
-   "ccf": "N",
-   "core": "N",
-   "deadline": "",
-   "open": false,
-   "link": "https://complexnetworks.org/",
-   "q": "granada, spain granada spain ",
-   "field": "Network science",
-   "group": "science",
-   "honors": [],
-   "lat": 37.1735,
-   "lon": -3.5995
-  },
-  {
-   "title": "CoNEXT",
-   "desc": "International Conference on Emerging Networking Experiments and Technologies",
-   "year": 2026,
-   "place": "Utrecht, The Netherlands",
-   "date": "December 7-10, 2026",
-   "city": "Utrecht",
-   "country": "Netherlands",
-   "dest": "Netherlands",
-   "icon": "bicycle",
-   "ccf": "B",
-   "core": "A",
-   "sub": "NW",
-   "deadline": "2026-06-05",
-   "open": false,
-   "link": "https://conferences.sigcomm.org/co-next/2026/#!/home",
-   "q": "utrecht, the netherlands utrecht netherlands ",
-   "field": "Networking",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "CCF B",
-     "k": "ccf-b"
-    },
-    {
-     "t": "CORE A",
-     "k": "core-a"
-    }
-   ],
-   "lat": 52.0907,
-   "lon": 5.1216
-  },
-  {
-   "title": "ICSOC",
-   "desc": "International Conference on Service Oriented Computing",
-   "year": 2026,
-   "place": "Lodz, Poland",
-   "date": "December 1-4, 2026",
-   "city": "Lodz",
-   "country": "Poland",
-   "dest": "",
-   "icon": "",
-   "ccf": "B",
-   "core": "A",
-   "sub": "SE",
-   "deadline": "2026-07-19",
-   "open": false,
-   "link": "https://icsoc2026.it.p.lodz.pl/",
-   "q": "lodz, poland lodz poland ",
-   "field": "Software engineering",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "CCF B",
-     "k": "ccf-b"
-    },
-    {
-     "t": "CORE A",
-     "k": "core-a"
-    }
-   ],
-   "lat": 51.7728,
-   "lon": 19.4785
-  },
-  {
-   "title": "IEEM",
-   "desc": "IEEE International Conference on Industrial Engineering and Engineering Management",
-   "year": 2026,
-   "place": "Singapore",
-   "date": "December 2-5, 2026",
-   "deadline": "2026-09-30",
-   "open": false,
-   "link": "https://www.ieem.org/",
-   "city": "Singapore",
-   "country": "Singapore",
-   "dest": "",
-   "icon": "",
-   "q": "singapore singapore singapore ",
-   "ccf": "N",
-   "core": "N",
-   "field": "Optimization & OR",
-   "group": "math",
-   "honors": [],
-   "lat": 1.3571,
-   "lon": 103.8195
-  },
-  {
-   "title": "Middleware",
-   "desc": "International Middleware Conference",
-   "year": 2026,
-   "place": "Universitat Rovira i Virgili, Tarragona, Spain",
-   "date": "December 14-18, 2026",
-   "city": "Universitat Rovira i Virgili",
-   "country": "Spain",
-   "dest": "Spain & Portugal",
-   "icon": "sun",
-   "ccf": "B",
-   "core": "A",
-   "sub": "SE",
-   "deadline": "2026-06-05",
-   "open": false,
-   "link": "https://middleware-conf.github.io/2026/",
-   "q": "universitat rovira i virgili, tarragona, spain universitat rovira i virgili spain ",
-   "field": "Software engineering",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "CCF B",
-     "k": "ccf-b"
-    },
-    {
-     "t": "CORE A",
-     "k": "core-a"
-    }
-   ],
-   "lat": 41.1227,
-   "lon": 1.2502
-  },
-  {
-   "title": "ML4H",
-   "desc": "Machine Learning for Health Symposium",
-   "year": 2026,
-   "place": "Sydney, Australia",
-   "date": "December 6-7, 2026",
-   "city": "Sydney",
-   "country": "Australia",
-   "dest": "Australia & NZ",
-   "icon": "kiwi-bird",
-   "ccf": "N",
-   "core": "N",
-   "deadline": "",
-   "open": false,
-   "link": "https://ml4h.ahli.cc/",
-   "q": "sydney, australia sydney australia ",
-   "field": "Biomedical",
-   "group": "science",
-   "honors": [],
-   "lat": -33.8698,
-   "lon": 151.2083
-  },
-  {
-   "title": "NeurIPS",
-   "desc": "Conference on Neural Information Processing Systems",
-   "year": 2026,
-   "place": "Sydney, Australia; Atlanta, USA; Paris, France",
-   "date": "December 8-10 (Sydney), December 9-11 (Atlanta and Paris), 2026",
-   "city": "Sydney",
-   "country": "Australia",
-   "dest": "France",
-   "icon": "wine-bottle",
-   "ccf": "A",
-   "core": "A*",
-   "sub": "AI",
-   "deadline": "2026-05-07",
-   "open": false,
-   "link": "https://neurips.cc/Conferences/2026",
-   "q": "sydney, australia; atlanta, usa; paris, france sydney australia ",
-   "field": "AI · ML · Data Mining",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "CCF A",
-     "k": "ccf-a"
-    },
-    {
-     "t": "CORE A*",
-     "k": "core-as"
-    }
-   ],
-   "lat": -33.8698,
-   "lon": 151.2083,
-   "pins": [
-    [
-     -33.8698,
-     151.2083
-    ],
-    [
-     33.7545,
-     -84.3898
-    ],
-    [
-     48.8535,
-     2.3484
-    ]
-   ]
-  },
-  {
-   "title": "RTSS",
-   "desc": "The IEEE Real-Time Systems Symposium",
-   "year": 2026,
-   "place": "Yokohama, Japan",
-   "date": "December 9-11, 2026",
-   "city": "Yokohama",
-   "country": "Japan",
-   "dest": "Japan",
-   "icon": "torii-gate",
-   "ccf": "A",
-   "core": "A*",
-   "sub": "MX",
-   "deadline": "2026-05-26",
-   "open": false,
-   "link": "http://2026.rtss.org/",
-   "q": "yokohama, japan yokohama japan ",
-   "field": "Interdisciplinary computing",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "CCF A",
-     "k": "ccf-a"
-    },
-    {
-     "t": "CORE A*",
-     "k": "core-as"
-    }
-   ],
-   "lat": 35.4503,
-   "lon": 139.6344
-  },
-  {
-   "title": "WINE",
-   "desc": "Conference on Web and Internet Economics",
-   "year": 2026,
-   "place": "Hong Kong, China",
-   "date": "December 1-4, 2026",
-   "city": "Hong Kong",
-   "country": "Hong Kong",
-   "dest": "Hong Kong",
-   "icon": "city",
-   "ccf": "B",
-   "core": "N",
-   "sub": "MX",
-   "deadline": "2026-07-02",
-   "open": false,
-   "link": "https://wine2026conf.github.io/",
-   "q": "hong kong, china hong kong hong kong ",
-   "field": "Interdisciplinary computing",
-   "group": "computing",
-   "honors": [
-    {
-     "t": "CCF B",
-     "k": "ccf-b"
-    }
-   ],
-   "lat": 22.2818,
-   "lon": 114.1583
-  },
   {
    "title": "AAAI",
    "desc": "AAAI Conference on Artificial Intelligence",
@@ -1569,7 +1082,7 @@ export const destinations = {
    "ccf": "B",
    "core": "A",
    "sub": "SC",
-   "deadline": "2027-01-15",
+   "deadline": "2027-02-15",
    "open": true,
    "link": "https://ches.iacr.org/2027/",
    "q": "cancún, mexico cancún mexico ",
@@ -4409,6 +3922,38 @@ export const destinations = {
    "lon": -1.9839
   },
   {
+   "title": "ICWS",
+   "desc": "IEEE International Conference on Web Services (Research Track)",
+   "year": 2027,
+   "place": "Abu Dhabi, UAE",
+   "date": "July 5-9, 2027",
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "dest": "",
+   "icon": "",
+   "ccf": "B",
+   "core": "A",
+   "sub": "SE",
+   "deadline": "2027-03-03",
+   "open": true,
+   "link": "https://services.conferences.computer.org/2027/icws-2027/",
+   "q": "abu dhabi, uae abu dhabi united arab emirates ",
+   "field": "Software engineering",
+   "group": "computing",
+   "honors": [
+    {
+     "t": "CCF B",
+     "k": "ccf-b"
+    },
+    {
+     "t": "CORE A",
+     "k": "core-a"
+    }
+   ],
+   "lat": 24.4538,
+   "lon": 54.3774
+  },
+  {
    "title": "ICWSM",
    "desc": "The International AAAI Conference on Web and Social Media",
    "year": 2027,
@@ -6103,6 +5648,38 @@ export const destinations = {
    ],
    "lat": 33.7545,
    "lon": -84.3898
+  },
+  {
+   "title": "PODC",
+   "desc": "ACM Symposium on Principles of Distributed Computing",
+   "year": 2027,
+   "place": "Reykjavik University, Reykjavik, Iceland",
+   "date": "June 21-25, 2027",
+   "city": "Reykjavik",
+   "country": "Iceland",
+   "dest": "",
+   "icon": "",
+   "ccf": "B",
+   "core": "A*",
+   "sub": "DS",
+   "deadline": "2027-02-08",
+   "open": true,
+   "link": "https://www.podc.org/podc2027/",
+   "q": "reykjavik university, reykjavik, iceland reykjavik iceland ",
+   "field": "Architecture & systems",
+   "group": "computing",
+   "honors": [
+    {
+     "t": "CORE A*",
+     "k": "core-as"
+    },
+    {
+     "t": "CCF B",
+     "k": "ccf-b"
+    }
+   ],
+   "lat": 64.1247,
+   "lon": -21.9275
   },
   {
    "title": "PODS",
@@ -8111,12 +7688,12 @@ export const destinations = {
   {
    "name": "Hawaii",
    "icon": "umbrella-beach",
-   "n": 9
+   "n": 8
   },
   {
    "name": "Hong Kong",
    "icon": "city",
-   "n": 6
+   "n": 4
   },
   {
    "name": "Montreal",
@@ -8136,12 +7713,12 @@ export const destinations = {
   {
    "name": "Japan",
    "icon": "torii-gate",
-   "n": 12
+   "n": 11
   },
   {
    "name": "California",
    "icon": "sun",
-   "n": 16
+   "n": 14
   },
   {
    "name": "Italy",
@@ -8156,17 +7733,17 @@ export const destinations = {
   {
    "name": "Spain & Portugal",
    "icon": "sun",
-   "n": 11
+   "n": 9
   },
   {
    "name": "Netherlands",
    "icon": "bicycle",
-   "n": 13
+   "n": 12
   },
   {
    "name": "France",
    "icon": "wine-bottle",
-   "n": 6
+   "n": 5
   },
   {
    "name": "Germany",
@@ -8176,12 +7753,12 @@ export const destinations = {
   {
    "name": "UK & Ireland",
    "icon": "crown",
-   "n": 13
+   "n": 12
   },
   {
    "name": "Australia & NZ",
    "icon": "kiwi-bird",
-   "n": 9
+   "n": 7
   },
   {
    "name": "South America",
@@ -8191,7 +7768,7 @@ export const destinations = {
   {
    "name": "Southeast Asia",
    "icon": "leaf",
-   "n": 7
+   "n": 6
   }
  ]
 };
