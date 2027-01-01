@@ -4,19 +4,117 @@
 // Only venues publishing a full submission pool appear here: the
 // NeurIPS and ICML lists are accepted-papers lists, so no rate can be
 // computed from them. Denominator excludes withdrawn and desk-rejected.
-// Built 2026-11-07.
+// Built 2027-01-01.
 export const topicRates = {
   "ICLR": [
     {
       "year": 2026,
-      "overall": 38.8,
+      "overall": 39.7,
       "topics": [
         {
+          "area": "CAO",
+          "n": 74,
+          "acc": 74,
+          "rate": 100.0,
+          "share": 0.4
+        },
+        {
+          "area": "DeLTa",
+          "n": 133,
+          "acc": 133,
+          "rate": 100.0,
+          "share": 0.8
+        },
+        {
+          "area": "LLA",
+          "n": 103,
+          "acc": 103,
+          "rate": 100.0,
+          "share": 0.6
+        },
+        {
+          "area": "LMRL",
+          "n": 65,
+          "acc": 65,
+          "rate": 100.0,
+          "share": 0.4
+        },
+        {
+          "area": "GRaM",
+          "n": 83,
+          "acc": 83,
+          "rate": 100.0,
+          "share": 0.5
+        },
+        {
+          "area": "TSALM",
+          "n": 72,
+          "acc": 72,
+          "rate": 100.0,
+          "share": 0.4
+        },
+        {
+          "area": "AI4Mat",
+          "n": 56,
+          "acc": 56,
+          "rate": 100.0,
+          "share": 0.3
+        },
+        {
+          "area": "AI and PDE",
+          "n": 111,
+          "acc": 111,
+          "rate": 100.0,
+          "share": 0.7
+        },
+        {
+          "area": "FM4Science",
+          "n": 78,
+          "acc": 78,
+          "rate": 100.0,
+          "share": 0.5
+        },
+        {
+          "area": "MM Intelligence",
+          "n": 60,
+          "acc": 60,
+          "rate": 100.0,
+          "share": 0.4
+        },
+        {
+          "area": "Reliable Autonomy",
+          "n": 65,
+          "acc": 65,
+          "rate": 100.0,
+          "share": 0.4
+        },
+        {
+          "area": "Gen2",
+          "n": 57,
+          "acc": 57,
+          "rate": 100.0,
+          "share": 0.3
+        },
+        {
+          "area": "NFAM",
+          "n": 42,
+          "acc": 42,
+          "rate": 100.0,
+          "share": 0.3
+        },
+        {
+          "area": "RSI",
+          "n": 110,
+          "acc": 100,
+          "rate": 90.9,
+          "share": 0.7
+        },
+        {
           "area": "learning theory",
-          "n": 410,
-          "acc": 190,
-          "rate": 46.3,
-          "share": 3.0,
+          "n": 404,
+          "acc": 188,
+          "rate": 46.5,
+          "share": 2.4,
           "papers": [
             {
               "t": "Nearly $d$-Linear Convergence Bounds for Diffusion Models via Stochastic Localization",
@@ -92,10 +190,10 @@ export const topicRates = {
         },
         {
           "area": "foundation or frontier models, including LLMs",
-          "n": 1903,
-          "acc": 831,
-          "rate": 43.7,
-          "share": 13.8,
+          "n": 1912,
+          "acc": 845,
+          "rate": 44.2,
+          "share": 11.5,
           "papers": [
             {
               "t": "WizardMath: Empowering Mathematical Reasoning for Large Language Models via Reinforced Evol-Instruct",
@@ -170,90 +268,11 @@ export const topicRates = {
           ]
         },
         {
-          "area": "generative models",
-          "n": 1148,
-          "acc": 496,
-          "rate": 43.2,
-          "share": 8.3,
-          "papers": [
-            {
-              "t": "SDXL: Improving Latent Diffusion Models for High-Resolution Image Synthesis",
-              "y": 2024,
-              "c": 2203,
-              "k": "Spotlight",
-              "u": "https://iclr.cc/virtual/2024/poster/18250"
-            },
-            {
-              "t": "Let's Verify Step by Step",
-              "y": 2024,
-              "c": 888,
-              "k": "Poster",
-              "u": "https://iclr.cc/virtual/2024/poster/17549"
-            },
-            {
-              "t": "AnimateDiff: Animate Your Personalized Text-to-Image Diffusion Models without Specific Tuning",
-              "y": 2024,
-              "c": 832,
-              "k": "Spotlight",
-              "u": "https://iclr.cc/virtual/2024/poster/19044"
-            },
-            {
-              "t": "WizardCoder: Empowering Code Large Language Models with Evol-Instruct",
-              "y": 2024,
-              "c": 661,
-              "k": "Poster",
-              "u": "https://iclr.cc/virtual/2024/poster/18519"
-            },
-            {
-              "t": "ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs",
-              "y": 2024,
-              "c": 639,
-              "k": "Spotlight",
-              "u": "https://iclr.cc/virtual/2024/poster/18267"
-            },
-            {
-              "t": "DreamGaussian: Generative Gaussian Splatting for Efficient 3D Content Creation",
-              "y": 2024,
-              "c": 636,
-              "k": "Oral",
-              "u": "https://iclr.cc/virtual/2024/poster/18512"
-            },
-            {
-              "t": "MVDream: Multi-view Diffusion for 3D Generation",
-              "y": 2024,
-              "c": 630,
-              "k": "Poster",
-              "u": "https://iclr.cc/virtual/2024/poster/19063"
-            },
-            {
-              "t": "PixArt-$\\alpha$: Fast Training of Diffusion Transformer for Photorealistic Text-to-Image Synthesis",
-              "y": 2024,
-              "c": 546,
-              "k": "Spotlight",
-              "u": "https://iclr.cc/virtual/2024/poster/18231"
-            },
-            {
-              "t": "ChatEval: Towards Better LLM-based Evaluators through Multi-Agent Debate",
-              "y": 2024,
-              "c": 461,
-              "k": "Poster",
-              "u": "https://iclr.cc/virtual/2024/poster/19065"
-            },
-            {
-              "t": "CogVideoX: Text-to-Video Diffusion Models with An Expert Transformer",
-              "y": 2025,
-              "c": 383,
-              "k": "Poster",
-              "u": "https://iclr.cc/virtual/2025/poster/29998"
-            }
-          ]
-        },
-        {
           "area": "applications to computer vision, audio, language, and other modalities",
-          "n": 1708,
-          "acc": 737,
-          "rate": 43.1,
-          "share": 12.4,
+          "n": 1680,
+          "acc": 733,
+          "rate": 43.6,
+          "share": 10.1,
           "papers": [
             {
               "t": "MiniGPT-4: Enhancing Vision-Language Understanding with Advanced Large Language Models",
@@ -328,11 +347,90 @@ export const topicRates = {
           ]
         },
         {
+          "area": "generative models",
+          "n": 1145,
+          "acc": 498,
+          "rate": 43.5,
+          "share": 6.9,
+          "papers": [
+            {
+              "t": "SDXL: Improving Latent Diffusion Models for High-Resolution Image Synthesis",
+              "y": 2024,
+              "c": 2203,
+              "k": "Spotlight",
+              "u": "https://iclr.cc/virtual/2024/poster/18250"
+            },
+            {
+              "t": "Let's Verify Step by Step",
+              "y": 2024,
+              "c": 888,
+              "k": "Poster",
+              "u": "https://iclr.cc/virtual/2024/poster/17549"
+            },
+            {
+              "t": "AnimateDiff: Animate Your Personalized Text-to-Image Diffusion Models without Specific Tuning",
+              "y": 2024,
+              "c": 832,
+              "k": "Spotlight",
+              "u": "https://iclr.cc/virtual/2024/poster/19044"
+            },
+            {
+              "t": "WizardCoder: Empowering Code Large Language Models with Evol-Instruct",
+              "y": 2024,
+              "c": 661,
+              "k": "Poster",
+              "u": "https://iclr.cc/virtual/2024/poster/18519"
+            },
+            {
+              "t": "ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs",
+              "y": 2024,
+              "c": 639,
+              "k": "Spotlight",
+              "u": "https://iclr.cc/virtual/2024/poster/18267"
+            },
+            {
+              "t": "DreamGaussian: Generative Gaussian Splatting for Efficient 3D Content Creation",
+              "y": 2024,
+              "c": 636,
+              "k": "Oral",
+              "u": "https://iclr.cc/virtual/2024/poster/18512"
+            },
+            {
+              "t": "MVDream: Multi-view Diffusion for 3D Generation",
+              "y": 2024,
+              "c": 630,
+              "k": "Poster",
+              "u": "https://iclr.cc/virtual/2024/poster/19063"
+            },
+            {
+              "t": "PixArt-$\\alpha$: Fast Training of Diffusion Transformer for Photorealistic Text-to-Image Synthesis",
+              "y": 2024,
+              "c": 546,
+              "k": "Spotlight",
+              "u": "https://iclr.cc/virtual/2024/poster/18231"
+            },
+            {
+              "t": "ChatEval: Towards Better LLM-based Evaluators through Multi-Agent Debate",
+              "y": 2024,
+              "c": 461,
+              "k": "Poster",
+              "u": "https://iclr.cc/virtual/2024/poster/19065"
+            },
+            {
+              "t": "CogVideoX: Text-to-Video Diffusion Models with An Expert Transformer",
+              "y": 2025,
+              "c": 383,
+              "k": "Poster",
+              "u": "https://iclr.cc/virtual/2025/poster/29998"
+            }
+          ]
+        },
+        {
           "area": "applications to robotics, autonomy, planning",
-          "n": 421,
+          "n": 419,
           "acc": 178,
-          "rate": 42.3,
-          "share": 3.0,
+          "rate": 42.5,
+          "share": 2.5,
           "papers": [
             {
               "t": "MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework",
@@ -408,10 +506,10 @@ export const topicRates = {
         },
         {
           "area": "datasets and benchmarks",
-          "n": 1077,
-          "acc": 443,
-          "rate": 41.1,
-          "share": 7.8,
+          "n": 1060,
+          "acc": 439,
+          "rate": 41.4,
+          "share": 6.4,
           "papers": [
             {
               "t": "MathVista: Evaluating Mathematical Reasoning of Foundation Models in Visual Contexts",
@@ -487,10 +585,10 @@ export const topicRates = {
         },
         {
           "area": "applications to neuroscience & cognitive science",
-          "n": 282,
-          "acc": 114,
+          "n": 277,
+          "acc": 112,
           "rate": 40.4,
-          "share": 2.0,
+          "share": 1.7,
           "papers": [
             {
               "t": "Turning large language models into cognitive models",
@@ -566,10 +664,10 @@ export const topicRates = {
         },
         {
           "area": "reinforcement learning",
-          "n": 796,
-          "acc": 308,
+          "n": 794,
+          "acc": 307,
           "rate": 38.7,
-          "share": 5.8,
+          "share": 4.8,
           "papers": [
             {
               "t": "Eureka: Human-Level Reward Design via Coding Large Language Models",
@@ -645,10 +743,10 @@ export const topicRates = {
         },
         {
           "area": "probabilistic methods (Bayesian methods, variational inference, sampling, UQ, etc.)",
-          "n": 306,
-          "acc": 116,
-          "rate": 37.9,
-          "share": 2.2,
+          "n": 307,
+          "acc": 118,
+          "rate": 38.4,
+          "share": 1.8,
           "papers": [
             {
               "t": "Conformal Risk Control",
@@ -724,10 +822,10 @@ export const topicRates = {
         },
         {
           "area": "applications to physical sciences (physics, chemistry, biology, etc.)",
-          "n": 596,
-          "acc": 221,
-          "rate": 37.1,
-          "share": 4.3,
+          "n": 592,
+          "acc": 220,
+          "rate": 37.2,
+          "share": 3.6,
           "papers": [
             {
               "t": "KAN: Kolmogorov\u2013Arnold Networks",
@@ -803,10 +901,10 @@ export const topicRates = {
         },
         {
           "area": "alignment, fairness, safety, privacy, and societal considerations",
-          "n": 1161,
+          "n": 1153,
           "acc": 423,
-          "rate": 36.4,
-          "share": 8.4,
+          "rate": 36.7,
+          "share": 6.9,
           "papers": [
             {
               "t": "Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!",
@@ -882,10 +980,10 @@ export const topicRates = {
         },
         {
           "area": "interpretability and explainable AI",
-          "n": 558,
-          "acc": 199,
-          "rate": 35.7,
-          "share": 4.0,
+          "n": 556,
+          "acc": 200,
+          "rate": 36.0,
+          "share": 3.3,
           "papers": [
             {
               "t": "Language Models Represent Space and Time",
@@ -961,10 +1059,10 @@ export const topicRates = {
         },
         {
           "area": "optimization",
-          "n": 557,
+          "n": 551,
           "acc": 191,
-          "rate": 34.3,
-          "share": 4.0,
+          "rate": 34.7,
+          "share": 3.3,
           "papers": [
             {
               "t": "LoftQ: LoRA-Fine-Tuning-aware Quantization for Large Language Models",
@@ -1039,90 +1137,11 @@ export const topicRates = {
           ]
         },
         {
-          "area": "causal reasoning",
-          "n": 142,
-          "acc": 47,
-          "rate": 33.1,
-          "share": 1.0,
-          "papers": [
-            {
-              "t": "Can Large Language Models Infer Causation from Correlation?",
-              "y": 2024,
-              "c": 125,
-              "k": "Poster",
-              "u": "https://iclr.cc/virtual/2024/poster/17518"
-            },
-            {
-              "t": "Robust agents learn causal world models",
-              "y": 2024,
-              "c": 50,
-              "k": "Oral",
-              "u": "https://iclr.cc/virtual/2024/poster/17779"
-            },
-            {
-              "t": "Empirical Analysis of Model Selection for Heterogeneous Causal Effect Estimation",
-              "y": 2024,
-              "c": 27,
-              "k": "Spotlight",
-              "u": "https://iclr.cc/virtual/2024/poster/17398"
-            },
-            {
-              "t": "Identifying Representations for Intervention Extrapolation",
-              "y": 2024,
-              "c": 18,
-              "k": "Poster",
-              "u": "https://iclr.cc/virtual/2024/poster/19502"
-            },
-            {
-              "t": "A Versatile Causal Discovery Framework to Allow Causally-Related Hidden Variables",
-              "y": 2024,
-              "c": 17,
-              "k": "Poster",
-              "u": "https://iclr.cc/virtual/2024/poster/19054"
-            },
-            {
-              "t": "Bayesian Neural Controlled Differential Equations for Treatment Effect Estimation",
-              "y": 2024,
-              "c": 16,
-              "k": "Poster",
-              "u": "https://iclr.cc/virtual/2024/poster/17558"
-            },
-            {
-              "t": "Causal Modelling Agents: Causal Graph Discovery through Synergising Metadata- and Data-driven Reasoning",
-              "y": 2024,
-              "c": 15,
-              "k": "Poster",
-              "u": "https://iclr.cc/virtual/2024/poster/17791"
-            },
-            {
-              "t": "Signature Kernel Conditional Independence Tests in Causal Discovery for Stochastic Processes",
-              "y": 2025,
-              "c": 14,
-              "k": "Spotlight",
-              "u": "https://iclr.cc/virtual/2025/poster/29848"
-            },
-            {
-              "t": "Be Aware of the Neighborhood Effect: Modeling Selection Bias under Interference",
-              "y": 2024,
-              "c": 13,
-              "k": "Poster",
-              "u": "https://iclr.cc/virtual/2024/poster/19441"
-            },
-            {
-              "t": "Bounds on Representation-Induced Confounding Bias for Treatment Effect Estimation",
-              "y": 2024,
-              "c": 11,
-              "k": "Spotlight",
-              "u": "https://iclr.cc/virtual/2024/poster/18278"
-            }
-          ]
-        },
-        {
           "area": "unsupervised, self-supervised, semi-supervised, and supervised representation learning",
-          "n": 814,
-          "acc": 265,
-          "rate": 32.6,
-          "share": 5.9,
+          "n": 810,
+          "acc": 268,
+          "rate": 33.1,
+          "share": 4.9,
           "papers": [
             {
               "t": "Vision Transformers Need Registers",
@@ -1198,10 +1217,10 @@ export const topicRates = {
         },
         {
           "area": "infrastructure, software libraries, hardware, systems, etc.",
-          "n": 133,
-          "acc": 43,
-          "rate": 32.3,
-          "share": 1.0,
+          "n": 134,
+          "acc": 44,
+          "rate": 32.8,
+          "share": 0.8,
           "papers": [
             {
               "t": "OpenHands: An Open Platform for AI Software Developers as Generalist Agents",
@@ -1276,90 +1295,90 @@ export const topicRates = {
           ]
         },
         {
-          "area": "other topics in machine learning (i.e., none of the above)",
-          "n": 557,
-          "acc": 177,
-          "rate": 31.8,
-          "share": 4.0,
+          "area": "causal reasoning",
+          "n": 139,
+          "acc": 45,
+          "rate": 32.4,
+          "share": 0.8,
           "papers": [
             {
-              "t": "Large Language Models as Optimizers",
+              "t": "Can Large Language Models Infer Causation from Correlation?",
               "y": 2024,
-              "c": 811,
+              "c": 125,
               "k": "Poster",
-              "u": "https://iclr.cc/virtual/2024/poster/19209"
+              "u": "https://iclr.cc/virtual/2024/poster/17518"
             },
             {
-              "t": "Teaching Large Language Models to Self-Debug",
+              "t": "Robust agents learn causal world models",
               "y": 2024,
-              "c": 636,
-              "k": "Poster",
-              "u": "https://iclr.cc/virtual/2024/poster/18880"
+              "c": 50,
+              "k": "Oral",
+              "u": "https://iclr.cc/virtual/2024/poster/17779"
             },
             {
-              "t": "A Simple and Effective Pruning Approach for Large Language Models",
+              "t": "Empirical Analysis of Model Selection for Heterogeneous Causal Effect Estimation",
               "y": 2024,
-              "c": 582,
-              "k": "Poster",
-              "u": "https://iclr.cc/virtual/2024/poster/18687"
-            },
-            {
-              "t": "AutoDAN: Generating Stealthy Jailbreak Prompts on Aligned Large Language Models",
-              "y": 2024,
-              "c": 508,
-              "k": "Poster",
-              "u": "https://iclr.cc/virtual/2024/poster/19366"
-            },
-            {
-              "t": "Large Language Models Cannot Self-Correct Reasoning Yet",
-              "y": 2024,
-              "c": 431,
-              "k": "Poster",
-              "u": "https://iclr.cc/virtual/2024/poster/18956"
-            },
-            {
-              "t": "Effective Data Augmentation With Diffusion Models",
-              "y": 2024,
-              "c": 284,
-              "k": "Poster",
-              "u": "https://iclr.cc/virtual/2024/poster/18392"
-            },
-            {
-              "t": "SpQR: A Sparse-Quantized Representation for Near-Lossless LLM Weight Compression",
-              "y": 2024,
-              "c": 247,
-              "k": "Poster",
-              "u": "https://iclr.cc/virtual/2024/poster/18686"
-            },
-            {
-              "t": "OmniQuant: Omnidirectionally Calibrated Quantization for Large Language Models",
-              "y": 2024,
-              "c": 246,
+              "c": 27,
               "k": "Spotlight",
-              "u": "https://iclr.cc/virtual/2024/poster/19323"
+              "u": "https://iclr.cc/virtual/2024/poster/17398"
             },
             {
-              "t": "Reasoning on Graphs: Faithful and Interpretable Large Language Model Reasoning",
+              "t": "Identifying Representations for Intervention Extrapolation",
               "y": 2024,
-              "c": 231,
+              "c": 18,
               "k": "Poster",
-              "u": "https://iclr.cc/virtual/2024/poster/18404"
+              "u": "https://iclr.cc/virtual/2024/poster/19502"
             },
             {
-              "t": "The Alignment Problem from a Deep Learning Perspective",
+              "t": "A Versatile Causal Discovery Framework to Allow Causally-Related Hidden Variables",
               "y": 2024,
-              "c": 225,
+              "c": 17,
               "k": "Poster",
-              "u": "https://iclr.cc/virtual/2024/poster/18177"
+              "u": "https://iclr.cc/virtual/2024/poster/19054"
+            },
+            {
+              "t": "Bayesian Neural Controlled Differential Equations for Treatment Effect Estimation",
+              "y": 2024,
+              "c": 16,
+              "k": "Poster",
+              "u": "https://iclr.cc/virtual/2024/poster/17558"
+            },
+            {
+              "t": "Causal Modelling Agents: Causal Graph Discovery through Synergising Metadata- and Data-driven Reasoning",
+              "y": 2024,
+              "c": 15,
+              "k": "Poster",
+              "u": "https://iclr.cc/virtual/2024/poster/17791"
+            },
+            {
+              "t": "Signature Kernel Conditional Independence Tests in Causal Discovery for Stochastic Processes",
+              "y": 2025,
+              "c": 14,
+              "k": "Spotlight",
+              "u": "https://iclr.cc/virtual/2025/poster/29848"
+            },
+            {
+              "t": "Be Aware of the Neighborhood Effect: Modeling Selection Bias under Interference",
+              "y": 2024,
+              "c": 13,
+              "k": "Poster",
+              "u": "https://iclr.cc/virtual/2024/poster/19441"
+            },
+            {
+              "t": "Bounds on Representation-Induced Confounding Bias for Treatment Effect Estimation",
+              "y": 2024,
+              "c": 11,
+              "k": "Spotlight",
+              "u": "https://iclr.cc/virtual/2024/poster/18278"
             }
           ]
         },
         {
           "area": "transfer learning, meta learning, and lifelong learning",
-          "n": 378,
+          "n": 374,
           "acc": 118,
-          "rate": 31.2,
-          "share": 2.7,
+          "rate": 31.6,
+          "share": 2.2,
           "papers": [
             {
               "t": "Personalize Segment Anything Model with One Shot",
@@ -1435,10 +1454,10 @@ export const topicRates = {
         },
         {
           "area": "learning on graphs and other geometries & topologies",
-          "n": 369,
+          "n": 367,
           "acc": 113,
-          "rate": 30.6,
-          "share": 2.7,
+          "rate": 30.8,
+          "share": 2.2,
           "papers": [
             {
               "t": "Harnessing Explanations: LLM-to-LM Interpreter for Enhanced Text-Attributed Graph Representation Learning",
@@ -1513,11 +1532,90 @@ export const topicRates = {
           ]
         },
         {
+          "area": "other topics in machine learning (i.e., none of the above)",
+          "n": 537,
+          "acc": 165,
+          "rate": 30.7,
+          "share": 3.2,
+          "papers": [
+            {
+              "t": "Large Language Models as Optimizers",
+              "y": 2024,
+              "c": 811,
+              "k": "Poster",
+              "u": "https://iclr.cc/virtual/2024/poster/19209"
+            },
+            {
+              "t": "Teaching Large Language Models to Self-Debug",
+              "y": 2024,
+              "c": 636,
+              "k": "Poster",
+              "u": "https://iclr.cc/virtual/2024/poster/18880"
+            },
+            {
+              "t": "A Simple and Effective Pruning Approach for Large Language Models",
+              "y": 2024,
+              "c": 582,
+              "k": "Poster",
+              "u": "https://iclr.cc/virtual/2024/poster/18687"
+            },
+            {
+              "t": "AutoDAN: Generating Stealthy Jailbreak Prompts on Aligned Large Language Models",
+              "y": 2024,
+              "c": 508,
+              "k": "Poster",
+              "u": "https://iclr.cc/virtual/2024/poster/19366"
+            },
+            {
+              "t": "Large Language Models Cannot Self-Correct Reasoning Yet",
+              "y": 2024,
+              "c": 431,
+              "k": "Poster",
+              "u": "https://iclr.cc/virtual/2024/poster/18956"
+            },
+            {
+              "t": "Effective Data Augmentation With Diffusion Models",
+              "y": 2024,
+              "c": 284,
+              "k": "Poster",
+              "u": "https://iclr.cc/virtual/2024/poster/18392"
+            },
+            {
+              "t": "SpQR: A Sparse-Quantized Representation for Near-Lossless LLM Weight Compression",
+              "y": 2024,
+              "c": 247,
+              "k": "Poster",
+              "u": "https://iclr.cc/virtual/2024/poster/18686"
+            },
+            {
+              "t": "OmniQuant: Omnidirectionally Calibrated Quantization for Large Language Models",
+              "y": 2024,
+              "c": 246,
+              "k": "Spotlight",
+              "u": "https://iclr.cc/virtual/2024/poster/19323"
+            },
+            {
+              "t": "Reasoning on Graphs: Faithful and Interpretable Large Language Model Reasoning",
+              "y": 2024,
+              "c": 231,
+              "k": "Poster",
+              "u": "https://iclr.cc/virtual/2024/poster/18404"
+            },
+            {
+              "t": "The Alignment Problem from a Deep Learning Perspective",
+              "y": 2024,
+              "c": 225,
+              "k": "Poster",
+              "u": "https://iclr.cc/virtual/2024/poster/18177"
+            }
+          ]
+        },
+        {
           "area": "learning on time series and dynamical systems",
-          "n": 336,
-          "acc": 101,
-          "rate": 30.1,
-          "share": 2.4,
+          "n": 328,
+          "acc": 100,
+          "rate": 30.5,
+          "share": 2.0,
           "papers": [
             {
               "t": "FreDF: Learning to Forecast in the Frequency Domain",
@@ -1592,11 +1690,18 @@ export const topicRates = {
           ]
         },
         {
+          "area": "MemAgent",
+          "n": 70,
+          "acc": 21,
+          "rate": 30.0,
+          "share": 0.4
+        },
+        {
           "area": "neurosymbolic & hybrid AI systems (physics-informed, logic & formal reasoning, etc.)",
-          "n": 159,
-          "acc": 47,
-          "rate": 29.6,
-          "share": 1.2,
+          "n": 157,
+          "acc": 46,
+          "rate": 29.3,
+          "share": 0.9,
           "papers": [
             {
               "t": "CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing",
@@ -1669,22 +1774,148 @@ export const topicRates = {
               "u": "https://iclr.cc/virtual/2024/poster/17402"
             }
           ]
+        },
+        {
+          "area": "ML4RS Main Track",
+          "n": 42,
+          "acc": 8,
+          "rate": 19.0,
+          "share": 0.3
+        },
+        {
+          "area": "TTU Main Track",
+          "n": 48,
+          "acc": 6,
+          "rate": 12.5,
+          "share": 0.3
+        },
+        {
+          "area": "AIMS",
+          "n": 76,
+          "acc": 6,
+          "rate": 7.9,
+          "share": 0.5
+        },
+        {
+          "area": "ES-Reasoning",
+          "n": 48,
+          "acc": 3,
+          "rate": 6.2,
+          "share": 0.3
+        },
+        {
+          "area": "DATA-FM",
+          "n": 124,
+          "acc": 6,
+          "rate": 4.8,
+          "share": 0.7
+        },
+        {
+          "area": "LLM Reasoning",
+          "n": 159,
+          "acc": 7,
+          "rate": 4.4,
+          "share": 1.0
+        },
+        {
+          "area": "AIWILD",
+          "n": 150,
+          "acc": 0,
+          "rate": 0.0,
+          "share": 0.9
+        },
+        {
+          "area": "SPOT",
+          "n": 64,
+          "acc": 0,
+          "rate": 0.0,
+          "share": 0.4
+        },
+        {
+          "area": "Trustworthy AI",
+          "n": 144,
+          "acc": 0,
+          "rate": 0.0,
+          "share": 0.9
+        },
+        {
+          "area": "AFA",
+          "n": 81,
+          "acc": 0,
+          "rate": 0.0,
+          "share": 0.5
+        },
+        {
+          "area": "ICBINB",
+          "n": 56,
+          "acc": 0,
+          "rate": 0.0,
+          "share": 0.3
+        },
+        {
+          "area": "ReALM-GEN",
+          "n": 84,
+          "acc": 0,
+          "rate": 0.0,
+          "share": 0.5
+        },
+        {
+          "area": "HCAIR",
+          "n": 46,
+          "acc": 0,
+          "rate": 0.0,
+          "share": 0.3
+        },
+        {
+          "area": "World Models",
+          "n": 94,
+          "acc": 0,
+          "rate": 0.0,
+          "share": 0.6
+        },
+        {
+          "area": "GEM",
+          "n": 76,
+          "acc": 0,
+          "rate": 0.0,
+          "share": 0.5
+        },
+        {
+          "area": "Sci4DL",
+          "n": 88,
+          "acc": 0,
+          "rate": 0.0,
+          "share": 0.5
+        },
+        {
+          "area": "MALGAI",
+          "n": 56,
+          "acc": 0,
+          "rate": 0.0,
+          "share": 0.3
+        },
+        {
+          "area": "LIT",
+          "n": 78,
+          "acc": 0,
+          "rate": 0.0,
+          "share": 0.5
         }
       ],
-      "decided": 13811,
-      "submitted": 19814,
-      "accepted": 5358,
-      "withdrawn": 6003,
-      "headline": 27.0,
+      "decided": 16389,
+      "submitted": 22748,
+      "accepted": 6571,
+      "withdrawn": 6124,
+      "headline": 28.9,
       "selected": [
         {
           "label": "knowledge editing",
-          "n": 46,
-          "acc": 28,
-          "rate": 60.9,
+          "n": 50,
+          "acc": 29,
+          "rate": 58.0,
           "area": "transfer learning, meta learning, and lifelong learning",
           "concentration": 22,
-          "delta": 13.3,
+          "delta": 10.4,
           "prevN": 42,
           "papers": [
             {
@@ -1843,12 +2074,12 @@ export const topicRates = {
         },
         {
           "label": "LLM interpretability",
-          "n": 204,
-          "acc": 86,
-          "rate": 42.2,
+          "n": 296,
+          "acc": 116,
+          "rate": 39.2,
           "area": "interpretability and explainable AI",
-          "concentration": 68,
-          "delta": -2.9,
+          "concentration": 47,
+          "delta": -5.9,
           "prevN": 102,
           "papers": [
             {
@@ -1924,74 +2155,13 @@ export const topicRates = {
           ]
         },
         {
-          "label": "EDA, chip design",
-          "n": 27,
-          "acc": 7,
-          "rate": 25.9,
-          "area": "datasets and benchmarks",
-          "concentration": 26,
-          "delta": null,
-          "prevN": 13,
-          "papers": [
-            {
-              "t": "CircuitFusion: Multimodal Circuit Representation Learning for Agile Chip Design",
-              "y": 2025,
-              "c": 4,
-              "k": "Poster",
-              "u": "https://iclr.cc/virtual/2025/poster/28186"
-            },
-            {
-              "t": "DeepRTL: Bridging Verilog Understanding and Generation with a Unified Representation Model",
-              "y": 2025,
-              "c": 3,
-              "k": "Spotlight",
-              "u": "https://iclr.cc/virtual/2025/poster/31123"
-            },
-            {
-              "t": "CraftRTL: High-quality Synthetic Data Generation for Verilog Code Models with Correct-by-Construction Non-Textual Representations and Targeted Code Repair",
-              "y": 2025,
-              "c": 3,
-              "k": "Poster",
-              "u": "https://iclr.cc/virtual/2025/poster/30772"
-            },
-            {
-              "t": "Circuit Representation Learning with Masked Gate Modeling and Verilog-AIG Alignment",
-              "y": 2025,
-              "c": 2,
-              "k": "Poster",
-              "u": "https://iclr.cc/virtual/2025/poster/29473"
-            },
-            {
-              "t": "LaMPlace: Learning to Optimize Cross-Stage Metrics in Macro Placement",
-              "y": 2025,
-              "c": 2,
-              "k": "Oral",
-              "u": "https://iclr.cc/virtual/2025/poster/29266"
-            },
-            {
-              "t": "DeepGate4: Efficient and Effective Representation Learning for Circuit Design at Scale",
-              "y": 2025,
-              "c": 2,
-              "k": "Poster",
-              "u": "https://iclr.cc/virtual/2025/poster/29131"
-            },
-            {
-              "t": "AnalogGenie: A Generative Engine for Automatic Discovery of Analog Circuit Topologies",
-              "y": 2025,
-              "c": 1,
-              "k": "Spotlight",
-              "u": "https://iclr.cc/virtual/2025/poster/28646"
-            }
-          ]
-        },
-        {
           "label": "quantum computing",
-          "n": 61,
-          "acc": 12,
-          "rate": 19.7,
+          "n": 74,
+          "acc": 22,
+          "rate": 29.7,
           "area": "applications to physical sciences (physics, chemistry, biology, etc.)",
-          "concentration": 18,
-          "delta": -20.8,
+          "concentration": 15,
+          "delta": -10.8,
           "prevN": 37,
           "papers": [
             {
@@ -2063,6 +2233,67 @@ export const topicRates = {
               "c": 3,
               "k": "Spotlight",
               "u": "https://iclr.cc/virtual/2024/poster/17517"
+            }
+          ]
+        },
+        {
+          "label": "EDA, chip design",
+          "n": 28,
+          "acc": 8,
+          "rate": 28.6,
+          "area": "datasets and benchmarks",
+          "concentration": 25,
+          "delta": null,
+          "prevN": 13,
+          "papers": [
+            {
+              "t": "CircuitFusion: Multimodal Circuit Representation Learning for Agile Chip Design",
+              "y": 2025,
+              "c": 4,
+              "k": "Poster",
+              "u": "https://iclr.cc/virtual/2025/poster/28186"
+            },
+            {
+              "t": "DeepRTL: Bridging Verilog Understanding and Generation with a Unified Representation Model",
+              "y": 2025,
+              "c": 3,
+              "k": "Spotlight",
+              "u": "https://iclr.cc/virtual/2025/poster/31123"
+            },
+            {
+              "t": "CraftRTL: High-quality Synthetic Data Generation for Verilog Code Models with Correct-by-Construction Non-Textual Representations and Targeted Code Repair",
+              "y": 2025,
+              "c": 3,
+              "k": "Poster",
+              "u": "https://iclr.cc/virtual/2025/poster/30772"
+            },
+            {
+              "t": "Circuit Representation Learning with Masked Gate Modeling and Verilog-AIG Alignment",
+              "y": 2025,
+              "c": 2,
+              "k": "Poster",
+              "u": "https://iclr.cc/virtual/2025/poster/29473"
+            },
+            {
+              "t": "LaMPlace: Learning to Optimize Cross-Stage Metrics in Macro Placement",
+              "y": 2025,
+              "c": 2,
+              "k": "Oral",
+              "u": "https://iclr.cc/virtual/2025/poster/29266"
+            },
+            {
+              "t": "DeepGate4: Efficient and Effective Representation Learning for Circuit Design at Scale",
+              "y": 2025,
+              "c": 2,
+              "k": "Poster",
+              "u": "https://iclr.cc/virtual/2025/poster/29131"
+            },
+            {
+              "t": "AnalogGenie: A Generative Engine for Automatic Discovery of Analog Circuit Topologies",
+              "y": 2025,
+              "c": 1,
+              "k": "Spotlight",
+              "u": "https://iclr.cc/virtual/2025/poster/28646"
             }
           ]
         }
